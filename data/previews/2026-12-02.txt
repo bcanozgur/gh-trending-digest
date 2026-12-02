@@ -1,0 +1,30 @@
+GitHub Trending: AI workflow signal - 2026-12-02
+
+Today leans toward AI workflow signal; the strongest pick is openvinotoolkit/openvino.
+
+Top picks
+1. openvinotoolkit/openvino - 69.3/100
+   https://github.com/openvinotoolkit/openvino
+   AI Workflow, DevTools: C++ project with 164 stars today; score 69.3/100.
+2. jingyaogong/minimind - 67.5/100
+   https://github.com/jingyaogong/minimind
+   AI Workflow, Try Today: Python project with 699 stars today; score 67.5/100.
+3. HKUDS/CLI-Anything - 62.3/100
+   https://github.com/HKUDS/CLI-Anything
+   AI Workflow, DevTools: Python project with 618 stars today; score 62.3/100.
+4. cursor/plugins - 45.2/100
+   https://github.com/cursor/plugins
+   DevTools: TypeScript project with 228 stars today; score 45.2/100.
+5. sponsors/obra - 38.6/100
+   https://github.com/sponsors/obra
+   AI Workflow, DevTools: Shell project with 1022 stars today; score 38.6/100.
+   Caution: Weak onboarding evidence.
+
+Full reviewed list
+- openvinotoolkit/openvino: 69.3/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: C++ project with 164 stars today; score 69.3/100.
+- jingyaogong/minimind: 67.5/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 699 stars today; score 67.5/100.
+- HKUDS/CLI-Anything: 62.3/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 618 stars today; score 62.3/100.
+- cursor/plugins: 45.2/100 [DevTools] DevTools: TypeScript project with 228 stars today; score 45.2/100.
+- sponsors/obra: 38.6/100 [AI Workflow, DevTools, Watch, Hype Risk] AI Workflow, DevTools: Shell project with 1022 stars today; score 38.6/100.
+
+Generated for 2026-12-02 from GitHub Trending daily.
