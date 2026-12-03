@@ -1,0 +1,32 @@
+GitHub Trending: AI workflow signal - 2026-12-03
+
+Today leans toward AI workflow signal; the strongest pick is firecrawl/firecrawl.
+
+Top picks
+1. firecrawl/firecrawl - 72.4/100
+   https://github.com/firecrawl/firecrawl
+   AI Workflow, DevTools: TypeScript project with 839 stars today; score 72.4/100.
+2. Tracer-Cloud/opensre - 72.2/100
+   https://github.com/Tracer-Cloud/opensre
+   AI Workflow, DevTools: Python project with 302 stars today; score 72.2/100.
+3. zhouxiaoka/autoclip - 70.7/100
+   https://github.com/zhouxiaoka/autoclip
+   AI Workflow, DevTools: Python project with 790 stars today; score 70.7/100.
+4. nginx/nginx - 55.0/100
+   https://github.com/nginx/nginx
+   AI Workflow, Try Today: C project with 132 stars today; score 55.0/100.
+5. XiaoYouChR/Ghost-Downloader-3 - 48.8/100
+   https://github.com/XiaoYouChR/Ghost-Downloader-3
+   Try Today: Python project with 771 stars today; score 48.8/100.
+
+Full reviewed list
+- firecrawl/firecrawl: 72.4/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 839 stars today; score 72.4/100.
+- Tracer-Cloud/opensre: 72.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 302 stars today; score 72.2/100.
+- zhouxiaoka/autoclip: 70.7/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 790 stars today; score 70.7/100.
+- nginx/nginx: 55.0/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: C project with 132 stars today; score 55.0/100.
+- XiaoYouChR/Ghost-Downloader-3: 48.8/100 [Try Today] Try Today: Python project with 771 stars today; score 48.8/100.
+- sponsors/cathrynlavery: 44.2/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: HTML project with 809 stars today; score 44.2/100.
+- sponsors/mjmirza: 37.0/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Shell project with 396 stars today; score 37.0/100.
+- sponsors/toeverything: 28.1/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: TypeScript project with 463 stars today; score 28.1/100.
+
+Generated for 2026-12-03 from GitHub Trending daily.
