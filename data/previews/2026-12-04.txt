@@ -1,0 +1,33 @@
+GitHub Trending: AI workflow signal - 2026-12-04
+
+Today leans toward AI workflow signal; the strongest pick is ChromeDevTools/chrome-devtools-mcp.
+
+Top picks
+1. ChromeDevTools/chrome-devtools-mcp - 76.5/100
+   https://github.com/ChromeDevTools/chrome-devtools-mcp
+   AI Workflow, DevTools: TypeScript project with 156 stars today; score 76.5/100.
+2. thesysdev/openui - 76.1/100
+   https://github.com/thesysdev/openui
+   AI Workflow, DevTools: TypeScript project with 222 stars today; score 76.1/100.
+3. TauricResearch/TradingAgents - 75.0/100
+   https://github.com/TauricResearch/TradingAgents
+   AI Workflow, Try Today: TypeScript project with 212 stars today; score 75.0/100.
+4. andrewyng/openworker - 64.2/100
+   https://github.com/andrewyng/openworker
+   AI Workflow, DevTools: Python project with 291 stars today; score 64.2/100.
+5. ravindu644/Droidspaces-OSS - 64.0/100
+   https://github.com/ravindu644/Droidspaces-OSS
+   AI Workflow, DevTools: Kotlin project with 134 stars today; score 64.0/100.
+
+Full reviewed list
+- ChromeDevTools/chrome-devtools-mcp: 76.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 156 stars today; score 76.5/100.
+- thesysdev/openui: 76.1/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 222 stars today; score 76.1/100.
+- TauricResearch/TradingAgents: 75.0/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: TypeScript project with 212 stars today; score 75.0/100.
+- andrewyng/openworker: 64.2/100 [AI Workflow, DevTools, Deep Dive] AI Workflow, DevTools: Python project with 291 stars today; score 64.2/100.
+- ravindu644/Droidspaces-OSS: 64.0/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Kotlin project with 134 stars today; score 64.0/100.
+- Universidade-Livre/ciencia-da-computacao: 55.9/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Unknown project with 58 stars today; score 55.9/100.
+- bitcoin/bitcoin: 51.7/100 [Try Today] Try Today: C++ project with 47 stars today; score 51.7/100.
+- sponsors/mattpocock: 45.0/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Shell project with 743 stars today; score 45.0/100.
+- sponsors/Infisical: 42.0/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: TypeScript project with 102 stars today; score 42.0/100.
+
+Generated for 2026-12-04 from GitHub Trending daily.

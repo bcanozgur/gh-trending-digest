@@ -1,0 +1,1038 @@
+{
+  "date": "2026-12-04",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-09-11T10:39:55Z",
+        "default_branch": "main",
+        "description": "Chrome DevTools for coding agents",
+        "fork": false,
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "homepage": "https://developer.chrome.com/docs/devtools/agents",
+        "latest_release": "chrome-devtools-mcp-v1.15.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 75,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-03T15:55:33Z",
+        "readme_excerpt": "# Chrome DevTools for agents [![npm chrome-devtools-mcp package](https://img.shields.io/npm/v/chrome-devtools-mcp.svg)](https://npmjs.org/package/chrome-devtools-mcp) Chrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliab",
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ],
+        "updated_at": "2026-12-04T16:18:45Z"
+      },
+      "repo": {
+        "description": "Chrome DevTools for coding agents",
+        "forks": 4863,
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "language": "TypeScript",
+        "name": "chrome-devtools-mcp",
+        "owner": "ChromeDevTools",
+        "rank": 9,
+        "stars_today": 156,
+        "total_stars": 60508,
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.21,
+        "novelty": 2.8,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 76.51
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 156 stars today; score 76.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-12-02T10:40:06Z",
+        "default_branch": "main",
+        "description": "The Open Standard for Generative UI",
+        "fork": false,
+        "full_name": "thesysdev/openui",
+        "homepage": "https://www.openui.com",
+        "latest_release": "@openuidev/react-lang@1.2.1",
+        "license_spdx": "MIT",
+        "open_issues": 227,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-04T15:30:51Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\"> <img src=\"./assets/banner.png\" alt=\"OpenUI - The Open Standard for Generative UI\" width=\"100%\" style=\"cursor: pointer;\" > </a> # OpenUI - The Open Standard for Generative UI <p align=\"center\"> <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a> <a href=\"./LICENSE\"><img alt",
+        "topics": [
+          "ag-ui",
+          "agent",
+          "agents",
+          "ai",
+          "generative-ui",
+          "javascript",
+          "langchain",
+          "llm",
+          "mastra",
+          "react"
+        ],
+        "updated_at": "2026-12-04T16:17:02Z"
+      },
+      "repo": {
+        "description": "The Open Standard for Generative UI",
+        "forks": 1159,
+        "full_name": "thesysdev/openui",
+        "language": "TypeScript",
+        "name": "openui",
+        "owner": "thesysdev",
+        "rank": 3,
+        "stars_today": 222,
+        "total_stars": 16916,
+        "url": "https://github.com/thesysdev/openui"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.82,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 76.12
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 222 stars today; score 76.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-12-28T03:31:08Z",
+        "default_branch": "main",
+        "description": "TradingAgents: Towards Agentic Finance Research",
+        "fork": false,
+        "full_name": "TauricResearch/TradingAgents",
+        "homepage": "https://tauric.ai",
+        "latest_release": "v1.0.1",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 165,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-01T22:10:33Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://tauric.ai/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/tauric-logo-dark.svg\"> <img src=\"assets/tauric-logo.svg\" alt=\"Tauric Research\" width=\"60%\"> </picture> </a> </p> <p align=\"center\"> <a href=\"https://arxiv.org/abs/2412.20138\"><img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-2412.20138-B31B1B?logo=arxiv\"/></a> <a href=\"https://x.com/TauricResearch\"><img alt=\"X\" src=\"https://img.shields.io/badge/X-TauricResearch-white?logo",
+        "topics": [
+          "agent",
+          "finance",
+          "llm",
+          "multiagent",
+          "trading"
+        ],
+        "updated_at": "2026-12-04T16:18:33Z"
+      },
+      "repo": {
+        "description": "TradingAgents: Towards Agentic Finance Research",
+        "forks": 23862,
+        "full_name": "TauricResearch/TradingAgents",
+        "language": "TypeScript",
+        "name": "TradingAgents",
+        "owner": "TauricResearch",
+        "rank": 10,
+        "stars_today": 212,
+        "total_stars": 124884,
+        "url": "https://github.com/TauricResearch/TradingAgents"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.7,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 75.0
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: TypeScript project with 212 stars today; score 75.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-07-20T01:52:32Z",
+        "default_branch": "main",
+        "description": null,
+        "fork": false,
+        "full_name": "andrewyng/openworker",
+        "homepage": "http://openworker.com",
+        "latest_release": "v0.3.1",
+        "license_spdx": "MIT",
+        "open_issues": 458,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-04T06:07:15Z",
+        "readme_excerpt": "<h1 align=\"center\">OpenWorker</h1> <p align=\"center\"><strong>A Desktop App for everyday work.<br>A Harness SDK to power your AI ideas.</strong></p> <p align=\"center\"><strong><a href=\"https://openworker.com\">openworker.com</a></strong> \u00b7 <a href=\"#use-the-openworker-desktop-app\">Desktop App</a> \u00b7 <a href=\"#build-agentic-apps-using-openworker-harness-sdk\">Harness SDK</a> \u00b7 <a href=\"https://github.com/andrewyng/openworker/issues\">Issues</a></p> <p align=\"center\"><a href=\"https://trendshift.io/repos",
+        "topics": [],
+        "updated_at": "2026-12-04T16:16:08Z"
+      },
+      "repo": {
+        "description": "",
+        "forks": 2917,
+        "full_name": "andrewyng/openworker",
+        "language": "Python",
+        "name": "openworker",
+        "owner": "andrewyng",
+        "rank": 4,
+        "stars_today": 291,
+        "total_stars": 20272,
+        "url": "https://github.com/andrewyng/openworker"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 4.9,
+        "momentum": 6.46,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 64.21
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 291 stars today; score 64.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-18T13:42:14Z",
+        "default_branch": "main",
+        "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "fork": false,
+        "full_name": "ravindu644/Droidspaces-OSS",
+        "homepage": "https://www.droidspaces.org",
+        "latest_release": "v7.2.0",
+        "license_spdx": "GPL-3.0",
+        "open_issues": 5,
+        "primary_language": "Kotlin",
+        "pushed_at": "2026-12-04T09:21:24Z",
+        "readme_excerpt": "English | [\u7b80\u4f53\u4e2d\u6587](./Documentation/zh-CN/README.md) <img src=\"Documentation/resources/readme/hero.png\" alt=\"Real Linux on Android, systemd and all. Droidspaces runs full Linux distributions directly on your phone's own kernel.\" width=\"100%\"> [![Latest release](https://img.shields.io/github/v/release/ravindu644/Droidspaces-OSS?label=Release&style=for-the-badge)](https://github.com/ravindu644/Droidspaces-OSS/releases/latest) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?sty",
+        "topics": [
+          "android",
+          "containerization",
+          "docker",
+          "droidspaces",
+          "kernelsu",
+          "lxc",
+          "namespaces",
+          "rooting"
+        ],
+        "updated_at": "2026-12-04T16:14:07Z"
+      },
+      "repo": {
+        "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "forks": 320,
+        "full_name": "ravindu644/Droidspaces-OSS",
+        "language": "Kotlin",
+        "name": "Droidspaces-OSS",
+        "owner": "ravindu644",
+        "rank": 6,
+        "stars_today": 134,
+        "total_stars": 2963,
+        "url": "https://github.com/ravindu644/Droidspaces-OSS"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.39,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 63.98
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Kotlin project with 134 stars today; score 64.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2021-06-27T19:16:24Z",
+        "default_branch": "main",
+        "description": "\ud83c\udf93 Um caminho para a educa\u00e7\u00e3o autodidata em Ci\u00eancia da Computa\u00e7\u00e3o!",
+        "fork": false,
+        "full_name": "Universidade-Livre/ciencia-da-computacao",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 10,
+        "primary_language": null,
+        "pushed_at": "2026-05-20T23:56:38Z",
+        "readme_excerpt": "<!-- MIT License Copyright (c) 2021 Universidade Brasileira Livre Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: T",
+        "topics": [
+          "awesome-list",
+          "brasil",
+          "ciencia-da-computacao",
+          "computer-science",
+          "curriculo",
+          "cursos",
+          "hacktoberfest"
+        ],
+        "updated_at": "2026-12-04T16:17:38Z"
+      },
+      "repo": {
+        "description": "\ud83c\udf93 Um caminho para a educa\u00e7\u00e3o autodidata em Ci\u00eancia da Computa\u00e7\u00e3o!",
+        "forks": 1711,
+        "full_name": "Universidade-Livre/ciencia-da-computacao",
+        "language": null,
+        "name": "ciencia-da-computacao",
+        "owner": "Universidade-Livre",
+        "rank": 5,
+        "stars_today": 58,
+        "total_stars": 21244,
+        "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.68,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 55.93
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Unknown project with 58 stars today; score 55.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2010-12-19T15:16:43Z",
+        "default_branch": "master",
+        "description": "Bitcoin Core integration/staging tree",
+        "fork": false,
+        "full_name": "bitcoin/bitcoin",
+        "homepage": "https://bitcoincore.org/en/download",
+        "latest_release": "v32.1",
+        "license_spdx": "MIT",
+        "open_issues": 876,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-04T16:10:42Z",
+        "readme_excerpt": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? --------------------- Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is",
+        "topics": [
+          "bitcoin",
+          "c-plus-plus",
+          "cryptocurrency",
+          "cryptography",
+          "p2p"
+        ],
+        "updated_at": "2026-12-04T16:18:03Z"
+      },
+      "repo": {
+        "description": "Bitcoin Core integration/staging tree",
+        "forks": 39482,
+        "full_name": "bitcoin/bitcoin",
+        "language": "C++",
+        "name": "bitcoin",
+        "owner": "bitcoin",
+        "rank": 2,
+        "stars_today": 47,
+        "total_stars": 90931,
+        "url": "https://github.com/bitcoin/bitcoin"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.99,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 1.63,
+        "technical_quality": 14.0,
+        "total": 51.67
+      },
+      "tags": [
+        "Try Today"
+      ],
+      "verdict": "Try Today: C++ project with 47 stars today; score 51.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 28627,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 1,
+        "stars_today": 743,
+        "total_stars": 339214,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 12.0,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 44.95
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 743 stars today; score 45.0/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Infisical",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "forks": 2529,
+        "full_name": "sponsors/Infisical",
+        "language": "TypeScript",
+        "name": "Infisical",
+        "owner": "sponsors",
+        "rank": 7,
+        "stars_today": 102,
+        "total_stars": 31196,
+        "url": "https://github.com/sponsors/Infisical"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.89,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 42.04
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: TypeScript project with 102 stars today; score 42.0/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-09-11T10:39:55Z",
+        "default_branch": "main",
+        "description": "Chrome DevTools for coding agents",
+        "fork": false,
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "homepage": "https://developer.chrome.com/docs/devtools/agents",
+        "latest_release": "chrome-devtools-mcp-v1.15.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 75,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-03T15:55:33Z",
+        "readme_excerpt": "# Chrome DevTools for agents [![npm chrome-devtools-mcp package](https://img.shields.io/npm/v/chrome-devtools-mcp.svg)](https://npmjs.org/package/chrome-devtools-mcp) Chrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliab",
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ],
+        "updated_at": "2026-12-04T16:18:45Z"
+      },
+      "repo": {
+        "description": "Chrome DevTools for coding agents",
+        "forks": 4863,
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "language": "TypeScript",
+        "name": "chrome-devtools-mcp",
+        "owner": "ChromeDevTools",
+        "rank": 9,
+        "stars_today": 156,
+        "total_stars": 60508,
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.21,
+        "novelty": 2.8,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 76.51
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 156 stars today; score 76.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-12-02T10:40:06Z",
+        "default_branch": "main",
+        "description": "The Open Standard for Generative UI",
+        "fork": false,
+        "full_name": "thesysdev/openui",
+        "homepage": "https://www.openui.com",
+        "latest_release": "@openuidev/react-lang@1.2.1",
+        "license_spdx": "MIT",
+        "open_issues": 227,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-04T15:30:51Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\"> <img src=\"./assets/banner.png\" alt=\"OpenUI - The Open Standard for Generative UI\" width=\"100%\" style=\"cursor: pointer;\" > </a> # OpenUI - The Open Standard for Generative UI <p align=\"center\"> <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a> <a href=\"./LICENSE\"><img alt",
+        "topics": [
+          "ag-ui",
+          "agent",
+          "agents",
+          "ai",
+          "generative-ui",
+          "javascript",
+          "langchain",
+          "llm",
+          "mastra",
+          "react"
+        ],
+        "updated_at": "2026-12-04T16:17:02Z"
+      },
+      "repo": {
+        "description": "The Open Standard for Generative UI",
+        "forks": 1159,
+        "full_name": "thesysdev/openui",
+        "language": "TypeScript",
+        "name": "openui",
+        "owner": "thesysdev",
+        "rank": 3,
+        "stars_today": 222,
+        "total_stars": 16916,
+        "url": "https://github.com/thesysdev/openui"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.82,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 76.12
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 222 stars today; score 76.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-12-28T03:31:08Z",
+        "default_branch": "main",
+        "description": "TradingAgents: Towards Agentic Finance Research",
+        "fork": false,
+        "full_name": "TauricResearch/TradingAgents",
+        "homepage": "https://tauric.ai",
+        "latest_release": "v1.0.1",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 165,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-01T22:10:33Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://tauric.ai/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/tauric-logo-dark.svg\"> <img src=\"assets/tauric-logo.svg\" alt=\"Tauric Research\" width=\"60%\"> </picture> </a> </p> <p align=\"center\"> <a href=\"https://arxiv.org/abs/2412.20138\"><img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-2412.20138-B31B1B?logo=arxiv\"/></a> <a href=\"https://x.com/TauricResearch\"><img alt=\"X\" src=\"https://img.shields.io/badge/X-TauricResearch-white?logo",
+        "topics": [
+          "agent",
+          "finance",
+          "llm",
+          "multiagent",
+          "trading"
+        ],
+        "updated_at": "2026-12-04T16:18:33Z"
+      },
+      "repo": {
+        "description": "TradingAgents: Towards Agentic Finance Research",
+        "forks": 23862,
+        "full_name": "TauricResearch/TradingAgents",
+        "language": "TypeScript",
+        "name": "TradingAgents",
+        "owner": "TauricResearch",
+        "rank": 10,
+        "stars_today": 212,
+        "total_stars": 124884,
+        "url": "https://github.com/TauricResearch/TradingAgents"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.7,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 75.0
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: TypeScript project with 212 stars today; score 75.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-07-20T01:52:32Z",
+        "default_branch": "main",
+        "description": null,
+        "fork": false,
+        "full_name": "andrewyng/openworker",
+        "homepage": "http://openworker.com",
+        "latest_release": "v0.3.1",
+        "license_spdx": "MIT",
+        "open_issues": 458,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-04T06:07:15Z",
+        "readme_excerpt": "<h1 align=\"center\">OpenWorker</h1> <p align=\"center\"><strong>A Desktop App for everyday work.<br>A Harness SDK to power your AI ideas.</strong></p> <p align=\"center\"><strong><a href=\"https://openworker.com\">openworker.com</a></strong> \u00b7 <a href=\"#use-the-openworker-desktop-app\">Desktop App</a> \u00b7 <a href=\"#build-agentic-apps-using-openworker-harness-sdk\">Harness SDK</a> \u00b7 <a href=\"https://github.com/andrewyng/openworker/issues\">Issues</a></p> <p align=\"center\"><a href=\"https://trendshift.io/repos",
+        "topics": [],
+        "updated_at": "2026-12-04T16:16:08Z"
+      },
+      "repo": {
+        "description": "",
+        "forks": 2917,
+        "full_name": "andrewyng/openworker",
+        "language": "Python",
+        "name": "openworker",
+        "owner": "andrewyng",
+        "rank": 4,
+        "stars_today": 291,
+        "total_stars": 20272,
+        "url": "https://github.com/andrewyng/openworker"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 4.9,
+        "momentum": 6.46,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 64.21
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 291 stars today; score 64.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-18T13:42:14Z",
+        "default_branch": "main",
+        "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "fork": false,
+        "full_name": "ravindu644/Droidspaces-OSS",
+        "homepage": "https://www.droidspaces.org",
+        "latest_release": "v7.2.0",
+        "license_spdx": "GPL-3.0",
+        "open_issues": 5,
+        "primary_language": "Kotlin",
+        "pushed_at": "2026-12-04T09:21:24Z",
+        "readme_excerpt": "English | [\u7b80\u4f53\u4e2d\u6587](./Documentation/zh-CN/README.md) <img src=\"Documentation/resources/readme/hero.png\" alt=\"Real Linux on Android, systemd and all. Droidspaces runs full Linux distributions directly on your phone's own kernel.\" width=\"100%\"> [![Latest release](https://img.shields.io/github/v/release/ravindu644/Droidspaces-OSS?label=Release&style=for-the-badge)](https://github.com/ravindu644/Droidspaces-OSS/releases/latest) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?sty",
+        "topics": [
+          "android",
+          "containerization",
+          "docker",
+          "droidspaces",
+          "kernelsu",
+          "lxc",
+          "namespaces",
+          "rooting"
+        ],
+        "updated_at": "2026-12-04T16:14:07Z"
+      },
+      "repo": {
+        "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "forks": 320,
+        "full_name": "ravindu644/Droidspaces-OSS",
+        "language": "Kotlin",
+        "name": "Droidspaces-OSS",
+        "owner": "ravindu644",
+        "rank": 6,
+        "stars_today": 134,
+        "total_stars": 2963,
+        "url": "https://github.com/ravindu644/Droidspaces-OSS"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.39,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 63.98
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Kotlin project with 134 stars today; score 64.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2021-06-27T19:16:24Z",
+        "default_branch": "main",
+        "description": "\ud83c\udf93 Um caminho para a educa\u00e7\u00e3o autodidata em Ci\u00eancia da Computa\u00e7\u00e3o!",
+        "fork": false,
+        "full_name": "Universidade-Livre/ciencia-da-computacao",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 10,
+        "primary_language": null,
+        "pushed_at": "2026-05-20T23:56:38Z",
+        "readme_excerpt": "<!-- MIT License Copyright (c) 2021 Universidade Brasileira Livre Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: T",
+        "topics": [
+          "awesome-list",
+          "brasil",
+          "ciencia-da-computacao",
+          "computer-science",
+          "curriculo",
+          "cursos",
+          "hacktoberfest"
+        ],
+        "updated_at": "2026-12-04T16:17:38Z"
+      },
+      "repo": {
+        "description": "\ud83c\udf93 Um caminho para a educa\u00e7\u00e3o autodidata em Ci\u00eancia da Computa\u00e7\u00e3o!",
+        "forks": 1711,
+        "full_name": "Universidade-Livre/ciencia-da-computacao",
+        "language": null,
+        "name": "ciencia-da-computacao",
+        "owner": "Universidade-Livre",
+        "rank": 5,
+        "stars_today": 58,
+        "total_stars": 21244,
+        "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.68,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 55.93
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Unknown project with 58 stars today; score 55.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2010-12-19T15:16:43Z",
+        "default_branch": "master",
+        "description": "Bitcoin Core integration/staging tree",
+        "fork": false,
+        "full_name": "bitcoin/bitcoin",
+        "homepage": "https://bitcoincore.org/en/download",
+        "latest_release": "v32.1",
+        "license_spdx": "MIT",
+        "open_issues": 876,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-04T16:10:42Z",
+        "readme_excerpt": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? --------------------- Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is",
+        "topics": [
+          "bitcoin",
+          "c-plus-plus",
+          "cryptocurrency",
+          "cryptography",
+          "p2p"
+        ],
+        "updated_at": "2026-12-04T16:18:03Z"
+      },
+      "repo": {
+        "description": "Bitcoin Core integration/staging tree",
+        "forks": 39482,
+        "full_name": "bitcoin/bitcoin",
+        "language": "C++",
+        "name": "bitcoin",
+        "owner": "bitcoin",
+        "rank": 2,
+        "stars_today": 47,
+        "total_stars": 90931,
+        "url": "https://github.com/bitcoin/bitcoin"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.99,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 1.63,
+        "technical_quality": 14.0,
+        "total": 51.67
+      },
+      "tags": [
+        "Try Today"
+      ],
+      "verdict": "Try Today: C++ project with 47 stars today; score 51.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-23T01:57:42Z",
+        "default_branch": "main",
+        "description": "Cursor plugin specification and official plugins",
+        "fork": false,
+        "full_name": "cursor/plugins",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 751,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-04T11:29:23Z",
+        "readme_excerpt": "# Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. ## Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |",
+        "topics": [],
+        "updated_at": "2026-12-04T16:14:35Z"
+      },
+      "repo": {
+        "description": "Cursor plugin specification and official plugins",
+        "forks": 2589,
+        "full_name": "cursor/plugins",
+        "language": "TypeScript",
+        "name": "plugins",
+        "owner": "cursor",
+        "rank": 8,
+        "stars_today": 279,
+        "total_stars": 21570,
+        "url": "https://github.com/cursor/plugins"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.75,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 2.8,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.2,
+        "total": 46.72
+      },
+      "tags": [
+        "DevTools"
+      ],
+      "verdict": "DevTools: TypeScript project with 279 stars today; score 46.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 28627,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 1,
+        "stars_today": 743,
+        "total_stars": 339214,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 12.0,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 44.95
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 743 stars today; score 45.0/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Infisical",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "forks": 2529,
+        "full_name": "sponsors/Infisical",
+        "language": "TypeScript",
+        "name": "Infisical",
+        "owner": "sponsors",
+        "rank": 7,
+        "stars_today": 102,
+        "total_stars": 31196,
+        "url": "https://github.com/sponsors/Infisical"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.89,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 42.04
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: TypeScript project with 102 stars today; score 42.0/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-04",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is ChromeDevTools/chrome-devtools-mcp."
+}
