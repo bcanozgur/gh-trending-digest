@@ -1,0 +1,33 @@
+GitHub Trending: AI workflow signal - 2026-12-05
+
+Today leans toward AI workflow signal; the strongest pick is jundot/omlx.
+
+Top picks
+1. jundot/omlx - 74.1/100
+   https://github.com/jundot/omlx
+   AI Workflow, DevTools: Python project with 75 stars today; score 74.1/100.
+2. Alishahryar1/free-claude-code - 63.7/100
+   https://github.com/Alishahryar1/free-claude-code
+   AI Workflow, DevTools: Python project with 388 stars today; score 63.7/100.
+3. figma/mcp-server-guide - 62.2/100
+   https://github.com/figma/mcp-server-guide
+   AI Workflow, DevTools: Python project with 36 stars today; score 62.2/100.
+4. ggml-org/llama.cpp - 59.7/100
+   https://github.com/ggml-org/llama.cpp
+   AI Workflow, Try Today: C++ project with 169 stars today; score 59.7/100.
+5. sponsors/Niko1221 - 55.9/100
+   https://github.com/sponsors/Niko1221
+   AI Workflow, DevTools: C++ project with 787 stars today; score 55.9/100.
+   Caution: Production readiness is unclear.
+
+Full reviewed list
+- jundot/omlx: 74.1/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 75 stars today; score 74.1/100.
+- Alishahryar1/free-claude-code: 63.7/100 [AI Workflow, DevTools, Deep Dive] AI Workflow, DevTools: Python project with 388 stars today; score 63.7/100.
+- figma/mcp-server-guide: 62.2/100 [AI Workflow, DevTools, Deep Dive] AI Workflow, DevTools: Python project with 36 stars today; score 62.2/100.
+- ggml-org/llama.cpp: 59.7/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: C++ project with 169 stars today; score 59.7/100.
+- sponsors/Niko1221: 55.9/100 [AI Workflow, DevTools, Deep Dive, Hype Risk] AI Workflow, DevTools: C++ project with 787 stars today; score 55.9/100.
+- ArnasDon/wacrm: 55.8/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 156 stars today; score 55.8/100.
+- sponsors/unslothai: 46.8/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Python project with 175 stars today; score 46.8/100.
+- sponsors/VoltAgent: 43.9/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Unknown project with 1682 stars today; score 43.9/100.
+
+Generated for 2026-12-05 from GitHub Trending daily.

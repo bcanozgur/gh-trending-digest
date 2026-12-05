@@ -1,0 +1,1169 @@
+{
+  "date": "2026-12-05",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-13T14:13:27Z",
+        "default_branch": "main",
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "fork": false,
+        "full_name": "jundot/omlx",
+        "homepage": "https://omlx.ai",
+        "latest_release": "v0.8.5",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 509,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-05T11:41:35Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/icon-rounded-dark.svg\" width=\"140\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/images/icon-rounded-light.svg\" width=\"140\"> <img alt=\"oMLX\" src=\"docs/images/icon-rounded-light.svg\" width=\"140\"> </picture> </p> <h1 align=\"center\">oMLX</h1> <p align=\"center\"><b>LLM inference, optimized for your Mac</b><br>Continuous batching and tiered KV caching, managed directly from your menu bar.</p> <p",
+        "topics": [
+          "apple-silicon",
+          "inference-server",
+          "llm",
+          "macos",
+          "mlx",
+          "openai-api"
+        ],
+        "updated_at": "2026-12-05T16:28:45Z"
+      },
+      "repo": {
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "forks": 2310,
+        "full_name": "jundot/omlx",
+        "language": "Python",
+        "name": "omlx",
+        "owner": "jundot",
+        "rank": 2,
+        "stars_today": 75,
+        "total_stars": 24372,
+        "url": "https://github.com/jundot/omlx"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.83,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 74.13
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 75 stars today; score 74.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-28T19:02:30Z",
+        "default_branch": "main",
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "fork": false,
+        "full_name": "Alishahryar1/free-claude-code",
+        "homepage": null,
+        "latest_release": "v6.19.71",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 459,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-03T22:46:42Z",
+        "readme_excerpt": "<div align=\"center\"> <h1> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/free-claude-code-wordmark-light.svg\"> <img src=\"assets/free-claude-code-wordmark-dark.svg\" alt=\"Free Claude Code\" width=\"610\"> </picture> </h1> [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-2e7d32.svg?style=for-the-badge)](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE) [![Python 3.14](https://img.shields.io/badge/python-3.14-3776ab.svg?style=for-the-badge&logo",
+        "topics": [],
+        "updated_at": "2026-12-05T16:30:03Z"
+      },
+      "repo": {
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "forks": 12001,
+        "full_name": "Alishahryar1/free-claude-code",
+        "language": "Python",
+        "name": "free-claude-code",
+        "owner": "Alishahryar1",
+        "rank": 10,
+        "stars_today": 388,
+        "total_stars": 77023,
+        "url": "https://github.com/Alishahryar1/free-claude-code"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.24,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.2,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 63.74
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 388 stars today; score 63.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-08-05T09:28:24Z",
+        "default_branch": "main",
+        "description": "A guide on how to use the Figma MCP server",
+        "fork": false,
+        "full_name": "figma/mcp-server-guide",
+        "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 18,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-03T14:28:26Z",
+        "readme_excerpt": "# Figma MCP Server Guide The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files. > [!NOTE] > Rate limits apply to Figma MCP server tools that read data from Figma. Some tools, such as those that write to Figma files, are exempt from the rate limits. > <br><br> > Users on the Starter plan or with View or Collab seats on paid plans will be limited to up to 6 tool calls per month. > <br",
+        "topics": [],
+        "updated_at": "2026-12-05T16:28:10Z"
+      },
+      "repo": {
+        "description": "A guide on how to use the Figma MCP server",
+        "forks": 251,
+        "full_name": "figma/mcp-server-guide",
+        "language": "Python",
+        "name": "mcp-server-guide",
+        "owner": "figma",
+        "rank": 11,
+        "stars_today": 36,
+        "total_stars": 2329,
+        "url": "https://github.com/figma/mcp-server-guide"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.34,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 3.85,
+        "strategic_relevance": 5.53,
+        "technical_quality": 11.2,
+        "total": 62.19
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 36 stars today; score 62.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-03-10T18:58:00Z",
+        "default_branch": "master",
+        "description": "LLM inference in C/C++",
+        "fork": false,
+        "full_name": "ggml-org/llama.cpp",
+        "homepage": "https://llama.app",
+        "latest_release": "v1.1.1",
+        "license_spdx": "MIT",
+        "open_issues": 2844,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-05T15:41:00Z",
+        "readme_excerpt": "# llama.cpp ![llama.cpp](https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/cover/llama-cpp/cover-llama-cpp-dark.svg) <div align=\"center\"> <b>LLM inference in C/C++</b> [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT) [![Release](https://img.shields.io/github/v/release/ggml-org/llama.cpp?color=brightgreen)](https://github.com/ggml-org/llama.cpp/releases?q=tag:v1) [![Nightly](https://img.shields.io/github/v/re",
+        "topics": [
+          "ggml"
+        ],
+        "updated_at": "2026-12-05T16:25:50Z"
+      },
+      "repo": {
+        "description": "LLM inference in C/C++",
+        "forks": 26602,
+        "full_name": "ggml-org/llama.cpp",
+        "language": "C++",
+        "name": "llama.cpp",
+        "owner": "ggml-org",
+        "rank": 7,
+        "stars_today": 169,
+        "total_stars": 137493,
+        "url": "https://github.com/ggml-org/llama.cpp"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.58,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 59.68
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: C++ project with 169 stars today; score 59.7/100."
+    },
+    {
+      "caution": "Production readiness is unclear.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Niko1221",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "forks": 5944,
+        "full_name": "sponsors/Niko1221",
+        "language": "C++",
+        "name": "Niko1221",
+        "owner": "sponsors",
+        "rank": 6,
+        "stars_today": 787,
+        "total_stars": 51693,
+        "url": "https://github.com/sponsors/Niko1221"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 4.06,
+        "momentum": 6.81,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 55.92
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: C++ project with 787 stars today; score 55.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-16T14:04:40Z",
+        "default_branch": "main",
+        "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "fork": false,
+        "full_name": "ArnasDon/wacrm",
+        "homepage": "https://wacrm.tech",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 31,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-04T13:25:11Z",
+        "readme_excerpt": "# wacrm \u2014 open-source WhatsApp CRM > Free, MIT-licensed, self-hosted CRM for WhatsApp\u00ae \u2014 shared inbox, > contacts, sales pipelines, broadcasts, and no-code automations on the > official WhatsApp Business API. Fork it, brand it, host it. **Website and docs: [wacrm.tech](https://wacrm.tech)** \u00b7 [Docs](https://wacrm.tech/docs) \u00b7 [Compare with Kommo, Trengo, Chatwoot and others](https://wacrm.tech/alternatives) \u00b7 [Guides](https://wacrm.tech/blog) <p align=\"center\"> <a href=\"https://www.hostinger.com",
+        "topics": [
+          "crm",
+          "crm-template",
+          "mcp-server",
+          "nextjs",
+          "no-code",
+          "open-source-crm",
+          "sales-pipeline",
+          "self-hosted",
+          "shared-inbox",
+          "supabase",
+          "team-inbox",
+          "typescript",
+          "whatsapp",
+          "whatsapp-business-api",
+          "whatsapp-cloud-api",
+          "whatsapp-crm"
+        ],
+        "updated_at": "2026-12-05T16:26:11Z"
+      },
+      "repo": {
+        "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "forks": 7288,
+        "full_name": "ArnasDon/wacrm",
+        "language": "TypeScript",
+        "name": "wacrm",
+        "owner": "ArnasDon",
+        "rank": 14,
+        "stars_today": 156,
+        "total_stars": 3156,
+        "url": "https://github.com/ArnasDon/wacrm"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.51,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 55.81
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 156 stars today; score 55.8/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/unslothai",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "forks": 7620,
+        "full_name": "sponsors/unslothai",
+        "language": "Python",
+        "name": "unslothai",
+        "owner": "sponsors",
+        "rank": 3,
+        "stars_today": 175,
+        "total_stars": 81054,
+        "url": "https://github.com/sponsors/unslothai"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.19,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 46.84
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 175 stars today; score 46.8/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/VoltAgent",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "forks": 14735,
+        "full_name": "sponsors/VoltAgent",
+        "language": null,
+        "name": "VoltAgent",
+        "owner": "sponsors",
+        "rank": 13,
+        "stars_today": 1682,
+        "total_stars": 134342,
+        "url": "https://github.com/sponsors/VoltAgent"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 10.27,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 43.92
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Unknown project with 1682 stars today; score 43.9/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-09-11T10:39:55Z",
+        "default_branch": "main",
+        "description": "Chrome DevTools for coding agents",
+        "fork": false,
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "homepage": "https://developer.chrome.com/docs/devtools/agents",
+        "latest_release": "chrome-devtools-mcp-v1.15.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 78,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-03T15:55:33Z",
+        "readme_excerpt": "# Chrome DevTools for agents [![npm chrome-devtools-mcp package](https://img.shields.io/npm/v/chrome-devtools-mcp.svg)](https://npmjs.org/package/chrome-devtools-mcp) Chrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliab",
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ],
+        "updated_at": "2026-12-05T16:26:20Z"
+      },
+      "repo": {
+        "description": "Chrome DevTools for coding agents",
+        "forks": 4980,
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "language": "TypeScript",
+        "name": "chrome-devtools-mcp",
+        "owner": "ChromeDevTools",
+        "rank": 12,
+        "stars_today": 346,
+        "total_stars": 60868,
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.74,
+        "novelty": 2.8,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 76.04
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 346 stars today; score 76.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-13T14:13:27Z",
+        "default_branch": "main",
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "fork": false,
+        "full_name": "jundot/omlx",
+        "homepage": "https://omlx.ai",
+        "latest_release": "v0.8.5",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 509,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-05T11:41:35Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/icon-rounded-dark.svg\" width=\"140\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/images/icon-rounded-light.svg\" width=\"140\"> <img alt=\"oMLX\" src=\"docs/images/icon-rounded-light.svg\" width=\"140\"> </picture> </p> <h1 align=\"center\">oMLX</h1> <p align=\"center\"><b>LLM inference, optimized for your Mac</b><br>Continuous batching and tiered KV caching, managed directly from your menu bar.</p> <p",
+        "topics": [
+          "apple-silicon",
+          "inference-server",
+          "llm",
+          "macos",
+          "mlx",
+          "openai-api"
+        ],
+        "updated_at": "2026-12-05T16:28:45Z"
+      },
+      "repo": {
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "forks": 2310,
+        "full_name": "jundot/omlx",
+        "language": "Python",
+        "name": "omlx",
+        "owner": "jundot",
+        "rank": 2,
+        "stars_today": 75,
+        "total_stars": 24372,
+        "url": "https://github.com/jundot/omlx"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.83,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 74.13
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 75 stars today; score 74.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-12-02T10:40:06Z",
+        "default_branch": "main",
+        "description": "The Open Standard for Generative UI",
+        "fork": false,
+        "full_name": "thesysdev/openui",
+        "homepage": "https://www.openui.com",
+        "latest_release": "@openuidev/devtools@0.3.2",
+        "license_spdx": "MIT",
+        "open_issues": 229,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-05T16:13:02Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\"> <img src=\"./assets/banner.png\" alt=\"OpenUI - The Open Standard for Generative UI\" width=\"100%\" style=\"cursor: pointer;\" > </a> # OpenUI - The Open Standard for Generative UI <p align=\"center\"> <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a> <a href=\"./LICENSE\"><img alt",
+        "topics": [
+          "ag-ui",
+          "agent",
+          "agents",
+          "ai",
+          "generative-ui",
+          "javascript",
+          "langchain",
+          "llm",
+          "mastra",
+          "react"
+        ],
+        "updated_at": "2026-12-05T16:29:59Z"
+      },
+      "repo": {
+        "description": "The Open Standard for Generative UI",
+        "forks": 1280,
+        "full_name": "thesysdev/openui",
+        "language": "TypeScript",
+        "name": "openui",
+        "owner": "thesysdev",
+        "rank": 9,
+        "stars_today": 969,
+        "total_stars": 17896,
+        "url": "https://github.com/thesysdev/openui"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.29,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 72.39
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 969 stars today; score 72.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-28T19:02:30Z",
+        "default_branch": "main",
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "fork": false,
+        "full_name": "Alishahryar1/free-claude-code",
+        "homepage": null,
+        "latest_release": "v6.19.71",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 459,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-03T22:46:42Z",
+        "readme_excerpt": "<div align=\"center\"> <h1> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/free-claude-code-wordmark-light.svg\"> <img src=\"assets/free-claude-code-wordmark-dark.svg\" alt=\"Free Claude Code\" width=\"610\"> </picture> </h1> [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-2e7d32.svg?style=for-the-badge)](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE) [![Python 3.14](https://img.shields.io/badge/python-3.14-3776ab.svg?style=for-the-badge&logo",
+        "topics": [],
+        "updated_at": "2026-12-05T16:30:03Z"
+      },
+      "repo": {
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "forks": 12001,
+        "full_name": "Alishahryar1/free-claude-code",
+        "language": "Python",
+        "name": "free-claude-code",
+        "owner": "Alishahryar1",
+        "rank": 10,
+        "stars_today": 388,
+        "total_stars": 77023,
+        "url": "https://github.com/Alishahryar1/free-claude-code"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.24,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.2,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 63.74
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 388 stars today; score 63.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-08-05T09:28:24Z",
+        "default_branch": "main",
+        "description": "A guide on how to use the Figma MCP server",
+        "fork": false,
+        "full_name": "figma/mcp-server-guide",
+        "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 18,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-03T14:28:26Z",
+        "readme_excerpt": "# Figma MCP Server Guide The Figma MCP server brings Figma directly into your workflow by providing important design information and context to AI agents generating code from Figma design files. > [!NOTE] > Rate limits apply to Figma MCP server tools that read data from Figma. Some tools, such as those that write to Figma files, are exempt from the rate limits. > <br><br> > Users on the Starter plan or with View or Collab seats on paid plans will be limited to up to 6 tool calls per month. > <br",
+        "topics": [],
+        "updated_at": "2026-12-05T16:28:10Z"
+      },
+      "repo": {
+        "description": "A guide on how to use the Figma MCP server",
+        "forks": 251,
+        "full_name": "figma/mcp-server-guide",
+        "language": "Python",
+        "name": "mcp-server-guide",
+        "owner": "figma",
+        "rank": 11,
+        "stars_today": 36,
+        "total_stars": 2329,
+        "url": "https://github.com/figma/mcp-server-guide"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.34,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 3.85,
+        "strategic_relevance": 5.53,
+        "technical_quality": 11.2,
+        "total": 62.19
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 36 stars today; score 62.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-03-10T18:58:00Z",
+        "default_branch": "master",
+        "description": "LLM inference in C/C++",
+        "fork": false,
+        "full_name": "ggml-org/llama.cpp",
+        "homepage": "https://llama.app",
+        "latest_release": "v1.1.1",
+        "license_spdx": "MIT",
+        "open_issues": 2844,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-05T15:41:00Z",
+        "readme_excerpt": "# llama.cpp ![llama.cpp](https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/cover/llama-cpp/cover-llama-cpp-dark.svg) <div align=\"center\"> <b>LLM inference in C/C++</b> [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT) [![Release](https://img.shields.io/github/v/release/ggml-org/llama.cpp?color=brightgreen)](https://github.com/ggml-org/llama.cpp/releases?q=tag:v1) [![Nightly](https://img.shields.io/github/v/re",
+        "topics": [
+          "ggml"
+        ],
+        "updated_at": "2026-12-05T16:25:50Z"
+      },
+      "repo": {
+        "description": "LLM inference in C/C++",
+        "forks": 26602,
+        "full_name": "ggml-org/llama.cpp",
+        "language": "C++",
+        "name": "llama.cpp",
+        "owner": "ggml-org",
+        "rank": 7,
+        "stars_today": 169,
+        "total_stars": 137493,
+        "url": "https://github.com/ggml-org/llama.cpp"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.58,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 59.68
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: C++ project with 169 stars today; score 59.7/100."
+    },
+    {
+      "caution": "Production readiness is unclear.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Niko1221",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "forks": 5944,
+        "full_name": "sponsors/Niko1221",
+        "language": "C++",
+        "name": "Niko1221",
+        "owner": "sponsors",
+        "rank": 6,
+        "stars_today": 787,
+        "total_stars": 51693,
+        "url": "https://github.com/sponsors/Niko1221"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 4.06,
+        "momentum": 6.81,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 55.92
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: C++ project with 787 stars today; score 55.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-16T14:04:40Z",
+        "default_branch": "main",
+        "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "fork": false,
+        "full_name": "ArnasDon/wacrm",
+        "homepage": "https://wacrm.tech",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 31,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-04T13:25:11Z",
+        "readme_excerpt": "# wacrm \u2014 open-source WhatsApp CRM > Free, MIT-licensed, self-hosted CRM for WhatsApp\u00ae \u2014 shared inbox, > contacts, sales pipelines, broadcasts, and no-code automations on the > official WhatsApp Business API. Fork it, brand it, host it. **Website and docs: [wacrm.tech](https://wacrm.tech)** \u00b7 [Docs](https://wacrm.tech/docs) \u00b7 [Compare with Kommo, Trengo, Chatwoot and others](https://wacrm.tech/alternatives) \u00b7 [Guides](https://wacrm.tech/blog) <p align=\"center\"> <a href=\"https://www.hostinger.com",
+        "topics": [
+          "crm",
+          "crm-template",
+          "mcp-server",
+          "nextjs",
+          "no-code",
+          "open-source-crm",
+          "sales-pipeline",
+          "self-hosted",
+          "shared-inbox",
+          "supabase",
+          "team-inbox",
+          "typescript",
+          "whatsapp",
+          "whatsapp-business-api",
+          "whatsapp-cloud-api",
+          "whatsapp-crm"
+        ],
+        "updated_at": "2026-12-05T16:26:11Z"
+      },
+      "repo": {
+        "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "forks": 7288,
+        "full_name": "ArnasDon/wacrm",
+        "language": "TypeScript",
+        "name": "wacrm",
+        "owner": "ArnasDon",
+        "rank": 14,
+        "stars_today": 156,
+        "total_stars": 3156,
+        "url": "https://github.com/ArnasDon/wacrm"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.51,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 55.81
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 156 stars today; score 55.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2010-12-19T15:16:43Z",
+        "default_branch": "master",
+        "description": "Bitcoin Core integration/staging tree",
+        "fork": false,
+        "full_name": "bitcoin/bitcoin",
+        "homepage": "https://bitcoincore.org/en/download",
+        "latest_release": "v32.1",
+        "license_spdx": "MIT",
+        "open_issues": 882,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-05T15:06:21Z",
+        "readme_excerpt": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? --------------------- Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is",
+        "topics": [
+          "bitcoin",
+          "c-plus-plus",
+          "cryptocurrency",
+          "cryptography",
+          "p2p"
+        ],
+        "updated_at": "2026-12-05T16:24:56Z"
+      },
+      "repo": {
+        "description": "Bitcoin Core integration/staging tree",
+        "forks": 39605,
+        "full_name": "bitcoin/bitcoin",
+        "language": "C++",
+        "name": "bitcoin",
+        "owner": "bitcoin",
+        "rank": 5,
+        "stars_today": 309,
+        "total_stars": 91226,
+        "url": "https://github.com/bitcoin/bitcoin"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.57,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 1.86,
+        "technical_quality": 14.0,
+        "total": 47.28
+      },
+      "tags": [
+        "Try Today"
+      ],
+      "verdict": "Try Today: C++ project with 309 stars today; score 47.3/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/unslothai",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "forks": 7620,
+        "full_name": "sponsors/unslothai",
+        "language": "Python",
+        "name": "unslothai",
+        "owner": "sponsors",
+        "rank": 3,
+        "stars_today": 175,
+        "total_stars": 81054,
+        "url": "https://github.com/sponsors/unslothai"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.19,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 46.84
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 175 stars today; score 46.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-23T01:57:42Z",
+        "default_branch": "main",
+        "description": "Cursor plugin specification and official plugins",
+        "fork": false,
+        "full_name": "cursor/plugins",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 759,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-05T07:20:59Z",
+        "readme_excerpt": "# Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. ## Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |",
+        "topics": [],
+        "updated_at": "2026-12-05T16:26:12Z"
+      },
+      "repo": {
+        "description": "Cursor plugin specification and official plugins",
+        "forks": 2706,
+        "full_name": "cursor/plugins",
+        "language": "TypeScript",
+        "name": "plugins",
+        "owner": "cursor",
+        "rank": 8,
+        "stars_today": 276,
+        "total_stars": 21829,
+        "url": "https://github.com/cursor/plugins"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.97,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 2.8,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.2,
+        "total": 44.94
+      },
+      "tags": [
+        "DevTools"
+      ],
+      "verdict": "DevTools: TypeScript project with 276 stars today; score 44.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/VoltAgent",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "forks": 14735,
+        "full_name": "sponsors/VoltAgent",
+        "language": null,
+        "name": "VoltAgent",
+        "owner": "sponsors",
+        "rank": 13,
+        "stars_today": 1682,
+        "total_stars": 134342,
+        "url": "https://github.com/sponsors/VoltAgent"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 10.27,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 43.92
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Unknown project with 1682 stars today; score 43.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 28830,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 4,
+        "stars_today": 1117,
+        "total_stars": 340198,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 8.75,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 41.7
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 1117 stars today; score 41.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Infisical",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "forks": 2665,
+        "full_name": "sponsors/Infisical",
+        "language": "TypeScript",
+        "name": "Infisical",
+        "owner": "sponsors",
+        "rank": 1,
+        "stars_today": 513,
+        "total_stars": 31749,
+        "url": "https://github.com/sponsors/Infisical"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.16,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 39.11
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: TypeScript project with 513 stars today; score 39.1/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-05",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is jundot/omlx."
+}
