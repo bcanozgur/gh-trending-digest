@@ -1,0 +1,22 @@
+GitHub Trending: daily developer signal - 2026-12-06
+
+Today leans toward daily developer signal; the strongest pick is RinDig/icm-architect.
+
+Top picks
+1. RinDig/icm-architect - 77.5/100
+   https://github.com/RinDig/icm-architect
+   AI Workflow, DevTools: Python project with 2810 stars today; score 77.5/100.
+2. BitterSecurity/Decepticon - 70.9/100
+   https://github.com/BitterSecurity/Decepticon
+   AI Workflow, DevTools: Python project with 73 stars today; score 70.9/100.
+3. sponsors/debpalash - 25.4/100
+   https://github.com/sponsors/debpalash
+   Watch, Hype Risk: Python project with 736 stars today; score 25.4/100.
+   Caution: Weak onboarding evidence.
+
+Full reviewed list
+- RinDig/icm-architect: 77.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 2810 stars today; score 77.5/100.
+- BitterSecurity/Decepticon: 70.9/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 73 stars today; score 70.9/100.
+- sponsors/debpalash: 25.4/100 [Watch, Hype Risk] Watch, Hype Risk: Python project with 736 stars today; score 25.4/100.
+
+Generated for 2026-12-06 from GitHub Trending daily.
