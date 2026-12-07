@@ -1,0 +1,1236 @@
+{
+  "date": "2026-12-07",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-15T05:27:37Z",
+        "default_branch": "main",
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "fork": false,
+        "full_name": "tt-a1i/archify",
+        "homepage": "https://archify.si",
+        "latest_release": "v3.3.5",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 371,
+        "primary_language": "JavaScript",
+        "pushed_at": "2026-12-07T16:32:56Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/archify-lockup-dark.svg\" /> <img src=\"docs/assets/archify-lockup-light.svg\" alt=\"Archify\" width=\"440\" height=\"121\" /> </picture> </p> <h3 align=\"center\">Turn anything you want to understand, plan, or share into an interactive visual.</h3> <p align=\"center\"><img src=\"docs/assets/archify-readme-hero.png\" alt=\"Archify \u2014 interactive diagrams\" width=\"960\" /></p> <p align=\"center\"><strong>Official channels\uff1a</",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "architecture-diagram",
+          "claude-code",
+          "claude-skills",
+          "code-analysis",
+          "codex",
+          "coding-agents",
+          "deepseek-harness",
+          "developer-tools",
+          "diagrams",
+          "diagrams-as-code",
+          "dsh-plugin",
+          "flowchart",
+          "llm",
+          "mermaid",
+          "opencode",
+          "software-architecture",
+          "system-design",
+          "visualization"
+        ],
+        "updated_at": "2026-12-07T20:57:30Z"
+      },
+      "repo": {
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "forks": 7229,
+        "full_name": "tt-a1i/archify",
+        "language": "JavaScript",
+        "name": "archify",
+        "owner": "tt-a1i",
+        "rank": 15,
+        "stars_today": 713,
+        "total_stars": 105293,
+        "url": "https://github.com/tt-a1i/archify"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.69,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.74
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 713 stars today; score 74.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-12T09:06:26Z",
+        "default_branch": "main",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "fork": false,
+        "full_name": "magnitudedev/magnitude",
+        "homepage": "https://magnitude.dev",
+        "latest_release": "@magnitudedev/cli@0.3.19",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 67,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-07T20:33:59Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/icon-dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/brand/icon-light.svg\"> <img alt=\"Magnitude icon\" src=\"assets/brand/icon-light.svg\" width=\"120\"> </picture> </p> <h1 align=\"center\">Magnitude</h1> <p align=\"center\"><strong>Run powerful open models on the hardware you already own</strong></p> <p align=\"center\"> <a href=\"https://magnitude.dev/download\"><img src=\"https://img.shie",
+        "topics": [],
+        "updated_at": "2026-12-07T20:56:03Z"
+      },
+      "repo": {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "forks": 902,
+        "full_name": "magnitudedev/magnitude",
+        "language": "Rust",
+        "name": "magnitude",
+        "owner": "magnitudedev",
+        "rank": 7,
+        "stars_today": 1026,
+        "total_stars": 11613,
+        "url": "https://github.com/magnitudedev/magnitude"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.76,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 71.56
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Rust project with 1026 stars today; score 71.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2015-01-02T00:31:34Z",
+        "default_branch": "master",
+        "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+        "fork": false,
+        "full_name": "lukasz-madon/awesome-remote-job",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 240,
+        "primary_language": null,
+        "pushed_at": "2026-09-21T15:00:51Z",
+        "readme_excerpt": "# Awesome Remote Job [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Track Awesome List](https://www.trackawesomelist.com/badge.svg)](https://www.trackawesomelist.com/lukasz-madon/awesome-remote-job/) A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecommuting) resources. ## Languages - [English (default)](README.md) - [Espa\u00f1ol](README.es.md) - [Fran\u00e7ais]",
+        "topics": [
+          "awesome",
+          "awesome-list",
+          "list"
+        ],
+        "updated_at": "2026-12-07T20:57:33Z"
+      },
+      "repo": {
+        "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+        "forks": 5230,
+        "full_name": "lukasz-madon/awesome-remote-job",
+        "language": null,
+        "name": "awesome-remote-job",
+        "owner": "lukasz-madon",
+        "rank": 10,
+        "stars_today": 1076,
+        "total_stars": 54094,
+        "url": "https://github.com/lukasz-madon/awesome-remote-job"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.48,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 2.8,
+        "strategic_relevance": 3.01,
+        "technical_quality": 9.1,
+        "total": 53.18
+      },
+      "tags": [
+        "AI Workflow"
+      ],
+      "verdict": "AI Workflow: Unknown project with 1076 stars today; score 53.2/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/jackwener",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+        "forks": 3170,
+        "full_name": "sponsors/jackwener",
+        "language": "JavaScript",
+        "name": "jackwener",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 217,
+        "total_stars": 32131,
+        "url": "https://github.com/sponsors/jackwener"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.66,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 41.51
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 217 stars today; score 41.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/jesdga95",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "forks": 751,
+        "full_name": "sponsors/jesdga95",
+        "language": "C++",
+        "name": "jesdga95",
+        "owner": "sponsors",
+        "rank": 6,
+        "stars_today": 304,
+        "total_stars": 3966,
+        "url": "https://github.com/sponsors/jesdga95"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.78,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 32.93
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: C++ project with 304 stars today; score 32.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/flectar",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+        "forks": 218,
+        "full_name": "sponsors/flectar",
+        "language": "Rust",
+        "name": "flectar",
+        "owner": "sponsors",
+        "rank": 11,
+        "stars_today": 268,
+        "total_stars": 2878,
+        "url": "https://github.com/sponsors/flectar"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.95,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 32.1
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 268 stars today; score 32.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/avelino",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "A curated list of awesome Go frameworks, libraries and software",
+        "forks": 13860,
+        "full_name": "sponsors/avelino",
+        "language": "Go",
+        "name": "avelino",
+        "owner": "sponsors",
+        "rank": 14,
+        "stars_today": 210,
+        "total_stars": 198149,
+        "url": "https://github.com/sponsors/avelino"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.35,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 28.96
+      },
+      "tags": [
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "DevTools, Watch: Go project with 210 stars today; score 29.0/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-09-11T10:39:55Z",
+        "default_branch": "main",
+        "description": "Chrome DevTools for coding agents",
+        "fork": false,
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "homepage": "https://developer.chrome.com/docs/devtools/agents",
+        "latest_release": "chrome-devtools-mcp-v1.15.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 79,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-07T16:16:41Z",
+        "readme_excerpt": "# Chrome DevTools for agents [![npm chrome-devtools-mcp package](https://img.shields.io/npm/v/chrome-devtools-mcp.svg)](https://npmjs.org/package/chrome-devtools-mcp) Chrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliab",
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ],
+        "updated_at": "2026-12-07T20:55:01Z"
+      },
+      "repo": {
+        "description": "Chrome DevTools for coding agents",
+        "forks": 5175,
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "language": "TypeScript",
+        "name": "chrome-devtools-mcp",
+        "owner": "ChromeDevTools",
+        "rank": 13,
+        "stars_today": 432,
+        "total_stars": 61722,
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.15,
+        "novelty": 2.8,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 75.45
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 432 stars today; score 75.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-15T05:27:37Z",
+        "default_branch": "main",
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "fork": false,
+        "full_name": "tt-a1i/archify",
+        "homepage": "https://archify.si",
+        "latest_release": "v3.3.5",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 371,
+        "primary_language": "JavaScript",
+        "pushed_at": "2026-12-07T16:32:56Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/archify-lockup-dark.svg\" /> <img src=\"docs/assets/archify-lockup-light.svg\" alt=\"Archify\" width=\"440\" height=\"121\" /> </picture> </p> <h3 align=\"center\">Turn anything you want to understand, plan, or share into an interactive visual.</h3> <p align=\"center\"><img src=\"docs/assets/archify-readme-hero.png\" alt=\"Archify \u2014 interactive diagrams\" width=\"960\" /></p> <p align=\"center\"><strong>Official channels\uff1a</",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "architecture-diagram",
+          "claude-code",
+          "claude-skills",
+          "code-analysis",
+          "codex",
+          "coding-agents",
+          "deepseek-harness",
+          "developer-tools",
+          "diagrams",
+          "diagrams-as-code",
+          "dsh-plugin",
+          "flowchart",
+          "llm",
+          "mermaid",
+          "opencode",
+          "software-architecture",
+          "system-design",
+          "visualization"
+        ],
+        "updated_at": "2026-12-07T20:57:30Z"
+      },
+      "repo": {
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "forks": 7229,
+        "full_name": "tt-a1i/archify",
+        "language": "JavaScript",
+        "name": "archify",
+        "owner": "tt-a1i",
+        "rank": 15,
+        "stars_today": 713,
+        "total_stars": 105293,
+        "url": "https://github.com/tt-a1i/archify"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.69,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.74
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 713 stars today; score 74.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-12-02T10:40:06Z",
+        "default_branch": "main",
+        "description": "The Open Standard for Generative UI",
+        "fork": false,
+        "full_name": "thesysdev/openui",
+        "homepage": "https://www.openui.com",
+        "latest_release": "@openuidev/vue-lang@1.3.0",
+        "license_spdx": "MIT",
+        "open_issues": 223,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-07T18:02:39Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\"> <img src=\"./assets/banner.png\" alt=\"OpenUI - The Open Standard for Generative UI\" width=\"100%\" style=\"cursor: pointer;\" > </a> # OpenUI - The Open Standard for Generative UI <p align=\"center\"> <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a> <a href=\"./LICENSE\"><img alt",
+        "topics": [
+          "ag-ui",
+          "agent",
+          "agents",
+          "ai",
+          "generative-ui",
+          "javascript",
+          "langchain",
+          "llm",
+          "mastra",
+          "react"
+        ],
+        "updated_at": "2026-12-07T20:56:08Z"
+      },
+      "repo": {
+        "description": "The Open Standard for Generative UI",
+        "forks": 1571,
+        "full_name": "thesysdev/openui",
+        "language": "TypeScript",
+        "name": "openui",
+        "owner": "thesysdev",
+        "rank": 4,
+        "stars_today": 1306,
+        "total_stars": 20445,
+        "url": "https://github.com/thesysdev/openui"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.02,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 72.12
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 1306 stars today; score 72.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-12T09:06:26Z",
+        "default_branch": "main",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "fork": false,
+        "full_name": "magnitudedev/magnitude",
+        "homepage": "https://magnitude.dev",
+        "latest_release": "@magnitudedev/cli@0.3.19",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 67,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-07T20:33:59Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/icon-dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/brand/icon-light.svg\"> <img alt=\"Magnitude icon\" src=\"assets/brand/icon-light.svg\" width=\"120\"> </picture> </p> <h1 align=\"center\">Magnitude</h1> <p align=\"center\"><strong>Run powerful open models on the hardware you already own</strong></p> <p align=\"center\"> <a href=\"https://magnitude.dev/download\"><img src=\"https://img.shie",
+        "topics": [],
+        "updated_at": "2026-12-07T20:56:03Z"
+      },
+      "repo": {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "forks": 902,
+        "full_name": "magnitudedev/magnitude",
+        "language": "Rust",
+        "name": "magnitude",
+        "owner": "magnitudedev",
+        "rank": 7,
+        "stars_today": 1026,
+        "total_stars": 11613,
+        "url": "https://github.com/magnitudedev/magnitude"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.76,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 71.56
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Rust project with 1026 stars today; score 71.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-07-18T14:11:04Z",
+        "default_branch": "main",
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "fork": false,
+        "full_name": "RinDig/icm-architect",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 23,
+        "primary_language": "Python",
+        "pushed_at": "2026-10-24T02:19:43Z",
+        "readme_excerpt": "# icm-architect An agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to. ICM (Interpretable Context Methodology) replaces orchestrati",
+        "topics": [],
+        "updated_at": "2026-12-07T20:56:29Z"
+      },
+      "repo": {
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "forks": 784,
+        "full_name": "RinDig/icm-architect",
+        "language": "Python",
+        "name": "icm-architect",
+        "owner": "RinDig",
+        "rank": 1,
+        "stars_today": 1292,
+        "total_stars": 8576,
+        "url": "https://github.com/RinDig/icm-architect"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.41,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 68.71
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 1292 stars today; score 68.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-13T14:13:27Z",
+        "default_branch": "main",
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "fork": false,
+        "full_name": "jundot/omlx",
+        "homepage": "https://omlx.ai",
+        "latest_release": "v0.8.6rc1",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 531,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-07T02:30:46Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/icon-rounded-dark.svg\" width=\"140\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/images/icon-rounded-light.svg\" width=\"140\"> <img alt=\"oMLX\" src=\"docs/images/icon-rounded-light.svg\" width=\"140\"> </picture> </p> <h1 align=\"center\">oMLX</h1> <p align=\"center\"><b>LLM inference, optimized for your Mac</b><br>Continuous batching and tiered KV caching, managed directly from your menu bar.</p> <p",
+        "topics": [
+          "apple-silicon",
+          "inference-server",
+          "llm",
+          "macos",
+          "mlx",
+          "openai-api"
+        ],
+        "updated_at": "2026-12-07T20:54:58Z"
+      },
+      "repo": {
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "forks": 2518,
+        "full_name": "jundot/omlx",
+        "language": "Python",
+        "name": "omlx",
+        "owner": "jundot",
+        "rank": 9,
+        "stars_today": 305,
+        "total_stars": 24992,
+        "url": "https://github.com/jundot/omlx"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.35,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 68.45
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 305 stars today; score 68.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-06-06T12:55:02Z",
+        "default_branch": "main",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "fork": false,
+        "full_name": "BitterSecurity/Decepticon",
+        "homepage": "https://decepticon.red",
+        "latest_release": "v2.2.2",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 24,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-07T20:41:45Z",
+        "readme_excerpt": "[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md) [![\ud55c\uad6d\uc5b4](https://img.shields.io/badge/Language-\ud55c\uad6d\uc5b4-red?style=for-the-badge)](README_KO.md) <div align=\"center\"> <img src=\"assets/logo_banner.png\" alt=\"Decepticon Logo\"> </div> <h1 align=\"center\">Decepticon \u2014 Autonomous Red Team Agent</h1> > **Project status:** Decepticon is being fully ported to Rust. A desktop app > for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI > remains ava",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "updated_at": "2026-12-07T20:49:32Z"
+      },
+      "repo": {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "forks": 1680,
+        "full_name": "BitterSecurity/Decepticon",
+        "language": "Python",
+        "name": "Decepticon",
+        "owner": "BitterSecurity",
+        "rank": 16,
+        "stars_today": 751,
+        "total_stars": 8440,
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.66,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 67.11
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 751 stars today; score 67.1/100."
+    },
+    {
+      "caution": "Production readiness is unclear.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Niko1221",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "forks": 6479,
+        "full_name": "sponsors/Niko1221",
+        "language": "C++",
+        "name": "Niko1221",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 2847,
+        "total_stars": 56027,
+        "url": "https://github.com/sponsors/Niko1221"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 4.06,
+        "momentum": 11.86,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 55.77
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: C++ project with 2847 stars today; score 55.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2015-01-02T00:31:34Z",
+        "default_branch": "master",
+        "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+        "fork": false,
+        "full_name": "lukasz-madon/awesome-remote-job",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 240,
+        "primary_language": null,
+        "pushed_at": "2026-09-21T15:00:51Z",
+        "readme_excerpt": "# Awesome Remote Job [![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Track Awesome List](https://www.trackawesomelist.com/badge.svg)](https://www.trackawesomelist.com/lukasz-madon/awesome-remote-job/) A curated list of awesome [remote working](https://en.wikipedia.org/wiki/Telecommuting) resources. ## Languages - [English (default)](README.md) - [Espa\u00f1ol](README.es.md) - [Fran\u00e7ais]",
+        "topics": [
+          "awesome",
+          "awesome-list",
+          "list"
+        ],
+        "updated_at": "2026-12-07T20:57:33Z"
+      },
+      "repo": {
+        "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+        "forks": 5230,
+        "full_name": "lukasz-madon/awesome-remote-job",
+        "language": null,
+        "name": "awesome-remote-job",
+        "owner": "lukasz-madon",
+        "rank": 10,
+        "stars_today": 1076,
+        "total_stars": 54094,
+        "url": "https://github.com/lukasz-madon/awesome-remote-job"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.48,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 2.8,
+        "strategic_relevance": 3.01,
+        "technical_quality": 9.1,
+        "total": 53.18
+      },
+      "tags": [
+        "AI Workflow"
+      ],
+      "verdict": "AI Workflow: Unknown project with 1076 stars today; score 53.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2010-12-19T15:16:43Z",
+        "default_branch": "master",
+        "description": "Bitcoin Core integration/staging tree",
+        "fork": false,
+        "full_name": "bitcoin/bitcoin",
+        "homepage": "https://bitcoincore.org/en/download",
+        "latest_release": "v32.1",
+        "license_spdx": "MIT",
+        "open_issues": 882,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-07T20:34:08Z",
+        "readme_excerpt": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? --------------------- Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core is",
+        "topics": [
+          "bitcoin",
+          "c-plus-plus",
+          "cryptocurrency",
+          "cryptography",
+          "p2p"
+        ],
+        "updated_at": "2026-12-07T20:26:44Z"
+      },
+      "repo": {
+        "description": "Bitcoin Core integration/staging tree",
+        "forks": 39831,
+        "full_name": "bitcoin/bitcoin",
+        "language": "C++",
+        "name": "bitcoin",
+        "owner": "bitcoin",
+        "rank": 3,
+        "stars_today": 573,
+        "total_stars": 92030,
+        "url": "https://github.com/bitcoin/bitcoin"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.0,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 2.04,
+        "technical_quality": 14.0,
+        "total": 47.89
+      },
+      "tags": [
+        "Try Today"
+      ],
+      "verdict": "Try Today: C++ project with 573 stars today; score 47.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/jackwener",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+        "forks": 3170,
+        "full_name": "sponsors/jackwener",
+        "language": "JavaScript",
+        "name": "jackwener",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 217,
+        "total_stars": 32131,
+        "url": "https://github.com/sponsors/jackwener"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.66,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 41.51
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 217 stars today; score 41.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/unslothai",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "forks": 7828,
+        "full_name": "sponsors/unslothai",
+        "language": "Python",
+        "name": "unslothai",
+        "owner": "sponsors",
+        "rank": 8,
+        "stars_today": 483,
+        "total_stars": 82059,
+        "url": "https://github.com/sponsors/unslothai"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.02,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 41.47
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 483 stars today; score 41.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Infisical",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "forks": 2884,
+        "full_name": "sponsors/Infisical",
+        "language": "TypeScript",
+        "name": "Infisical",
+        "owner": "sponsors",
+        "rank": 5,
+        "stars_today": 582,
+        "total_stars": 33017,
+        "url": "https://github.com/sponsors/Infisical"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.74,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 37.69
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: TypeScript project with 582 stars today; score 37.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/jesdga95",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "forks": 751,
+        "full_name": "sponsors/jesdga95",
+        "language": "C++",
+        "name": "jesdga95",
+        "owner": "sponsors",
+        "rank": 6,
+        "stars_today": 304,
+        "total_stars": 3966,
+        "url": "https://github.com/sponsors/jesdga95"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.78,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 32.93
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: C++ project with 304 stars today; score 32.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/flectar",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+        "forks": 218,
+        "full_name": "sponsors/flectar",
+        "language": "Rust",
+        "name": "flectar",
+        "owner": "sponsors",
+        "rank": 11,
+        "stars_today": 268,
+        "total_stars": 2878,
+        "url": "https://github.com/sponsors/flectar"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.95,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 32.1
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 268 stars today; score 32.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/avelino",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "A curated list of awesome Go frameworks, libraries and software",
+        "forks": 13860,
+        "full_name": "sponsors/avelino",
+        "language": "Go",
+        "name": "avelino",
+        "owner": "sponsors",
+        "rank": 14,
+        "stars_today": 210,
+        "total_stars": 198149,
+        "url": "https://github.com/sponsors/avelino"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.35,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 28.96
+      },
+      "tags": [
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "DevTools, Watch: Go project with 210 stars today; score 29.0/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-07",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is tt-a1i/archify."
+}

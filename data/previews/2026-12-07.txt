@@ -1,0 +1,33 @@
+GitHub Trending: AI workflow signal - 2026-12-07
+
+Today leans toward AI workflow signal; the strongest pick is tt-a1i/archify.
+
+Top picks
+1. tt-a1i/archify - 74.7/100
+   https://github.com/tt-a1i/archify
+   AI Workflow, DevTools: JavaScript project with 713 stars today; score 74.7/100.
+2. magnitudedev/magnitude - 71.6/100
+   https://github.com/magnitudedev/magnitude
+   AI Workflow, Try Today: Rust project with 1026 stars today; score 71.6/100.
+3. lukasz-madon/awesome-remote-job - 53.2/100
+   https://github.com/lukasz-madon/awesome-remote-job
+   AI Workflow: Unknown project with 1076 stars today; score 53.2/100.
+4. sponsors/jackwener - 41.5/100
+   https://github.com/sponsors/jackwener
+   AI Workflow, DevTools: JavaScript project with 217 stars today; score 41.5/100.
+   Caution: Weak onboarding evidence.
+5. sponsors/jesdga95 - 32.9/100
+   https://github.com/sponsors/jesdga95
+   AI Workflow, Watch: C++ project with 304 stars today; score 32.9/100.
+   Caution: Weak onboarding evidence.
+
+Full reviewed list
+- tt-a1i/archify: 74.7/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: JavaScript project with 713 stars today; score 74.7/100.
+- magnitudedev/magnitude: 71.6/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Rust project with 1026 stars today; score 71.6/100.
+- lukasz-madon/awesome-remote-job: 53.2/100 [AI Workflow] AI Workflow: Unknown project with 1076 stars today; score 53.2/100.
+- sponsors/jackwener: 41.5/100 [AI Workflow, DevTools, Watch, Hype Risk] AI Workflow, DevTools: JavaScript project with 217 stars today; score 41.5/100.
+- sponsors/jesdga95: 32.9/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: C++ project with 304 stars today; score 32.9/100.
+- sponsors/flectar: 32.1/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Rust project with 268 stars today; score 32.1/100.
+- sponsors/avelino: 29.0/100 [DevTools, Watch, Hype Risk] DevTools, Watch: Go project with 210 stars today; score 29.0/100.
+
+Generated for 2026-12-07 from GitHub Trending daily.
