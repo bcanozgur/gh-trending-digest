@@ -1,0 +1,34 @@
+GitHub Trending: AI workflow signal - 2026-12-08
+
+Today leans toward AI workflow signal; the strongest pick is ruvnet/ruflo.
+
+Top picks
+1. ruvnet/ruflo - 78.2/100
+   https://github.com/ruvnet/ruflo
+   AI Workflow, DevTools: TypeScript project with 222 stars today; score 78.2/100.
+2. goharbor/harbor - 67.1/100
+   https://github.com/goharbor/harbor
+   AI Workflow, DevTools: Go project with 22 stars today; score 67.1/100.
+3. rancher/rancher - 64.2/100
+   https://github.com/rancher/rancher
+   AI Workflow, DevTools: Go project with 58 stars today; score 64.2/100.
+4. elastic/elasticsearch - 64.0/100
+   https://github.com/elastic/elasticsearch
+   AI Workflow, Try Today: Java project with 71 stars today; score 64.0/100.
+5. zeux/meshoptimizer - 58.5/100
+   https://github.com/zeux/meshoptimizer
+   AI Workflow, DevTools: C++ project with 54 stars today; score 58.5/100.
+
+Full reviewed list
+- ruvnet/ruflo: 78.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 222 stars today; score 78.2/100.
+- goharbor/harbor: 67.1/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Go project with 22 stars today; score 67.1/100.
+- rancher/rancher: 64.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Go project with 58 stars today; score 64.2/100.
+- elastic/elasticsearch: 64.0/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Java project with 71 stars today; score 64.0/100.
+- zeux/meshoptimizer: 58.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: C++ project with 54 stars today; score 58.5/100.
+- grafana/loki: 58.0/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Go project with 28 stars today; score 58.0/100.
+- prometheus/prometheus: 53.2/100 [DevTools, Try Today] DevTools, Try Today: Go project with 42 stars today; score 53.2/100.
+- helm/helm: 52.8/100 [DevTools, Try Today] DevTools, Try Today: Go project with 60 stars today; score 52.8/100.
+- fluxcd/flux2: 52.2/100 [DevTools, Try Today] DevTools, Try Today: Go project with 58 stars today; score 52.2/100.
+- sponsors/rohitg00: 33.0/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Python project with 219 stars today; score 33.0/100.
+
+Generated for 2026-12-08 from GitHub Trending daily.
