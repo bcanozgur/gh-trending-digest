@@ -1,0 +1,1003 @@
+{
+  "date": "2026-12-10",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-10-30T11:49:48Z",
+        "default_branch": "main",
+        "description": "Hindsight: Agent Memory That Learns",
+        "fork": false,
+        "full_name": "hindsightai/hindsight",
+        "homepage": "https://hindsight.ai/oss",
+        "latest_release": "v1.3.1",
+        "license_spdx": "MIT",
+        "open_issues": 208,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-09T20:17:52Z",
+        "readme_excerpt": "<div align=\"center\"> ![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png) [Documentation](https://hindsight.ai/oss) \u2022 [Integrations](https://hindsight.ai/oss/integrations) \u2022 [Cookbook](https://hindsight.ai/oss/cookbook) \u2022 [Benchmarks](https://benchmarks.hindsight.ai/) \u2022 [Paper](https://arxiv.org/abs/2512.12818) \u2022 [Hindsight Cloud](https://ui.hindsight.ai) [![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hind",
+        "topics": [
+          "agentic-ai",
+          "agents",
+          "ai-memory",
+          "memory"
+        ],
+        "updated_at": "2026-12-09T22:41:18Z"
+      },
+      "repo": {
+        "description": "Hindsight: Agent Memory That Learns",
+        "forks": 8210,
+        "full_name": "hindsightai/hindsight",
+        "language": "Python",
+        "name": "hindsight",
+        "owner": "hindsightai",
+        "rank": 4,
+        "stars_today": 1563,
+        "total_stars": 68312,
+        "url": "https://github.com/hindsightai/hindsight"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 11.45,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 77.25
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 1563 stars today; score 77.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-12-07T08:48:02Z",
+        "default_branch": "master",
+        "description": "Production-grade platform for building agentic IM bots - \u751f\u4ea7\u7ea7\u591a\u5e73\u53f0\u667a\u80fd\u673a\u5668\u4eba\u5f00\u53d1\u5e73\u53f0/ Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "fork": false,
+        "full_name": "langbot-app/LangBot",
+        "homepage": "https://space.langbot.app/cloud",
+        "latest_release": "v4.12.1",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 73,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-09T16:29:31Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://langbot.app\"> <img width=\"130\" src=\"res/logo-blue.png\" alt=\"LangBot\"/> </a> <div align=\"center\"> <a href=\"https://www.producthunt.com/products/langbot/launches/langbot?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-langbot\" target=\"_blank\" rel=\"noopener noreferrer\"><img alt=\"LangBot - Easy-to-use global IM bot platform designed for the LLM era | Product Hunt\" width=\"250\" height=\"54\" src=\"https://api.producthunt.com/widgets",
+        "topics": [
+          "agent",
+          "coze",
+          "deepseek",
+          "dify",
+          "dingtalk",
+          "discord",
+          "feishu",
+          "kook",
+          "langbot",
+          "lark",
+          "line",
+          "llm",
+          "n8n",
+          "ollama",
+          "openai",
+          "plugins",
+          "qq",
+          "rag",
+          "telegram",
+          "wechat"
+        ],
+        "updated_at": "2026-12-09T22:40:52Z"
+      },
+      "repo": {
+        "description": "Production-grade platform for building agentic IM bots - \u751f\u4ea7\u7ea7\u591a\u5e73\u53f0\u667a\u80fd\u673a\u5668\u4eba\u5f00\u53d1\u5e73\u53f0/ Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "forks": 1941,
+        "full_name": "langbot-app/LangBot",
+        "language": "Python",
+        "name": "LangBot",
+        "owner": "langbot-app",
+        "rank": 8,
+        "stars_today": 387,
+        "total_stars": 20560,
+        "url": "https://github.com/langbot-app/LangBot"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.64,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 75.69
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 387 stars today; score 75.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-11-12T09:39:58Z",
+        "default_branch": "main",
+        "description": "ai\u526f\u4e1a\u8d5a\u94b1\u5927\u96c6\u5408\uff0c\u6559\u4f60\u5982\u4f55\u5229\u7528ai\u505a\u4e00\u4e9b\u526f\u4e1a\u9879\u76ee\uff0c\u8d5a\u53d6\u66f4\u591a\u989d\u5916\u6536\u76ca\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "fork": false,
+        "full_name": "XiaomingX/ai-money-maker-handbook",
+        "homepage": "https://mp.jobleap4u.com/",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 18,
+        "primary_language": "CSS",
+        "pushed_at": "2026-12-09T07:46:57Z",
+        "readme_excerpt": "# \u517c\u804c\u8d5a\u94b1\u65b9\u6848\u535a\u7269\u9986 ## \u8d21\u732e\u65b9\u5f0f \u6b22\u8fce\u5927\u5bb6\u8d21\u732e\u5173\u4e8e\u4f7f\u7528AI\u8d5a\u94b1\u7684\u6848\u4f8b\uff0c\u5305\u62ec\u6587\u7ae0\u3001\u7f51\u7ad9\u3001\u535a\u5ba2\u3001\u63a8\u6587\u7b49\u3002 ## \u8d21\u732e\u65b9\u6cd5 - \u6b22\u8fce\u6295\u7a3f\uff0c\u63a8\u8350\u6216\u81ea\u8350\u6587\u7ae0/\u8f6f\u4ef6/\u8d44\u6e90\uff0c\u8bf7[\u63d0\u4ea4 issue](https://github.com/XiaomingX/ai-money-maker-handbook/issues/new) \u3002 ## AI\u526f\u4e1a\u8d5a\u94b1\u8d44\u8baf\u5408\u96c6 \u8fd9\u662f\u4e00\u4e2a\u5173\u4e8eAI\u526f\u4e1a\u8d5a\u94b1\u65b9\u6cd5\u3001\u5de5\u5177\u548c\u5e73\u53f0\u7684\u5408\u96c6\uff0c\u5e0c\u671b\u5e2e\u52a9\u5927\u5bb6\u5728AI\u65f6\u4ee3\u5229\u7528\u667a\u80fd\u6280\u672f\u8d5a\u53d6\u5de5\u4f5c\u4e4b\u4f59\u7684\u989d\u5916\u6536\u5165\u3002 ## \u5982\u4f55\u5f00\u59cb\u526f\u4e1a\u6700\u7a33\u59a5 ### \u56db\u6761\u5efa\u8bae - **\u505a\u5185\u5bb9\u641e\u6d41\u91cf**\uff1a\u901a\u8fc7\u641e\u6d41\u91cf\u627e\u5230\u9700\u8981\u4ea7\u54c1\u7684\u7528\u6237\uff0c\u4e0e\u522b\u4eba\u5408\u4f5c\u4fc3\u6210\u4ea4\u6613\u3002 - **\u5356\u94f2\u5b50\u800c\u975e\u6316\u91d1\u5b50**\uff1a\u6316\u91d1\u5b50\u98ce\u9669\u5927\uff0c\u5356\u5de5\u5177\u66f4\u5bb9\u6613\u3002 - **\u4e0d\u60f3\u82b1\u94b1\u5c31\u82b1\u65f6\u95f4**\uff1a\u901a\u8fc7\u65f6\u95f4\u4e0d\u65ad\u8bd5\u9519\u627e\u5230\u8d5a\u94b1\u7684\u65b9\u6cd5\u3002 - **\u505a\u8d44\u4ea7\u800c\u4e0d\u662f\u5356\u65f6\u95f4**\uff1a\u79ef\u7d2f\u53ef\u4ee5\u6301\u7eed\u6536\u76ca\u7684\u8d44\u4ea7\uff0c\u800c\u4e0d\u662f\u4e00\u6b21\u6027\u5356\u65f6\u95f4\u3002 ### \u4e00\u6761\u7b56\u7565 \u81ea\u5a92\u4f53\u6d41\u91cf\u662f\u5f53\u4e0b\u7528AI\u505a\u526f\u4e1a\u7684\u6700\u4eb2\u6c11\u8def\u5f84\u3002 ## \u5e38\u7528\u8d44\u6e90\u6e05\u5355 \ud83c\udf0d [\u8de8\u5883\u51fa\u6d77\u6280\u672f\u6808](https://github.com/XiaomingX/indie-hacker-tools-plus) \ud83e\udd16",
+        "topics": [
+          "awesome",
+          "jobleap"
+        ],
+        "updated_at": "2026-12-09T22:41:47Z"
+      },
+      "repo": {
+        "description": "ai\u526f\u4e1a\u8d5a\u94b1\u5927\u96c6\u5408\uff0c\u6559\u4f60\u5982\u4f55\u5229\u7528ai\u505a\u4e00\u4e9b\u526f\u4e1a\u9879\u76ee\uff0c\u8d5a\u53d6\u66f4\u591a\u989d\u5916\u6536\u76ca\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "forks": 896,
+        "full_name": "XiaomingX/ai-money-maker-handbook",
+        "language": "CSS",
+        "name": "ai-money-maker-handbook",
+        "owner": "XiaomingX",
+        "rank": 11,
+        "stars_today": 217,
+        "total_stars": 9645,
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.31,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.9,
+        "total": 61.11
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: CSS project with 217 stars today; score 61.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mksglu",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "forks": 2439,
+        "full_name": "sponsors/mksglu",
+        "language": "JavaScript",
+        "name": "mksglu",
+        "owner": "sponsors",
+        "rank": 6,
+        "stars_today": 175,
+        "total_stars": 35360,
+        "url": "https://github.com/sponsors/mksglu"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.81,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 7.0,
+        "technical_quality": 3.5,
+        "total": 52.41
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 175 stars today; score 52.4/100."
+    },
+    {
+      "caution": "Production readiness is unclear.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/PurpleDoubleD",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "forks": 944,
+        "full_name": "sponsors/PurpleDoubleD",
+        "language": "TypeScript",
+        "name": "PurpleDoubleD",
+        "owner": "sponsors",
+        "rank": 7,
+        "stars_today": 463,
+        "total_stars": 6253,
+        "url": "https://github.com/sponsors/PurpleDoubleD"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 4.06,
+        "momentum": 5.19,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 48.9
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 463 stars today; score 48.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/ethanplusai",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "forks": 2004,
+        "full_name": "sponsors/ethanplusai",
+        "language": "Python",
+        "name": "ethanplusai",
+        "owner": "sponsors",
+        "rank": 9,
+        "stars_today": 241,
+        "total_stars": 9727,
+        "url": "https://github.com/sponsors/ethanplusai"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.73,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 37.38
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 241 stars today; score 37.4/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-10-30T11:49:48Z",
+        "default_branch": "main",
+        "description": "Hindsight: Agent Memory That Learns",
+        "fork": false,
+        "full_name": "hindsightai/hindsight",
+        "homepage": "https://hindsight.ai/oss",
+        "latest_release": "v1.3.1",
+        "license_spdx": "MIT",
+        "open_issues": 208,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-09T20:17:52Z",
+        "readme_excerpt": "<div align=\"center\"> ![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png) [Documentation](https://hindsight.ai/oss) \u2022 [Integrations](https://hindsight.ai/oss/integrations) \u2022 [Cookbook](https://hindsight.ai/oss/cookbook) \u2022 [Benchmarks](https://benchmarks.hindsight.ai/) \u2022 [Paper](https://arxiv.org/abs/2512.12818) \u2022 [Hindsight Cloud](https://ui.hindsight.ai) [![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hind",
+        "topics": [
+          "agentic-ai",
+          "agents",
+          "ai-memory",
+          "memory"
+        ],
+        "updated_at": "2026-12-09T22:41:18Z"
+      },
+      "repo": {
+        "description": "Hindsight: Agent Memory That Learns",
+        "forks": 8210,
+        "full_name": "hindsightai/hindsight",
+        "language": "Python",
+        "name": "hindsight",
+        "owner": "hindsightai",
+        "rank": 4,
+        "stars_today": 1563,
+        "total_stars": 68312,
+        "url": "https://github.com/hindsightai/hindsight"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 11.45,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 77.25
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 1563 stars today; score 77.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-12-07T08:48:02Z",
+        "default_branch": "master",
+        "description": "Production-grade platform for building agentic IM bots - \u751f\u4ea7\u7ea7\u591a\u5e73\u53f0\u667a\u80fd\u673a\u5668\u4eba\u5f00\u53d1\u5e73\u53f0/ Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "fork": false,
+        "full_name": "langbot-app/LangBot",
+        "homepage": "https://space.langbot.app/cloud",
+        "latest_release": "v4.12.1",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 73,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-09T16:29:31Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://langbot.app\"> <img width=\"130\" src=\"res/logo-blue.png\" alt=\"LangBot\"/> </a> <div align=\"center\"> <a href=\"https://www.producthunt.com/products/langbot/launches/langbot?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-langbot\" target=\"_blank\" rel=\"noopener noreferrer\"><img alt=\"LangBot - Easy-to-use global IM bot platform designed for the LLM era | Product Hunt\" width=\"250\" height=\"54\" src=\"https://api.producthunt.com/widgets",
+        "topics": [
+          "agent",
+          "coze",
+          "deepseek",
+          "dify",
+          "dingtalk",
+          "discord",
+          "feishu",
+          "kook",
+          "langbot",
+          "lark",
+          "line",
+          "llm",
+          "n8n",
+          "ollama",
+          "openai",
+          "plugins",
+          "qq",
+          "rag",
+          "telegram",
+          "wechat"
+        ],
+        "updated_at": "2026-12-09T22:40:52Z"
+      },
+      "repo": {
+        "description": "Production-grade platform for building agentic IM bots - \u751f\u4ea7\u7ea7\u591a\u5e73\u53f0\u667a\u80fd\u673a\u5668\u4eba\u5f00\u53d1\u5e73\u53f0/ Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "forks": 1941,
+        "full_name": "langbot-app/LangBot",
+        "language": "Python",
+        "name": "LangBot",
+        "owner": "langbot-app",
+        "rank": 8,
+        "stars_today": 387,
+        "total_stars": 20560,
+        "url": "https://github.com/langbot-app/LangBot"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.64,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 75.69
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 387 stars today; score 75.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-06-02T21:24:20Z",
+        "default_branch": "main",
+        "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "fork": false,
+        "full_name": "ruvnet/ruflo",
+        "homepage": "https://cognitum.one/ruPro",
+        "latest_release": "v3.85.3",
+        "license_spdx": "MIT",
+        "open_issues": 603,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-09T20:38:40Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://cognitum.one/rupro?utm_source=github&utm_medium=readme&utm_campaign=ruflo-readme-rupro-neon\"><img src=\"ruflo/assets/ruflo-neon-flicker.gif\" alt=\"Ruflo animated neon sign\" width=\"100%\"></a> <a href=\"https://cognitum.one/rupro?utm_source=github&utm_medium=readme&utm_campaign=ruflo-readme-rupro-workspace\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/ruvnet/ruflo/6f847a38ebc8594c627bd834b967fe0c238a1623/docs/assets/readme",
+        "topics": [
+          "agent-memory",
+          "agent-orchestration",
+          "agentic-ai",
+          "agentic-workflow",
+          "ai-agents",
+          "autonomous-agents",
+          "claude",
+          "claude-code",
+          "codex",
+          "hnsw",
+          "mcp",
+          "mcp-server",
+          "multi-agent",
+          "multi-agent-systems",
+          "plugins",
+          "rvf",
+          "swarm",
+          "swarm-intelligence",
+          "typescript",
+          "vector-search"
+        ],
+        "updated_at": "2026-12-09T22:39:04Z"
+      },
+      "repo": {
+        "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "forks": 9884,
+        "full_name": "ruvnet/ruflo",
+        "language": "TypeScript",
+        "name": "ruflo",
+        "owner": "ruvnet",
+        "rank": 5,
+        "stars_today": 470,
+        "total_stars": 83780,
+        "url": "https://github.com/ruvnet/ruflo"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.51,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.21
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 470 stars today; score 74.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-12T09:06:26Z",
+        "default_branch": "main",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "fork": false,
+        "full_name": "magnitudedev/magnitude",
+        "homepage": "https://magnitude.dev",
+        "latest_release": "@magnitudedev/cli@0.3.23",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 104,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-09T22:10:00Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/icon-dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/brand/icon-light.svg\"> <img alt=\"Magnitude icon\" src=\"assets/brand/icon-light.svg\" width=\"120\"> </picture> </p> <h1 align=\"center\">Magnitude</h1> <p align=\"center\"><strong>Run powerful open models on the hardware you already own</strong></p> <p align=\"center\"> <a href=\"https://magnitude.dev/download\"><img src=\"https://img.shie",
+        "topics": [],
+        "updated_at": "2026-12-09T22:41:42Z"
+      },
+      "repo": {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "forks": 1240,
+        "full_name": "magnitudedev/magnitude",
+        "language": "Rust",
+        "name": "magnitude",
+        "owner": "magnitudedev",
+        "rank": 1,
+        "stars_today": 1585,
+        "total_stars": 14696,
+        "url": "https://github.com/magnitudedev/magnitude"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 12.0,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 72.6
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Rust project with 1585 stars today; score 72.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-06-06T12:55:02Z",
+        "default_branch": "main",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "fork": false,
+        "full_name": "BitterSecurity/Decepticon",
+        "homepage": "https://decepticon.red",
+        "latest_release": "v2.2.2",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 25,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-09T07:36:23Z",
+        "readme_excerpt": "[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md) [![\ud55c\uad6d\uc5b4](https://img.shields.io/badge/Language-\ud55c\uad6d\uc5b4-red?style=for-the-badge)](README_KO.md) <div align=\"center\"> <img src=\"assets/logo_banner.png\" alt=\"Decepticon Logo\"> </div> <h1 align=\"center\">Decepticon \u2014 Autonomous Red Team Agent</h1> > **Project status:** We\u2019re porting all of Decepticon to Rust. We\u2019re also building a desktop app for Windows, Linux, and macOS. <p align=\"center\"><i>\"Another AI hacke",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "updated_at": "2026-12-09T22:40:39Z"
+      },
+      "repo": {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "forks": 1881,
+        "full_name": "BitterSecurity/Decepticon",
+        "language": "Python",
+        "name": "Decepticon",
+        "owner": "BitterSecurity",
+        "rank": 2,
+        "stars_today": 602,
+        "total_stars": 9876,
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 6.65,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 67.25
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 602 stars today; score 67.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-11-12T09:39:58Z",
+        "default_branch": "main",
+        "description": "ai\u526f\u4e1a\u8d5a\u94b1\u5927\u96c6\u5408\uff0c\u6559\u4f60\u5982\u4f55\u5229\u7528ai\u505a\u4e00\u4e9b\u526f\u4e1a\u9879\u76ee\uff0c\u8d5a\u53d6\u66f4\u591a\u989d\u5916\u6536\u76ca\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "fork": false,
+        "full_name": "XiaomingX/ai-money-maker-handbook",
+        "homepage": "https://mp.jobleap4u.com/",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 18,
+        "primary_language": "CSS",
+        "pushed_at": "2026-12-09T07:46:57Z",
+        "readme_excerpt": "# \u517c\u804c\u8d5a\u94b1\u65b9\u6848\u535a\u7269\u9986 ## \u8d21\u732e\u65b9\u5f0f \u6b22\u8fce\u5927\u5bb6\u8d21\u732e\u5173\u4e8e\u4f7f\u7528AI\u8d5a\u94b1\u7684\u6848\u4f8b\uff0c\u5305\u62ec\u6587\u7ae0\u3001\u7f51\u7ad9\u3001\u535a\u5ba2\u3001\u63a8\u6587\u7b49\u3002 ## \u8d21\u732e\u65b9\u6cd5 - \u6b22\u8fce\u6295\u7a3f\uff0c\u63a8\u8350\u6216\u81ea\u8350\u6587\u7ae0/\u8f6f\u4ef6/\u8d44\u6e90\uff0c\u8bf7[\u63d0\u4ea4 issue](https://github.com/XiaomingX/ai-money-maker-handbook/issues/new) \u3002 ## AI\u526f\u4e1a\u8d5a\u94b1\u8d44\u8baf\u5408\u96c6 \u8fd9\u662f\u4e00\u4e2a\u5173\u4e8eAI\u526f\u4e1a\u8d5a\u94b1\u65b9\u6cd5\u3001\u5de5\u5177\u548c\u5e73\u53f0\u7684\u5408\u96c6\uff0c\u5e0c\u671b\u5e2e\u52a9\u5927\u5bb6\u5728AI\u65f6\u4ee3\u5229\u7528\u667a\u80fd\u6280\u672f\u8d5a\u53d6\u5de5\u4f5c\u4e4b\u4f59\u7684\u989d\u5916\u6536\u5165\u3002 ## \u5982\u4f55\u5f00\u59cb\u526f\u4e1a\u6700\u7a33\u59a5 ### \u56db\u6761\u5efa\u8bae - **\u505a\u5185\u5bb9\u641e\u6d41\u91cf**\uff1a\u901a\u8fc7\u641e\u6d41\u91cf\u627e\u5230\u9700\u8981\u4ea7\u54c1\u7684\u7528\u6237\uff0c\u4e0e\u522b\u4eba\u5408\u4f5c\u4fc3\u6210\u4ea4\u6613\u3002 - **\u5356\u94f2\u5b50\u800c\u975e\u6316\u91d1\u5b50**\uff1a\u6316\u91d1\u5b50\u98ce\u9669\u5927\uff0c\u5356\u5de5\u5177\u66f4\u5bb9\u6613\u3002 - **\u4e0d\u60f3\u82b1\u94b1\u5c31\u82b1\u65f6\u95f4**\uff1a\u901a\u8fc7\u65f6\u95f4\u4e0d\u65ad\u8bd5\u9519\u627e\u5230\u8d5a\u94b1\u7684\u65b9\u6cd5\u3002 - **\u505a\u8d44\u4ea7\u800c\u4e0d\u662f\u5356\u65f6\u95f4**\uff1a\u79ef\u7d2f\u53ef\u4ee5\u6301\u7eed\u6536\u76ca\u7684\u8d44\u4ea7\uff0c\u800c\u4e0d\u662f\u4e00\u6b21\u6027\u5356\u65f6\u95f4\u3002 ### \u4e00\u6761\u7b56\u7565 \u81ea\u5a92\u4f53\u6d41\u91cf\u662f\u5f53\u4e0b\u7528AI\u505a\u526f\u4e1a\u7684\u6700\u4eb2\u6c11\u8def\u5f84\u3002 ## \u5e38\u7528\u8d44\u6e90\u6e05\u5355 \ud83c\udf0d [\u8de8\u5883\u51fa\u6d77\u6280\u672f\u6808](https://github.com/XiaomingX/indie-hacker-tools-plus) \ud83e\udd16",
+        "topics": [
+          "awesome",
+          "jobleap"
+        ],
+        "updated_at": "2026-12-09T22:41:47Z"
+      },
+      "repo": {
+        "description": "ai\u526f\u4e1a\u8d5a\u94b1\u5927\u96c6\u5408\uff0c\u6559\u4f60\u5982\u4f55\u5229\u7528ai\u505a\u4e00\u4e9b\u526f\u4e1a\u9879\u76ee\uff0c\u8d5a\u53d6\u66f4\u591a\u989d\u5916\u6536\u76ca\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "forks": 896,
+        "full_name": "XiaomingX/ai-money-maker-handbook",
+        "language": "CSS",
+        "name": "ai-money-maker-handbook",
+        "owner": "XiaomingX",
+        "rank": 11,
+        "stars_today": 217,
+        "total_stars": 9645,
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.31,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.9,
+        "total": 61.11
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: CSS project with 217 stars today; score 61.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2014-11-07T20:49:31Z",
+        "default_branch": "main",
+        "description": "Complete container management platform",
+        "fork": false,
+        "full_name": "rancher/rancher",
+        "homepage": "http://rancher.com",
+        "latest_release": "v2.16.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 3434,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-09T22:22:25Z",
+        "readme_excerpt": "# Rancher [![Docker Pulls](https://img.shields.io/docker/pulls/rancher/rancher.svg)](https://store.docker.com/community/images/rancher/rancher) Rancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams. <a href=\"https://aws.amazon.com/marketplace/pp/prodview-yrzugbpzuukww\" target=\"_blank\" rel=\"noopener noreferrer\"> <img src=\"available-in-m",
+        "topics": [
+          "cattle",
+          "containers",
+          "docker",
+          "kubernetes",
+          "orchestration",
+          "rancher"
+        ],
+        "updated_at": "2026-12-09T22:38:35Z"
+      },
+      "repo": {
+        "description": "Complete container management platform",
+        "forks": 3277,
+        "full_name": "rancher/rancher",
+        "language": "Go",
+        "name": "rancher",
+        "owner": "rancher",
+        "rank": 10,
+        "stars_today": 168,
+        "total_stars": 26358,
+        "url": "https://github.com/rancher/rancher"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 8.96,
+        "momentum": 3.19,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 60.16
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Go project with 168 stars today; score 60.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2010-02-08T13:20:56Z",
+        "default_branch": "main",
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "fork": false,
+        "full_name": "elastic/elasticsearch",
+        "homepage": "https://www.elastic.co/products/elasticsearch",
+        "latest_release": "v9.6.0",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 6824,
+        "primary_language": "Java",
+        "pushed_at": "2026-12-09T22:33:55Z",
+        "readme_excerpt": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more. Use cases enabled by Elasticsearch include: * https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[R",
+        "topics": [
+          "elasticsearch",
+          "java",
+          "search-engine"
+        ],
+        "updated_at": "2026-12-09T22:33:44Z"
+      },
+      "repo": {
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "forks": 26182,
+        "full_name": "elastic/elasticsearch",
+        "language": "Java",
+        "name": "elasticsearch",
+        "owner": "elastic",
+        "rank": 12,
+        "stars_today": 196,
+        "total_stars": 79204,
+        "url": "https://github.com/elastic/elasticsearch"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.05,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 5.53,
+        "technical_quality": 11.2,
+        "total": 59.1
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Java project with 196 stars today; score 59.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mksglu",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "forks": 2439,
+        "full_name": "sponsors/mksglu",
+        "language": "JavaScript",
+        "name": "mksglu",
+        "owner": "sponsors",
+        "rank": 6,
+        "stars_today": 175,
+        "total_stars": 35360,
+        "url": "https://github.com/sponsors/mksglu"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.81,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 7.0,
+        "technical_quality": 3.5,
+        "total": 52.41
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 175 stars today; score 52.4/100."
+    },
+    {
+      "caution": "Production readiness is unclear.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/PurpleDoubleD",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "forks": 944,
+        "full_name": "sponsors/PurpleDoubleD",
+        "language": "TypeScript",
+        "name": "PurpleDoubleD",
+        "owner": "sponsors",
+        "rank": 7,
+        "stars_today": 463,
+        "total_stars": 6253,
+        "url": "https://github.com/sponsors/PurpleDoubleD"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 4.06,
+        "momentum": 5.19,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 48.9
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 463 stars today; score 48.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/unslothai",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "forks": 7967,
+        "full_name": "sponsors/unslothai",
+        "language": "Python",
+        "name": "unslothai",
+        "owner": "sponsors",
+        "rank": 3,
+        "stars_today": 344,
+        "total_stars": 82839,
+        "url": "https://github.com/sponsors/unslothai"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.14,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 42.59
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 344 stars today; score 42.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/ethanplusai",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "forks": 2004,
+        "full_name": "sponsors/ethanplusai",
+        "language": "Python",
+        "name": "ethanplusai",
+        "owner": "sponsors",
+        "rank": 9,
+        "stars_today": 241,
+        "total_stars": 9727,
+        "url": "https://github.com/sponsors/ethanplusai"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.73,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 37.38
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 241 stars today; score 37.4/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-10",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is hindsightai/hindsight."
+}

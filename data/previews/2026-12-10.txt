@@ -1,0 +1,32 @@
+GitHub Trending: AI workflow signal - 2026-12-10
+
+Today leans toward AI workflow signal; the strongest pick is hindsightai/hindsight.
+
+Top picks
+1. hindsightai/hindsight - 77.2/100
+   https://github.com/hindsightai/hindsight
+   AI Workflow, DevTools: Python project with 1563 stars today; score 77.2/100.
+2. langbot-app/LangBot - 75.7/100
+   https://github.com/langbot-app/LangBot
+   AI Workflow, DevTools: Python project with 387 stars today; score 75.7/100.
+3. XiaomingX/ai-money-maker-handbook - 61.1/100
+   https://github.com/XiaomingX/ai-money-maker-handbook
+   AI Workflow, Try Today: CSS project with 217 stars today; score 61.1/100.
+4. sponsors/mksglu - 52.4/100
+   https://github.com/sponsors/mksglu
+   AI Workflow, DevTools: JavaScript project with 175 stars today; score 52.4/100.
+   Caution: Weak onboarding evidence.
+5. sponsors/PurpleDoubleD - 48.9/100
+   https://github.com/sponsors/PurpleDoubleD
+   AI Workflow, DevTools: TypeScript project with 463 stars today; score 48.9/100.
+   Caution: Production readiness is unclear.
+
+Full reviewed list
+- hindsightai/hindsight: 77.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 1563 stars today; score 77.2/100.
+- langbot-app/LangBot: 75.7/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 387 stars today; score 75.7/100.
+- XiaomingX/ai-money-maker-handbook: 61.1/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: CSS project with 217 stars today; score 61.1/100.
+- sponsors/mksglu: 52.4/100 [AI Workflow, DevTools, Watch, Hype Risk] AI Workflow, DevTools: JavaScript project with 175 stars today; score 52.4/100.
+- sponsors/PurpleDoubleD: 48.9/100 [AI Workflow, DevTools, Hype Risk] AI Workflow, DevTools: TypeScript project with 463 stars today; score 48.9/100.
+- sponsors/ethanplusai: 37.4/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Python project with 241 stars today; score 37.4/100.
+
+Generated for 2026-12-10 from GitHub Trending daily.
