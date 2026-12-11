@@ -1,0 +1,950 @@
+{
+  "date": "2026-12-11",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-01T12:39:40Z",
+        "default_branch": "main",
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "fork": false,
+        "full_name": "MiniMax-AI/minimax-code",
+        "homepage": "https://code.minimax.cn/about",
+        "latest_release": "v0.8.5",
+        "license_spdx": "MIT",
+        "open_issues": 222,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-10T10:05:54Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/wordmark-dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/assets/wordmark-light.svg\"> <img src=\"docs/assets/wordmark-light.svg\" alt=\"MiniMax Code\" width=\"760\"> </picture> </p> <h1 align=\"center\">MiniMax Code</h1> <p align=\"center\">Open-source agentic coding harness and local runtime \u2014 terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline ",
+        "topics": [
+          "coding-agents",
+          "harness",
+          "minimax"
+        ],
+        "updated_at": "2026-12-11T00:32:09Z"
+      },
+      "repo": {
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "forks": 391,
+        "full_name": "MiniMax-AI/minimax-code",
+        "language": "TypeScript",
+        "name": "minimax-code",
+        "owner": "MiniMax-AI",
+        "rank": 10,
+        "stars_today": 201,
+        "total_stars": 2986,
+        "url": "https://github.com/MiniMax-AI/minimax-code"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.06,
+        "novelty": 8.0,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 75.31
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 201 stars today; score 75.3/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-11-07T17:10:54Z",
+        "default_branch": "main",
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "fork": false,
+        "full_name": "forcedotcom/sf-skills",
+        "homepage": null,
+        "latest_release": "1.74.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 89,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-09T05:08:52Z",
+        "readme_excerpt": "# Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The [builder plugins](plugins/builder/) package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the c",
+        "topics": [],
+        "updated_at": "2026-12-11T00:20:39Z"
+      },
+      "repo": {
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "forks": 454,
+        "full_name": "forcedotcom/sf-skills",
+        "language": "Python",
+        "name": "sf-skills",
+        "owner": "forcedotcom",
+        "rank": 4,
+        "stars_today": 6,
+        "total_stars": 1342,
+        "url": "https://github.com/forcedotcom/sf-skills"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.19,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 72.44
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 6 stars today; score 72.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-22T22:22:28Z",
+        "default_branch": "main",
+        "description": "The agent that grows with you",
+        "fork": false,
+        "full_name": "NousResearch/hermes-agent",
+        "homepage": "https://hermesagent.com",
+        "latest_release": "v1.0.0",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 55282,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-11T00:30:45Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"> </p> # Hermes Agent \u2624 <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a> </p> <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a> <a href=\"https://discord.gg/NousRese",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updated_at": "2026-12-11T00:28:47Z"
+      },
+      "repo": {
+        "description": "The agent that grows with you",
+        "forks": 61721,
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "name": "hermes-agent",
+        "owner": "NousResearch",
+        "rank": 5,
+        "stars_today": 384,
+        "total_stars": 270215,
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.47,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 70.97
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 384 stars today; score 71.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-08T17:26:06Z",
+        "default_branch": "main",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "fork": false,
+        "full_name": "koala73/worldmonitor",
+        "homepage": "https://www.worldmonitor.app",
+        "latest_release": "v2.11.11",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 355,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-10T22:47:49Z",
+        "readme_excerpt": "# World Monitor [\u7b80\u4f53\u4e2d\u6587](README.zh-CN.md) | [\u65e5\u672c\u8a9e](README.ja-JP.md) | [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](README.ru.md) **Real-time global intelligence dashboard** \u2014 AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. [![GitHub stars](https://img.shields.io/github/stars/koala73/w",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "updated_at": "2026-12-11T00:32:16Z"
+      },
+      "repo": {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "forks": 14473,
+        "full_name": "koala73/worldmonitor",
+        "language": "TypeScript",
+        "name": "worldmonitor",
+        "owner": "koala73",
+        "rank": 9,
+        "stars_today": 239,
+        "total_stars": 92271,
+        "url": "https://github.com/koala73/worldmonitor"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.35,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 67.5
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 239 stars today; score 67.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/zed-industries",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80",
+        "forks": 145,
+        "full_name": "sponsors/zed-industries",
+        "language": "Rust",
+        "name": "zed-industries",
+        "owner": "sponsors",
+        "rank": 8,
+        "stars_today": 948,
+        "total_stars": 4523,
+        "url": "https://github.com/sponsors/zed-industries"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.15,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 40.5
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 948 stars today; score 40.5/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-12-07T08:48:02Z",
+        "default_branch": "master",
+        "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "fork": false,
+        "full_name": "langbot-app/LangBot",
+        "homepage": "https://space.langbot.app/cloud",
+        "latest_release": "v4.12.1",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 67,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-10T20:33:39Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://langbot.app\"> <img width=\"130\" src=\"res/logo-blue.png\" alt=\"LangBot\"/> </a> <div align=\"center\"> <a href=\"https://www.producthunt.com/products/langbot/launches/langbot?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-langbot\" target=\"_blank\" rel=\"noopener noreferrer\"><img alt=\"LangBot - Easy-to-use global IM bot platform designed for the LLM era | Product Hunt\" width=\"250\" height=\"54\" src=\"https://api.producthunt.com/widgets",
+        "topics": [
+          "agent",
+          "coze",
+          "deepseek",
+          "dify",
+          "dingtalk",
+          "discord",
+          "feishu",
+          "kook",
+          "langbot",
+          "lark",
+          "line",
+          "llm",
+          "n8n",
+          "ollama",
+          "openai",
+          "plugins",
+          "qq",
+          "rag",
+          "telegram",
+          "wechat"
+        ],
+        "updated_at": "2026-12-11T00:27:48Z"
+      },
+      "repo": {
+        "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "forks": 2036,
+        "full_name": "langbot-app/LangBot",
+        "language": "Python",
+        "name": "LangBot",
+        "owner": "langbot-app",
+        "rank": 1,
+        "stars_today": 832,
+        "total_stars": 21736,
+        "url": "https://github.com/langbot-app/LangBot"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 6.73,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 75.43
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 832 stars today; score 75.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-01T12:39:40Z",
+        "default_branch": "main",
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "fork": false,
+        "full_name": "MiniMax-AI/minimax-code",
+        "homepage": "https://code.minimax.cn/about",
+        "latest_release": "v0.8.5",
+        "license_spdx": "MIT",
+        "open_issues": 222,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-10T10:05:54Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/wordmark-dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/assets/wordmark-light.svg\"> <img src=\"docs/assets/wordmark-light.svg\" alt=\"MiniMax Code\" width=\"760\"> </picture> </p> <h1 align=\"center\">MiniMax Code</h1> <p align=\"center\">Open-source agentic coding harness and local runtime \u2014 terminal TUI, headless CLI, TypeScript &amp; Python SDKs, ACP server, and the Bunny multi-workline ",
+        "topics": [
+          "coding-agents",
+          "harness",
+          "minimax"
+        ],
+        "updated_at": "2026-12-11T00:32:09Z"
+      },
+      "repo": {
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "forks": 391,
+        "full_name": "MiniMax-AI/minimax-code",
+        "language": "TypeScript",
+        "name": "minimax-code",
+        "owner": "MiniMax-AI",
+        "rank": 10,
+        "stars_today": 201,
+        "total_stars": 2986,
+        "url": "https://github.com/MiniMax-AI/minimax-code"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.06,
+        "novelty": 8.0,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 75.31
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 201 stars today; score 75.3/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-11-07T17:10:54Z",
+        "default_branch": "main",
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "fork": false,
+        "full_name": "forcedotcom/sf-skills",
+        "homepage": null,
+        "latest_release": "1.74.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 89,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-09T05:08:52Z",
+        "readme_excerpt": "# Salesforce Skills and Plugins Library This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The [builder plugins](plugins/builder/) package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the c",
+        "topics": [],
+        "updated_at": "2026-12-11T00:20:39Z"
+      },
+      "repo": {
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "forks": 454,
+        "full_name": "forcedotcom/sf-skills",
+        "language": "Python",
+        "name": "sf-skills",
+        "owner": "forcedotcom",
+        "rank": 4,
+        "stars_today": 6,
+        "total_stars": 1342,
+        "url": "https://github.com/forcedotcom/sf-skills"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.19,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 72.44
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 6 stars today; score 72.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-10-30T11:49:48Z",
+        "default_branch": "main",
+        "description": "Hindsight: Agent Memory That Learns",
+        "fork": false,
+        "full_name": "hindsightai/hindsight",
+        "homepage": "https://hindsight.ai/oss",
+        "latest_release": "v1.3.2",
+        "license_spdx": "MIT",
+        "open_issues": 205,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-10T22:44:06Z",
+        "readme_excerpt": "<div align=\"center\"> ![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png) [Documentation](https://hindsight.ai/oss) \u2022 [Integrations](https://hindsight.ai/oss/integrations) \u2022 [Cookbook](https://hindsight.ai/oss/cookbook) \u2022 [Benchmarks](https://benchmarks.hindsight.ai/) \u2022 [Paper](https://arxiv.org/abs/2512.12818) \u2022 [Hindsight Cloud](https://ui.hindsight.ai) [![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hind",
+        "topics": [
+          "agentic-ai",
+          "agents",
+          "ai-memory",
+          "memory"
+        ],
+        "updated_at": "2026-12-11T00:29:00Z"
+      },
+      "repo": {
+        "description": "Hindsight: Agent Memory That Learns",
+        "forks": 8440,
+        "full_name": "hindsightai/hindsight",
+        "language": "Python",
+        "name": "hindsight",
+        "owner": "hindsightai",
+        "rank": 6,
+        "stars_today": 2235,
+        "total_stars": 69650,
+        "url": "https://github.com/hindsightai/hindsight"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 11.28,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 71.88
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 2235 stars today; score 71.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-22T22:22:28Z",
+        "default_branch": "main",
+        "description": "The agent that grows with you",
+        "fork": false,
+        "full_name": "NousResearch/hermes-agent",
+        "homepage": "https://hermesagent.com",
+        "latest_release": "v1.0.0",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 55282,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-11T00:30:45Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"> </p> # Hermes Agent \u2624 <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a> </p> <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a> <a href=\"https://discord.gg/NousRese",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updated_at": "2026-12-11T00:28:47Z"
+      },
+      "repo": {
+        "description": "The agent that grows with you",
+        "forks": 61721,
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "name": "hermes-agent",
+        "owner": "NousResearch",
+        "rank": 5,
+        "stars_today": 384,
+        "total_stars": 270215,
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.47,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 70.97
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 384 stars today; score 71.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-12T09:06:26Z",
+        "default_branch": "main",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "fork": false,
+        "full_name": "magnitudedev/magnitude",
+        "homepage": "https://magnitude.dev",
+        "latest_release": "@magnitudedev/cli@0.3.25",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 135,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-10T23:46:58Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/icon-dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/brand/icon-light.svg\"> <img alt=\"Magnitude icon\" src=\"assets/brand/icon-light.svg\" width=\"120\"> </picture> </p> <h1 align=\"center\">Magnitude</h1> <p align=\"center\"><strong>Run powerful open models on the hardware you already own</strong></p> <p align=\"center\"> <a href=\"https://magnitude.dev/download\"><img src=\"https://img.shie",
+        "topics": [],
+        "updated_at": "2026-12-11T00:31:28Z"
+      },
+      "repo": {
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "forks": 1384,
+        "full_name": "magnitudedev/magnitude",
+        "language": "Rust",
+        "name": "magnitude",
+        "owner": "magnitudedev",
+        "rank": 2,
+        "stars_today": 1741,
+        "total_stars": 16455,
+        "url": "https://github.com/magnitudedev/magnitude"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.0,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 70.6
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Rust project with 1741 stars today; score 70.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-08T17:26:06Z",
+        "default_branch": "main",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "fork": false,
+        "full_name": "koala73/worldmonitor",
+        "homepage": "https://www.worldmonitor.app",
+        "latest_release": "v2.11.11",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 355,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-10T22:47:49Z",
+        "readme_excerpt": "# World Monitor [\u7b80\u4f53\u4e2d\u6587](README.zh-CN.md) | [\u65e5\u672c\u8a9e](README.ja-JP.md) | [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](README.ru.md) **Real-time global intelligence dashboard** \u2014 AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. [![GitHub stars](https://img.shields.io/github/stars/koala73/w",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "updated_at": "2026-12-11T00:32:16Z"
+      },
+      "repo": {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "forks": 14473,
+        "full_name": "koala73/worldmonitor",
+        "language": "TypeScript",
+        "name": "worldmonitor",
+        "owner": "koala73",
+        "rank": 9,
+        "stars_today": 239,
+        "total_stars": 92271,
+        "url": "https://github.com/koala73/worldmonitor"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.35,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 67.5
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 239 stars today; score 67.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-11-12T09:39:58Z",
+        "default_branch": "main",
+        "description": "ai\u526f\u4e1a\u8d5a\u94b1\u5927\u96c6\u5408\uff0c\u6559\u4f60\u5982\u4f55\u5229\u7528ai\u505a\u4e00\u4e9b\u526f\u4e1a\u9879\u76ee\uff0c\u8d5a\u53d6\u66f4\u591a\u989d\u5916\u6536\u76ca\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "fork": false,
+        "full_name": "XiaomingX/ai-money-maker-handbook",
+        "homepage": "https://mp.jobleap4u.com/",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 18,
+        "primary_language": "CSS",
+        "pushed_at": "2026-12-10T11:23:24Z",
+        "readme_excerpt": "# \u517c\u804c\u8d5a\u94b1\u65b9\u6848\u535a\u7269\u9986 ## \u8d21\u732e\u65b9\u5f0f \u6b22\u8fce\u5927\u5bb6\u8d21\u732e\u5173\u4e8e\u4f7f\u7528AI\u8d5a\u94b1\u7684\u6848\u4f8b\uff0c\u5305\u62ec\u6587\u7ae0\u3001\u7f51\u7ad9\u3001\u535a\u5ba2\u3001\u63a8\u6587\u7b49\u3002 ## \u8d21\u732e\u65b9\u6cd5 - \u6b22\u8fce\u6295\u7a3f\uff0c\u63a8\u8350\u6216\u81ea\u8350\u6587\u7ae0/\u8f6f\u4ef6/\u8d44\u6e90\uff0c\u8bf7[\u63d0\u4ea4 issue](https://github.com/XiaomingX/ai-money-maker-handbook/issues/new) \u3002 ## AI\u526f\u4e1a\u8d5a\u94b1\u8d44\u8baf\u5408\u96c6 \u8fd9\u662f\u4e00\u4e2a\u5173\u4e8eAI\u526f\u4e1a\u8d5a\u94b1\u65b9\u6cd5\u3001\u5de5\u5177\u548c\u5e73\u53f0\u7684\u5408\u96c6\uff0c\u5e0c\u671b\u5e2e\u52a9\u5927\u5bb6\u5728AI\u65f6\u4ee3\u5229\u7528\u667a\u80fd\u6280\u672f\u8d5a\u53d6\u5de5\u4f5c\u4e4b\u4f59\u7684\u989d\u5916\u6536\u5165\u3002 ## \u5982\u4f55\u5f00\u59cb\u526f\u4e1a\u6700\u7a33\u59a5 ### \u56db\u6761\u5efa\u8bae - **\u505a\u5185\u5bb9\u641e\u6d41\u91cf**\uff1a\u901a\u8fc7\u641e\u6d41\u91cf\u627e\u5230\u9700\u8981\u4ea7\u54c1\u7684\u7528\u6237\uff0c\u4e0e\u522b\u4eba\u5408\u4f5c\u4fc3\u6210\u4ea4\u6613\u3002 - **\u5356\u94f2\u5b50\u800c\u975e\u6316\u91d1\u5b50**\uff1a\u6316\u91d1\u5b50\u98ce\u9669\u5927\uff0c\u5356\u5de5\u5177\u66f4\u5bb9\u6613\u3002 - **\u4e0d\u60f3\u82b1\u94b1\u5c31\u82b1\u65f6\u95f4**\uff1a\u901a\u8fc7\u65f6\u95f4\u4e0d\u65ad\u8bd5\u9519\u627e\u5230\u8d5a\u94b1\u7684\u65b9\u6cd5\u3002 - **\u505a\u8d44\u4ea7\u800c\u4e0d\u662f\u5356\u65f6\u95f4**\uff1a\u79ef\u7d2f\u53ef\u4ee5\u6301\u7eed\u6536\u76ca\u7684\u8d44\u4ea7\uff0c\u800c\u4e0d\u662f\u4e00\u6b21\u6027\u5356\u65f6\u95f4\u3002 ### \u4e00\u6761\u7b56\u7565 \u81ea\u5a92\u4f53\u6d41\u91cf\u662f\u5f53\u4e0b\u7528AI\u505a\u526f\u4e1a\u7684\u6700\u4eb2\u6c11\u8def\u5f84\u3002 ## \u5e38\u7528\u8d44\u6e90\u6e05\u5355 \ud83c\udf0d [\u8de8\u5883\u51fa\u6d77\u6280\u672f\u6808](https://github.com/XiaomingX/indie-hacker-tools-plus) \ud83e\udd16",
+        "topics": [
+          "awesome",
+          "jobleap"
+        ],
+        "updated_at": "2026-12-11T00:29:32Z"
+      },
+      "repo": {
+        "description": "ai\u526f\u4e1a\u8d5a\u94b1\u5927\u96c6\u5408\uff0c\u6559\u4f60\u5982\u4f55\u5229\u7528ai\u505a\u4e00\u4e9b\u526f\u4e1a\u9879\u76ee\uff0c\u8d5a\u53d6\u66f4\u591a\u989d\u5916\u6536\u76ca\u3002The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "forks": 1005,
+        "full_name": "XiaomingX/ai-money-maker-handbook",
+        "language": "CSS",
+        "name": "ai-money-maker-handbook",
+        "owner": "XiaomingX",
+        "rank": 7,
+        "stars_today": 1184,
+        "total_stars": 10967,
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.19,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.9,
+        "total": 59.79
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: CSS project with 1184 stars today; score 59.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2010-02-08T13:20:56Z",
+        "default_branch": "main",
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "fork": false,
+        "full_name": "elastic/elasticsearch",
+        "homepage": "https://www.elastic.co/products/elasticsearch",
+        "latest_release": "v9.6.0",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 6815,
+        "primary_language": "Java",
+        "pushed_at": "2026-12-11T00:28:14Z",
+        "readme_excerpt": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more. Use cases enabled by Elasticsearch include: * https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[R",
+        "topics": [
+          "elasticsearch",
+          "java",
+          "search-engine"
+        ],
+        "updated_at": "2026-12-11T00:31:23Z"
+      },
+      "repo": {
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "forks": 26220,
+        "full_name": "elastic/elasticsearch",
+        "language": "Java",
+        "name": "elasticsearch",
+        "owner": "elastic",
+        "rank": 11,
+        "stars_today": 238,
+        "total_stars": 79426,
+        "url": "https://github.com/elastic/elasticsearch"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.05,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 5.53,
+        "technical_quality": 11.2,
+        "total": 59.1
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Java project with 238 stars today; score 59.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mksglu",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "forks": 2451,
+        "full_name": "sponsors/mksglu",
+        "language": "JavaScript",
+        "name": "mksglu",
+        "owner": "sponsors",
+        "rank": 3,
+        "stars_today": 438,
+        "total_stars": 35848,
+        "url": "https://github.com/sponsors/mksglu"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.96,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 7.0,
+        "technical_quality": 3.5,
+        "total": 48.36
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 438 stars today; score 48.4/100."
+    },
+    {
+      "caution": "Production readiness is unclear.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/PurpleDoubleD",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "forks": 1048,
+        "full_name": "sponsors/PurpleDoubleD",
+        "language": "TypeScript",
+        "name": "PurpleDoubleD",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 1102,
+        "total_stars": 7374,
+        "url": "https://github.com/sponsors/PurpleDoubleD"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 4.06,
+        "momentum": 6.16,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 44.67
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 1102 stars today; score 44.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/zed-industries",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80",
+        "forks": 145,
+        "full_name": "sponsors/zed-industries",
+        "language": "Rust",
+        "name": "zed-industries",
+        "owner": "sponsors",
+        "rank": 8,
+        "stars_today": 948,
+        "total_stars": 4523,
+        "url": "https://github.com/sponsors/zed-industries"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.15,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 40.5
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 948 stars today; score 40.5/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-11",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is MiniMax-AI/minimax-code."
+}

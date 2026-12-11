@@ -1,0 +1,30 @@
+GitHub Trending: AI workflow signal - 2026-12-11
+
+Today leans toward AI workflow signal; the strongest pick is MiniMax-AI/minimax-code.
+
+Top picks
+1. MiniMax-AI/minimax-code - 75.3/100
+   https://github.com/MiniMax-AI/minimax-code
+   AI Workflow, DevTools: TypeScript project with 201 stars today; score 75.3/100.
+2. forcedotcom/sf-skills - 72.4/100
+   https://github.com/forcedotcom/sf-skills
+   AI Workflow, DevTools: Python project with 6 stars today; score 72.4/100.
+3. NousResearch/hermes-agent - 71.0/100
+   https://github.com/NousResearch/hermes-agent
+   AI Workflow, Try Today: Python project with 384 stars today; score 71.0/100.
+4. koala73/worldmonitor - 67.5/100
+   https://github.com/koala73/worldmonitor
+   AI Workflow, DevTools: TypeScript project with 239 stars today; score 67.5/100.
+5. sponsors/zed-industries - 40.5/100
+   https://github.com/sponsors/zed-industries
+   AI Workflow, DevTools: Rust project with 948 stars today; score 40.5/100.
+   Caution: Weak onboarding evidence.
+
+Full reviewed list
+- MiniMax-AI/minimax-code: 75.3/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 201 stars today; score 75.3/100.
+- forcedotcom/sf-skills: 72.4/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 6 stars today; score 72.4/100.
+- NousResearch/hermes-agent: 71.0/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 384 stars today; score 71.0/100.
+- koala73/worldmonitor: 67.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 239 stars today; score 67.5/100.
+- sponsors/zed-industries: 40.5/100 [AI Workflow, DevTools, Watch, Hype Risk] AI Workflow, DevTools: Rust project with 948 stars today; score 40.5/100.
+
+Generated for 2026-12-11 from GitHub Trending daily.
