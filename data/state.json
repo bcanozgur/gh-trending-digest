@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11",
+  "last_run": "2026-12-12",
   "repos": {
     "Alishahryar1/free-claude-code": {
       "first_seen": "2026-11-12",
@@ -64,6 +64,15 @@
       "last_stars_today": 577,
       "last_total_stars": 70215
     },
+    "KKKKhazix/khazix-skills": {
+      "first_seen": "2026-12-12",
+      "last_rank": 5,
+      "last_score": 73.98,
+      "last_seen": "2026-12-12",
+      "last_sent": "2026-12-12",
+      "last_stars_today": 178,
+      "last_total_stars": 23458
+    },
     "Likely7/Veyra-NRVideo": {
       "first_seen": "2026-11-13",
       "last_rank": 14,
@@ -73,14 +82,23 @@
       "last_stars_today": 423,
       "last_total_stars": 1884
     },
+    "MervinPraison/PraisonAI": {
+      "first_seen": "2026-12-12",
+      "last_rank": 9,
+      "last_score": 75.73,
+      "last_seen": "2026-12-12",
+      "last_sent": "2026-12-12",
+      "last_stars_today": 24,
+      "last_total_stars": 10043
+    },
     "MiniMax-AI/minimax-code": {
       "first_seen": "2026-12-11",
-      "last_rank": 10,
-      "last_score": 75.31,
-      "last_seen": "2026-12-11",
+      "last_rank": 8,
+      "last_score": 71.87,
+      "last_seen": "2026-12-12",
       "last_sent": "2026-12-11",
-      "last_stars_today": 201,
-      "last_total_stars": 2986
+      "last_stars_today": 413,
+      "last_total_stars": 3331
     },
     "NVIDIA/SkillEvaluator": {
       "first_seen": "2026-11-15",
@@ -99,6 +117,15 @@
       "last_sent": "2026-12-11",
       "last_stars_today": 384,
       "last_total_stars": 270215
+    },
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+      "first_seen": "2026-12-12",
+      "last_rank": 12,
+      "last_score": 37.22,
+      "last_seen": "2026-12-12",
+      "last_sent": "2026-12-12",
+      "last_stars_today": 17,
+      "last_total_stars": 2096
     },
     "QwenLM/qwen-code": {
       "first_seen": "2026-11-12",
@@ -165,12 +192,12 @@
     },
     "XiaomingX/ai-money-maker-handbook": {
       "first_seen": "2026-12-10",
-      "last_rank": 7,
-      "last_score": 59.79,
-      "last_seen": "2026-12-11",
+      "last_rank": 13,
+      "last_score": 61.55,
+      "last_seen": "2026-12-12",
       "last_sent": "2026-12-10",
-      "last_stars_today": 1184,
-      "last_total_stars": 10967
+      "last_stars_today": 1312,
+      "last_total_stars": 12116
     },
     "ag-ui-protocol/ag-ui": {
       "first_seen": "2026-11-14",
@@ -235,14 +262,14 @@
       "last_stars_today": 573,
       "last_total_stars": 92030
     },
-    "block/buzz": {
-      "first_seen": "2026-11-13",
-      "last_rank": 8,
-      "last_score": 63.27,
-      "last_seen": "2026-11-13",
-      "last_sent": "2026-11-13",
-      "last_stars_today": 95,
-      "last_total_stars": 37204
+    "cloudflare/security-audit-skill": {
+      "first_seen": "2026-12-12",
+      "last_rank": 2,
+      "last_score": 67.2,
+      "last_seen": "2026-12-12",
+      "last_sent": "2026-12-12",
+      "last_stars_today": 462,
+      "last_total_stars": 85221
     },
     "cursor/plugins": {
       "first_seen": "2026-11-17",
@@ -300,12 +327,12 @@
     },
     "forcedotcom/sf-skills": {
       "first_seen": "2026-12-11",
-      "last_rank": 4,
-      "last_score": 72.44,
-      "last_seen": "2026-12-11",
+      "last_rank": 7,
+      "last_score": 67.94,
+      "last_seen": "2026-12-12",
       "last_sent": "2026-12-11",
-      "last_stars_today": 6,
-      "last_total_stars": 1342
+      "last_stars_today": 213,
+      "last_total_stars": 1508
     },
     "getarcaneapp/arcane": {
       "first_seen": "2026-11-16",
@@ -382,11 +409,11 @@
     "hindsightai/hindsight": {
       "first_seen": "2026-12-10",
       "last_rank": 6,
-      "last_score": 71.88,
-      "last_seen": "2026-12-11",
+      "last_score": 70.38,
+      "last_seen": "2026-12-12",
       "last_sent": "2026-12-10",
-      "last_stars_today": 2235,
-      "last_total_stars": 69650
+      "last_stars_today": 1279,
+      "last_total_stars": 70810
     },
     "jingyaogong/minimind": {
       "first_seen": "2026-11-17",
@@ -417,21 +444,21 @@
     },
     "koala73/worldmonitor": {
       "first_seen": "2026-12-11",
-      "last_rank": 9,
-      "last_score": 67.5,
-      "last_seen": "2026-12-11",
+      "last_rank": 4,
+      "last_score": 65.76,
+      "last_seen": "2026-12-12",
       "last_sent": "2026-12-11",
-      "last_stars_today": 239,
-      "last_total_stars": 92271
+      "last_stars_today": 675,
+      "last_total_stars": 92927
     },
     "langbot-app/LangBot": {
       "first_seen": "2026-12-10",
-      "last_rank": 1,
-      "last_score": 75.43,
-      "last_seen": "2026-12-11",
+      "last_rank": 3,
+      "last_score": 80.41,
+      "last_seen": "2026-12-12",
       "last_sent": "2026-12-10",
-      "last_stars_today": 832,
-      "last_total_stars": 21736
+      "last_stars_today": 1556,
+      "last_total_stars": 23035
     },
     "lukasz-madon/awesome-remote-job": {
       "first_seen": "2026-12-07",
@@ -496,15 +523,6 @@
       "last_stars_today": 199,
       "last_total_stars": 96115
     },
-    "openai/codex-security": {
-      "first_seen": "2026-11-11",
-      "last_rank": 3,
-      "last_score": 83.85,
-      "last_seen": "2026-11-13",
-      "last_sent": "2026-11-11",
-      "last_stars_today": 754,
-      "last_total_stars": 12910
-    },
     "openvinotoolkit/openvino": {
       "first_seen": "2026-11-18",
       "last_rank": 8,
@@ -568,6 +586,15 @@
       "last_stars_today": 37,
       "last_total_stars": 36438
     },
+    "sponsors/DietrichGebert": {
+      "first_seen": "2026-12-12",
+      "last_rank": 10,
+      "last_score": 39.43,
+      "last_seen": "2026-12-12",
+      "last_sent": "2026-12-12",
+      "last_stars_today": 643,
+      "last_total_stars": 209399
+    },
     "sponsors/Infisical": {
       "first_seen": "2026-12-04",
       "last_rank": 5,
@@ -612,15 +639,6 @@
       "last_sent": "2026-12-05",
       "last_stars_today": 1682,
       "last_total_stars": 134342
-    },
-    "sponsors/ZhuLinsen": {
-      "first_seen": "2026-11-13",
-      "last_rank": 4,
-      "last_score": 33.54,
-      "last_seen": "2026-11-13",
-      "last_sent": "2026-11-13",
-      "last_stars_today": 272,
-      "last_total_stars": 71365
     },
     "sponsors/affaan-m": {
       "first_seen": "2026-06-24",
@@ -750,12 +768,12 @@
     },
     "sponsors/mksglu": {
       "first_seen": "2026-12-10",
-      "last_rank": 3,
-      "last_score": 48.36,
-      "last_seen": "2026-12-11",
+      "last_rank": 1,
+      "last_score": 49.53,
+      "last_seen": "2026-12-12",
       "last_sent": "2026-12-10",
-      "last_stars_today": 438,
-      "last_total_stars": 35848
+      "last_stars_today": 468,
+      "last_total_stars": 36815
     },
     "sponsors/nodejs": {
       "first_seen": "2026-10-23",
@@ -821,21 +839,12 @@
     },
     "sponsors/zed-industries": {
       "first_seen": "2026-12-11",
-      "last_rank": 8,
-      "last_score": 40.5,
-      "last_seen": "2026-12-11",
+      "last_rank": 14,
+      "last_score": 36.79,
+      "last_seen": "2026-12-12",
       "last_sent": "2026-12-11",
-      "last_stars_today": 948,
-      "last_total_stars": 4523
-    },
-    "tailscale/tailcat": {
-      "first_seen": "2026-11-13",
-      "last_rank": 10,
-      "last_score": 59.88,
-      "last_seen": "2026-11-13",
-      "last_sent": "2026-11-13",
-      "last_stars_today": 173,
-      "last_total_stars": 9280
+      "last_stars_today": 1080,
+      "last_total_stars": 5397
     },
     "thesysdev/openui": {
       "first_seen": "2026-12-04",
@@ -872,6 +881,24 @@
       "last_sent": "2026-11-10",
       "last_stars_today": 659,
       "last_total_stars": 15070
+    },
+    "weave-os/router": {
+      "first_seen": "2026-12-12",
+      "last_rank": 11,
+      "last_score": 69.89,
+      "last_seen": "2026-12-12",
+      "last_sent": "2026-12-12",
+      "last_stars_today": 33,
+      "last_total_stars": 6022
+    },
+    "xtool-org/xtool": {
+      "first_seen": "2026-12-12",
+      "last_rank": 15,
+      "last_score": 64.04,
+      "last_seen": "2026-12-12",
+      "last_sent": "2026-12-12",
+      "last_stars_today": 530,
+      "last_total_stars": 17479
     },
     "zeux/meshoptimizer": {
       "first_seen": "2026-12-08",

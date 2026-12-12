@@ -1,0 +1,31 @@
+GitHub Trending: AI workflow signal - 2026-12-12
+
+Today leans toward AI workflow signal; the strongest pick is MervinPraison/PraisonAI.
+
+Top picks
+1. MervinPraison/PraisonAI - 75.7/100
+   https://github.com/MervinPraison/PraisonAI
+   AI Workflow, DevTools: Python project with 24 stars today; score 75.7/100.
+2. KKKKhazix/khazix-skills - 74.0/100
+   https://github.com/KKKKhazix/khazix-skills
+   AI Workflow, DevTools: Python project with 178 stars today; score 74.0/100.
+3. weave-os/router - 69.9/100
+   https://github.com/weave-os/router
+   AI Workflow, DevTools: Go project with 33 stars today; score 69.9/100.
+4. cloudflare/security-audit-skill - 67.2/100
+   https://github.com/cloudflare/security-audit-skill
+   AI Workflow, DevTools: JavaScript project with 462 stars today; score 67.2/100.
+5. xtool-org/xtool - 64.0/100
+   https://github.com/xtool-org/xtool
+   AI Workflow, DevTools: Swift project with 530 stars today; score 64.0/100.
+
+Full reviewed list
+- MervinPraison/PraisonAI: 75.7/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 24 stars today; score 75.7/100.
+- KKKKhazix/khazix-skills: 74.0/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 178 stars today; score 74.0/100.
+- weave-os/router: 69.9/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Go project with 33 stars today; score 69.9/100.
+- cloudflare/security-audit-skill: 67.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: JavaScript project with 462 stars today; score 67.2/100.
+- xtool-org/xtool: 64.0/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Swift project with 530 stars today; score 64.0/100.
+- sponsors/DietrichGebert: 39.4/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: JavaScript project with 643 stars today; score 39.4/100.
+- PathOfBuildingCommunity/PathOfBuilding-PoE2: 37.2/100 [Watch] Watch: Lua project with 17 stars today; score 37.2/100.
+
+Generated for 2026-12-12 from GitHub Trending daily.
