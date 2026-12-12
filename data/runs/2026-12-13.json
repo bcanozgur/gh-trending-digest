@@ -1,0 +1,869 @@
+{
+  "date": "2026-12-13",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-08T21:14:39Z",
+        "default_branch": "main",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "fork": false,
+        "full_name": "BaaRai/ARTEX",
+        "homepage": null,
+        "latest_release": "v0.7.1",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 178,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-12T22:44:59Z",
+        "readme_excerpt": "<div align=\"center\"> <img src=\"web/public/logo.svg\" width=\"84\" alt=\"ARTEX logo\" /> # ARTEX **Autonomous penetration testing that keeps its receipts.** Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. [![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&color=6b34db)](https://github.com/BaaRai/ARTEX/releases) [![License](https://img.shields.io/github/license/BaaRa",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "artex",
+          "autonomous-agents",
+          "bug-bounty",
+          "docker",
+          "golang",
+          "linux",
+          "llm",
+          "mcp",
+          "nextjs",
+          "penetration-testing",
+          "pentest",
+          "postgresql",
+          "rea",
+          "red-team",
+          "security",
+          "security-automation",
+          "sqlite",
+          "typescript"
+        ],
+        "updated_at": "2026-12-12T23:17:50Z"
+      },
+      "repo": {
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "forks": 14333,
+        "full_name": "BaaRai/ARTEX",
+        "language": "Go",
+        "name": "ARTEX",
+        "owner": "BaaRai",
+        "rank": 4,
+        "stars_today": 1068,
+        "total_stars": 39137,
+        "url": "https://github.com/BaaRai/ARTEX"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 8.64,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.95,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 82.75
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Go project with 1068 stars today; score 82.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-08-17T00:44:59Z",
+        "default_branch": "main",
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "fork": false,
+        "full_name": "CopilotKit/OpenBot",
+        "homepage": "https://open.bot",
+        "latest_release": "v1.2.19",
+        "license_spdx": "MIT",
+        "open_issues": 369,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-12T23:15:30Z",
+        "readme_excerpt": "<div align=\"center\"> <img src=\"app/src/assets/openbot-logo.png\" alt=\"\" width=\"72\"> # OpenBot ### AI coworkers. Ready for the enterprise. A modular, self-hostable workspace for AI coworkers.<br> Choose your models. Bring your agents. Own your infrastructure. [open.bot](https://open.bot) \u00b7 [Docs](docs/README.md) \u00b7 [Deploy on Kubernetes](#deploy-on-kubernetes) \u00b7 [Run from source](#run-from-source) [![GitHub Trending: #3 Repository Of The Day](https://trendshift.io/api/badge/repositories/175080)](ht",
+        "topics": [
+          "ag-ui",
+          "agent-governance",
+          "ai-agents",
+          "browser-automation",
+          "copilotkit",
+          "generative-ui",
+          "mcp"
+        ],
+        "updated_at": "2026-12-12T23:16:17Z"
+      },
+      "repo": {
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "forks": 2236,
+        "full_name": "CopilotKit/OpenBot",
+        "language": "TypeScript",
+        "name": "OpenBot",
+        "owner": "CopilotKit",
+        "rank": 8,
+        "stars_today": 223,
+        "total_stars": 15515,
+        "url": "https://github.com/CopilotKit/OpenBot"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.74,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 77.64
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 223 stars today; score 77.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-11T04:00:54Z",
+        "default_branch": "main",
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "fork": false,
+        "full_name": "twobirdsfly/Hentai-Park",
+        "homepage": null,
+        "latest_release": "v0.15.6",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 32,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-12T16:33:13Z",
+        "readme_excerpt": "[\u7b80\u4f53\u4e2d\u6587](README.md) \u00b7 [\u7e41\u9ad4\u4e2d\u6587](docs/i18n/zh-Hant/README.md) \u00b7 [\u65e5\u672c\u8a9e](docs/i18n/ja/README.md) \u00b7 [\ud55c\uad6d\uc5b4](docs/i18n/ko/README.md) \u00b7 [English](docs/i18n/en/README.md) \u00b7 [Espa\u00f1ol](docs/i18n/es/README.md) \u00b7 [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](docs/i18n/ru/README.md) \u00b7 [\u0627\u0644\u0639\u0631\u0628\u064a\u0629](docs/i18n/ar/README.md) <p align=\"center\"><img src=\"docs/images/banner.svg\" alt=\"HentaiPark \u00b7 18+\" width=\"100%\"></p> <p align=\"center\"><strong>\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\u3002\u53d1\u73b0\u3001\u9605\u8bfb\u3001\u89c2\u770b\u4e0e\u6536\u85cf\uff0c\u4e00\u7ad9\u5b8c\u6210\u3002</strong></p> <p align=\"center\">\u6c47\u805a\u672c\u5b50\u3001\u91cc\u756a\u3001JAV\u3001\u5199\u771f\u3001\u89c6\u9891\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\uff0c\u8de8\u7ad9\u68c0\u7d22\u4e0e\u5185\u5bb9\u7ba1\u7406\u8d2f\u7a7f\u9605\u8bfb\u3001\u89c2\u770b\u548c\u6536\u85cf\u3002</p> <p align=",
+        "topics": [],
+        "updated_at": "2026-12-12T23:14:57Z"
+      },
+      "repo": {
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "forks": 1243,
+        "full_name": "twobirdsfly/Hentai-Park",
+        "language": "TypeScript",
+        "name": "Hentai-Park",
+        "owner": "twobirdsfly",
+        "rank": 12,
+        "stars_today": 1638,
+        "total_stars": 9772,
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.42,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 4.25,
+        "technical_quality": 14.0,
+        "total": 67.41
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 1638 stars today; score 67.4/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-08T21:14:39Z",
+        "default_branch": "main",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "fork": false,
+        "full_name": "BaaRai/ARTEX",
+        "homepage": null,
+        "latest_release": "v0.7.1",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 178,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-12T22:44:59Z",
+        "readme_excerpt": "<div align=\"center\"> <img src=\"web/public/logo.svg\" width=\"84\" alt=\"ARTEX logo\" /> # ARTEX **Autonomous penetration testing that keeps its receipts.** Self-hosted multi-agent offensive security. A planner explores, workers run real tools, and every finding stays bound to the assets and HTTP traffic that prove it. [![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&color=6b34db)](https://github.com/BaaRai/ARTEX/releases) [![License](https://img.shields.io/github/license/BaaRa",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "artex",
+          "autonomous-agents",
+          "bug-bounty",
+          "docker",
+          "golang",
+          "linux",
+          "llm",
+          "mcp",
+          "nextjs",
+          "penetration-testing",
+          "pentest",
+          "postgresql",
+          "rea",
+          "red-team",
+          "security",
+          "security-automation",
+          "sqlite",
+          "typescript"
+        ],
+        "updated_at": "2026-12-12T23:17:50Z"
+      },
+      "repo": {
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "forks": 14333,
+        "full_name": "BaaRai/ARTEX",
+        "language": "Go",
+        "name": "ARTEX",
+        "owner": "BaaRai",
+        "rank": 4,
+        "stars_today": 1068,
+        "total_stars": 39137,
+        "url": "https://github.com/BaaRai/ARTEX"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 8.64,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.95,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 82.75
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Go project with 1068 stars today; score 82.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-08-17T00:44:59Z",
+        "default_branch": "main",
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "fork": false,
+        "full_name": "CopilotKit/OpenBot",
+        "homepage": "https://open.bot",
+        "latest_release": "v1.2.19",
+        "license_spdx": "MIT",
+        "open_issues": 369,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-12T23:15:30Z",
+        "readme_excerpt": "<div align=\"center\"> <img src=\"app/src/assets/openbot-logo.png\" alt=\"\" width=\"72\"> # OpenBot ### AI coworkers. Ready for the enterprise. A modular, self-hostable workspace for AI coworkers.<br> Choose your models. Bring your agents. Own your infrastructure. [open.bot](https://open.bot) \u00b7 [Docs](docs/README.md) \u00b7 [Deploy on Kubernetes](#deploy-on-kubernetes) \u00b7 [Run from source](#run-from-source) [![GitHub Trending: #3 Repository Of The Day](https://trendshift.io/api/badge/repositories/175080)](ht",
+        "topics": [
+          "ag-ui",
+          "agent-governance",
+          "ai-agents",
+          "browser-automation",
+          "copilotkit",
+          "generative-ui",
+          "mcp"
+        ],
+        "updated_at": "2026-12-12T23:16:17Z"
+      },
+      "repo": {
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "forks": 2236,
+        "full_name": "CopilotKit/OpenBot",
+        "language": "TypeScript",
+        "name": "OpenBot",
+        "owner": "CopilotKit",
+        "rank": 8,
+        "stars_today": 223,
+        "total_stars": 15515,
+        "url": "https://github.com/CopilotKit/OpenBot"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.74,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 77.64
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 223 stars today; score 77.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-12-07T08:48:02Z",
+        "default_branch": "master",
+        "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "fork": false,
+        "full_name": "langbot-app/LangBot",
+        "homepage": "https://space.langbot.app/cloud",
+        "latest_release": "v4.12.2",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 77,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-12T18:45:22Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://langbot.app\"> <img width=\"130\" src=\"res/logo-blue.png\" alt=\"LangBot\"/> </a> <div align=\"center\"> <a href=\"https://trendshift.io/repositories/15848?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-15848\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/15848\" alt=\"langbot-app%2FLangBot | Trendshift\" width=\"250\" height=\"55\"/></a> <h3>AI agents that work in your chats.</h3> <h4>Brin",
+        "topics": [
+          "agent",
+          "coze",
+          "deepseek",
+          "dify",
+          "dingtalk",
+          "discord",
+          "feishu",
+          "kook",
+          "langbot",
+          "lark",
+          "line",
+          "llm",
+          "n8n",
+          "ollama",
+          "openai",
+          "plugins",
+          "qq",
+          "rag",
+          "telegram",
+          "wechat"
+        ],
+        "updated_at": "2026-12-12T23:15:37Z"
+      },
+      "repo": {
+        "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "forks": 2538,
+        "full_name": "langbot-app/LangBot",
+        "language": "Python",
+        "name": "LangBot",
+        "owner": "langbot-app",
+        "rank": 3,
+        "stars_today": 926,
+        "total_stars": 23880,
+        "url": "https://github.com/langbot-app/LangBot"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 8.06,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 76.76
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 926 stars today; score 76.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-11T04:00:54Z",
+        "default_branch": "main",
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "fork": false,
+        "full_name": "twobirdsfly/Hentai-Park",
+        "homepage": null,
+        "latest_release": "v0.15.6",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 32,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-12T16:33:13Z",
+        "readme_excerpt": "[\u7b80\u4f53\u4e2d\u6587](README.md) \u00b7 [\u7e41\u9ad4\u4e2d\u6587](docs/i18n/zh-Hant/README.md) \u00b7 [\u65e5\u672c\u8a9e](docs/i18n/ja/README.md) \u00b7 [\ud55c\uad6d\uc5b4](docs/i18n/ko/README.md) \u00b7 [English](docs/i18n/en/README.md) \u00b7 [Espa\u00f1ol](docs/i18n/es/README.md) \u00b7 [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](docs/i18n/ru/README.md) \u00b7 [\u0627\u0644\u0639\u0631\u0628\u064a\u0629](docs/i18n/ar/README.md) <p align=\"center\"><img src=\"docs/images/banner.svg\" alt=\"HentaiPark \u00b7 18+\" width=\"100%\"></p> <p align=\"center\"><strong>\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\u3002\u53d1\u73b0\u3001\u9605\u8bfb\u3001\u89c2\u770b\u4e0e\u6536\u85cf\uff0c\u4e00\u7ad9\u5b8c\u6210\u3002</strong></p> <p align=\"center\">\u6c47\u805a\u672c\u5b50\u3001\u91cc\u756a\u3001JAV\u3001\u5199\u771f\u3001\u89c6\u9891\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\uff0c\u8de8\u7ad9\u68c0\u7d22\u4e0e\u5185\u5bb9\u7ba1\u7406\u8d2f\u7a7f\u9605\u8bfb\u3001\u89c2\u770b\u548c\u6536\u85cf\u3002</p> <p align=",
+        "topics": [],
+        "updated_at": "2026-12-12T23:14:57Z"
+      },
+      "repo": {
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "forks": 1243,
+        "full_name": "twobirdsfly/Hentai-Park",
+        "language": "TypeScript",
+        "name": "Hentai-Park",
+        "owner": "twobirdsfly",
+        "rank": 12,
+        "stars_today": 1638,
+        "total_stars": 9772,
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.42,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 4.25,
+        "technical_quality": 14.0,
+        "total": 67.41
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 1638 stars today; score 67.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-18T14:08:44Z",
+        "default_branch": "main",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "fork": false,
+        "full_name": "cloudflare/security-audit-skill",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 171,
+        "primary_language": "JavaScript",
+        "pushed_at": "2026-12-09T20:51:48Z",
+        "readme_excerpt": "# security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in [Build your own vulnerability harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness). The harness grew into a multi-",
+        "topics": [],
+        "updated_at": "2026-12-12T23:16:50Z"
+      },
+      "repo": {
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "forks": 6257,
+        "full_name": "cloudflare/security-audit-skill",
+        "language": "JavaScript",
+        "name": "security-audit-skill",
+        "owner": "cloudflare",
+        "rank": 6,
+        "stars_today": 1418,
+        "total_stars": 86267,
+        "url": "https://github.com/cloudflare/security-audit-skill"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.15,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 5.53,
+        "technical_quality": 11.9,
+        "total": 66.2
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 1418 stars today; score 66.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-27T17:56:27Z",
+        "default_branch": "main",
+        "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "fork": false,
+        "full_name": "weave-os/router",
+        "homepage": "https://weaveos.com/products/router",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 541,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-12T07:30:13Z",
+        "readme_excerpt": "<div align=\"center\"> <img width=\"7559\" height=\"1200\" alt=\"Weave Router\" src=\"docs/router-banner.png\" /> [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Managed deployment](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Frouter.weaveos.com%2Fv1%2Fversion&query=%24.display&label=managed%20deployment&color=EC6341&cacheSeconds=1800)](https://github.com/weave-os/router/deployments) ![Built with Weave Router](docs/badges/router-badge-dark.svg)",
+        "topics": [
+          "agentic-coding",
+          "ai-gateway",
+          "anthropic",
+          "claude-code",
+          "codex",
+          "model-router",
+          "openai-compatible"
+        ],
+        "updated_at": "2026-12-12T23:13:06Z"
+      },
+      "repo": {
+        "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "forks": 507,
+        "full_name": "weave-os/router",
+        "language": "Go",
+        "name": "router",
+        "owner": "weave-os",
+        "rank": 11,
+        "stars_today": 293,
+        "total_stars": 6281,
+        "url": "https://github.com/weave-os/router"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.66,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 66.01
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Go project with 293 stars today; score 66.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-22T22:22:28Z",
+        "default_branch": "main",
+        "description": "The agent that grows with you",
+        "fork": false,
+        "full_name": "NousResearch/hermes-agent",
+        "homepage": "https://hermesagent.com",
+        "latest_release": "v1.0.3",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 55541,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-12T22:51:14Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"> </p> # Hermes Agent \u2624 <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a> </p> <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a> <a href=\"https://discord.gg/NousRese",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updated_at": "2026-12-12T23:16:57Z"
+      },
+      "repo": {
+        "description": "The agent that grows with you",
+        "forks": 62194,
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "name": "hermes-agent",
+        "owner": "NousResearch",
+        "rank": 9,
+        "stars_today": 336,
+        "total_stars": 271112,
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.17,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 65.47
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 336 stars today; score 65.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-08T17:26:06Z",
+        "default_branch": "main",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "fork": false,
+        "full_name": "koala73/worldmonitor",
+        "homepage": "https://www.worldmonitor.app",
+        "latest_release": "v2.11.11",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 357,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-12T21:51:40Z",
+        "readme_excerpt": "# World Monitor [\u7b80\u4f53\u4e2d\u6587](README.zh-CN.md) | [\u65e5\u672c\u8a9e](README.ja-JP.md) | [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](README.ru.md) **Real-time global intelligence dashboard** \u2014 AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. [![GitHub stars](https://img.shields.io/github/stars/koala73/w",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "updated_at": "2026-12-12T23:10:37Z"
+      },
+      "repo": {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "forks": 14890,
+        "full_name": "koala73/worldmonitor",
+        "language": "TypeScript",
+        "name": "worldmonitor",
+        "owner": "koala73",
+        "rank": 7,
+        "stars_today": 608,
+        "total_stars": 93493,
+        "url": "https://github.com/koala73/worldmonitor"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.85,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 64.8
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 608 stars today; score 64.8/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mksglu",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "forks": 2759,
+        "full_name": "sponsors/mksglu",
+        "language": "JavaScript",
+        "name": "mksglu",
+        "owner": "sponsors",
+        "rank": 1,
+        "stars_today": 1273,
+        "total_stars": 37870,
+        "url": "https://github.com/sponsors/mksglu"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 10.13,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 7.0,
+        "technical_quality": 3.5,
+        "total": 53.53
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 1273 stars today; score 53.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/DietrichGebert",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "forks": 12607,
+        "full_name": "sponsors/DietrichGebert",
+        "language": "JavaScript",
+        "name": "DietrichGebert",
+        "owner": "sponsors",
+        "rank": 10,
+        "stars_today": 1110,
+        "total_stars": 210553,
+        "url": "https://github.com/sponsors/DietrichGebert"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 8.0,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 36.45
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: JavaScript project with 1110 stars today; score 36.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/zed-industries",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. \ud83d\ude80",
+        "forks": 585,
+        "full_name": "sponsors/zed-industries",
+        "language": "Rust",
+        "name": "zed-industries",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 648,
+        "total_stars": 5976,
+        "url": "https://github.com/sponsors/zed-industries"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.78,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 35.93
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 648 stars today; score 35.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-12-02T13:05:35Z",
+        "default_branch": "dev",
+        "description": null,
+        "fork": false,
+        "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "homepage": null,
+        "latest_release": "v0.25.0",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 238,
+        "primary_language": "Lua",
+        "pushed_at": "2026-12-12T23:15:29Z",
+        "readme_excerpt": "# Path of Building 2 Community ## Welcome to Path of Building 2, an offline build planner for Path of Exile 2! <p float=\"middle\"> <img alt=\"Tree tab\" src=\"https://github.com/user-attachments/assets/225bf25f-1ac4-4639-b280-565a24d2a2fc\" width=\"48%\" /> <img alt=\"Items tab\" src=\"https://github.com/user-attachments/assets/de8e6dc0-1e1a-46c5-b8a4-18877e67d48d\" width=\"48%\" /> </p> ## Download Head over to the [Releases](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases) page to d",
+        "topics": [],
+        "updated_at": "2026-12-12T22:53:41Z"
+      },
+      "repo": {
+        "description": "",
+        "forks": 906,
+        "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "language": "Lua",
+        "name": "PathOfBuilding-PoE2",
+        "owner": "PathOfBuildingCommunity",
+        "rank": 5,
+        "stars_today": 108,
+        "total_stars": 2189,
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 4.9,
+        "momentum": 3.58,
+        "novelty": 2.8,
+        "practical_usefulness": 5.95,
+        "production_readiness": 4.2,
+        "strategic_relevance": 1.46,
+        "technical_quality": 11.2,
+        "total": 34.09
+      },
+      "tags": [
+        "Watch"
+      ],
+      "verdict": "Watch: Lua project with 108 stars today; score 34.1/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-13",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is BaaRai/ARTEX."
+}

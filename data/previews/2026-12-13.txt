@@ -1,0 +1,21 @@
+GitHub Trending: AI workflow signal - 2026-12-13
+
+Today leans toward AI workflow signal; the strongest pick is BaaRai/ARTEX.
+
+Top picks
+1. BaaRai/ARTEX - 82.8/100
+   https://github.com/BaaRai/ARTEX
+   AI Workflow, DevTools: Go project with 1068 stars today; score 82.8/100.
+2. CopilotKit/OpenBot - 77.6/100
+   https://github.com/CopilotKit/OpenBot
+   AI Workflow, DevTools: TypeScript project with 223 stars today; score 77.6/100.
+3. twobirdsfly/Hentai-Park - 67.4/100
+   https://github.com/twobirdsfly/Hentai-Park
+   AI Workflow, DevTools: TypeScript project with 1638 stars today; score 67.4/100.
+
+Full reviewed list
+- BaaRai/ARTEX: 82.8/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Go project with 1068 stars today; score 82.8/100.
+- CopilotKit/OpenBot: 77.6/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 223 stars today; score 77.6/100.
+- twobirdsfly/Hentai-Park: 67.4/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 1638 stars today; score 67.4/100.
+
+Generated for 2026-12-13 from GitHub Trending daily.
