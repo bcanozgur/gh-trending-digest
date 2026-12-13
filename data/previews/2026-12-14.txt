@@ -1,0 +1,31 @@
+GitHub Trending: AI workflow signal - 2026-12-14
+
+Today leans toward AI workflow signal; the strongest pick is KeygraphHQ/shannon.
+
+Top picks
+1. KeygraphHQ/shannon - 76.4/100
+   https://github.com/KeygraphHQ/shannon
+   AI Workflow, DevTools: TypeScript project with 78 stars today; score 76.4/100.
+2. antoniaci/blackbird - 58.6/100
+   https://github.com/antoniaci/blackbird
+   AI Workflow, DevTools: Python project with 61 stars today; score 58.6/100.
+3. shiyu-coder/Kronos - 55.0/100
+   https://github.com/shiyu-coder/Kronos
+   AI Workflow, Try Today: Python project with 65 stars today; score 55.0/100.
+4. sponsors/AlexsJones - 37.4/100
+   https://github.com/sponsors/AlexsJones
+   AI Workflow, Watch: Rust project with 193 stars today; score 37.4/100.
+   Caution: Weak onboarding evidence.
+5. sponsors/abhinavxd - 23.0/100
+   https://github.com/sponsors/abhinavxd
+   Watch, Hype Risk: Go project with 247 stars today; score 23.0/100.
+   Caution: Weak onboarding evidence.
+
+Full reviewed list
+- KeygraphHQ/shannon: 76.4/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 78 stars today; score 76.4/100.
+- antoniaci/blackbird: 58.6/100 [AI Workflow, DevTools, Deep Dive] AI Workflow, DevTools: Python project with 61 stars today; score 58.6/100.
+- shiyu-coder/Kronos: 55.0/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 65 stars today; score 55.0/100.
+- sponsors/AlexsJones: 37.4/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Rust project with 193 stars today; score 37.4/100.
+- sponsors/abhinavxd: 23.0/100 [Watch, Hype Risk] Watch, Hype Risk: Go project with 247 stars today; score 23.0/100.
+
+Generated for 2026-12-14 from GitHub Trending daily.

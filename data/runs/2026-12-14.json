@@ -1,0 +1,947 @@
+{
+  "date": "2026-12-14",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-09-27T01:51:47Z",
+        "default_branch": "main",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "fork": false,
+        "full_name": "KeygraphHQ/shannon",
+        "homepage": "https://keygraph.io/",
+        "latest_release": "v3.7.0",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 28,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-02T09:11:25Z",
+        "readme_excerpt": "> [!NOTE] > **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. <div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/github-banner-dark.png\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/github-banner-light.png\"> <img src=\"./assets/github-banner-light.png\" a",
+        "topics": [
+          "ai-penetration-testing",
+          "ai-security",
+          "api-security",
+          "appsec",
+          "ci-cd",
+          "cybersecurity",
+          "devsecops",
+          "ethical-hacking",
+          "offensive-security",
+          "owasp",
+          "penetration-testing",
+          "pentesting",
+          "pentesting-tools",
+          "red-teaming",
+          "sarif",
+          "security",
+          "security-audit",
+          "security-automation",
+          "security-testing",
+          "security-tools"
+        ],
+        "updated_at": "2026-12-13T23:00:50Z"
+      },
+      "repo": {
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "forks": 6411,
+        "full_name": "KeygraphHQ/shannon",
+        "language": "TypeScript",
+        "name": "shannon",
+        "owner": "KeygraphHQ",
+        "rank": 6,
+        "stars_today": 78,
+        "total_stars": 53359,
+        "url": "https://github.com/KeygraphHQ/shannon"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.28,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 76.43
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 78 stars today; score 76.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-05-06T14:25:44Z",
+        "default_branch": "main",
+        "description": "An OSINT tool to search for accounts by username and email in social networks.",
+        "fork": false,
+        "full_name": "antoniaci/blackbird",
+        "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 17,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-03T19:14:38Z",
+        "readme_excerpt": "# Blackbird <figure><img src=\"./docs/.gitbook/assets/ai-demo.png\" alt=\"\"><figcaption></figcaption></figure> > Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Features include smart filters, polished PDF/CSV exports, and fully automated analysis \u2014 all from a single CLI. <br> [![Sherl",
+        "topics": [
+          "cybersecurity",
+          "osint",
+          "pentesting",
+          "python"
+        ],
+        "updated_at": "2026-12-13T22:59:56Z"
+      },
+      "repo": {
+        "description": "An OSINT tool to search for accounts by username and email in social networks.",
+        "forks": 1649,
+        "full_name": "antoniaci/blackbird",
+        "language": "Python",
+        "name": "blackbird",
+        "owner": "antoniaci",
+        "rank": 11,
+        "stars_today": 61,
+        "total_stars": 10817,
+        "url": "https://github.com/antoniaci/blackbird"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.47,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 3.85,
+        "strategic_relevance": 4.27,
+        "technical_quality": 9.1,
+        "total": 58.57
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 61 stars today; score 58.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-01T02:54:32Z",
+        "default_branch": "master",
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "fork": false,
+        "full_name": "shiyu-coder/Kronos",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 303,
+        "primary_language": "Python",
+        "pushed_at": "2026-04-13T12:38:49Z",
+        "readme_excerpt": "<div align=\"center\"> <h2><b>Kronos: A Foundation Model for the Language of Financial Markets </b></h2> </div> <div align=\"center\"> </a> <a href=\"https://huggingface.co/NeoQuasar\"> <img src=\"https://img.shields.io/badge/\ud83e\udd17-Hugging_Face-yellow\" alt=\"Hugging Face\"> </a> <a href=\"https://shiyu-coder.github.io/Kronos-demo/\"> <img src=\"https://img.shields.io/badge/\ud83d\ude80-Live_Demo-brightgreen\" alt=\"Live Demo\"> </a> <a href=\"https://github.com/shiyu-coder/Kronos/graphs/commit-activity\"> <img src=\"https://img",
+        "topics": [],
+        "updated_at": "2026-12-13T22:55:47Z"
+      },
+      "repo": {
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "forks": 8172,
+        "full_name": "shiyu-coder/Kronos",
+        "language": "Python",
+        "name": "Kronos",
+        "owner": "shiyu-coder",
+        "rank": 9,
+        "stars_today": 65,
+        "total_stars": 49046,
+        "url": "https://github.com/shiyu-coder/Kronos"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.78,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 55.03
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 65 stars today; score 55.0/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/AlexsJones",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "forks": 2739,
+        "full_name": "sponsors/AlexsJones",
+        "language": "Rust",
+        "name": "AlexsJones",
+        "owner": "sponsors",
+        "rank": 7,
+        "stars_today": 193,
+        "total_stars": 40159,
+        "url": "https://github.com/sponsors/AlexsJones"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.72,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 37.37
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 193 stars today; score 37.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/abhinavxd",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "forks": 518,
+        "full_name": "sponsors/abhinavxd",
+        "language": "Go",
+        "name": "abhinavxd",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 247,
+        "total_stars": 4148,
+        "url": "https://github.com/sponsors/abhinavxd"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.27,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 1.34,
+        "technical_quality": 3.5,
+        "total": 23.01
+      },
+      "tags": [
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "Watch, Hype Risk: Go project with 247 stars today; score 23.0/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-09-27T01:51:47Z",
+        "default_branch": "main",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "fork": false,
+        "full_name": "KeygraphHQ/shannon",
+        "homepage": "https://keygraph.io/",
+        "latest_release": "v3.7.0",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 28,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-02T09:11:25Z",
+        "readme_excerpt": "> [!NOTE] > **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. <div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/github-banner-dark.png\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/github-banner-light.png\"> <img src=\"./assets/github-banner-light.png\" a",
+        "topics": [
+          "ai-penetration-testing",
+          "ai-security",
+          "api-security",
+          "appsec",
+          "ci-cd",
+          "cybersecurity",
+          "devsecops",
+          "ethical-hacking",
+          "offensive-security",
+          "owasp",
+          "penetration-testing",
+          "pentesting",
+          "pentesting-tools",
+          "red-teaming",
+          "sarif",
+          "security",
+          "security-audit",
+          "security-automation",
+          "security-testing",
+          "security-tools"
+        ],
+        "updated_at": "2026-12-13T23:00:50Z"
+      },
+      "repo": {
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "forks": 6411,
+        "full_name": "KeygraphHQ/shannon",
+        "language": "TypeScript",
+        "name": "shannon",
+        "owner": "KeygraphHQ",
+        "rank": 6,
+        "stars_today": 78,
+        "total_stars": 53359,
+        "url": "https://github.com/KeygraphHQ/shannon"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.28,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 76.43
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 78 stars today; score 76.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-03-19T16:45:25Z",
+        "default_branch": "main",
+        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "fork": false,
+        "full_name": "MervinPraison/PraisonAI",
+        "homepage": "https://praison.ai",
+        "latest_release": "v4.9.0",
+        "license_spdx": "MIT",
+        "open_issues": 198,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-13T18:15:15Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/images/logo_dark.png\" /> <source media=\"(prefers-color-scheme: light)\" srcset=\".github/images/logo_light.png\" /> <img alt=\"PraisonAI Logo\" src=\".github/images/logo_light.png\" width=\"250\" /> </picture> </p> <!-- mcp-name: io.github.MervinPraison/praisonai --> <p align=\"center\"> <a href=\"https://github.com/MervinPraison/PraisonAI\"><img src=\"https://static.pepy.tech/badge/PraisonAI\" alt=\"Total Downloads\" /></a",
+        "topics": [
+          "agents",
+          "ai",
+          "ai-agent-framework",
+          "ai-agent-sdk",
+          "ai-agents",
+          "ai-agents-sdk",
+          "aiagents",
+          "air-gapped",
+          "framework",
+          "llm",
+          "multi-agent",
+          "multi-agent-system",
+          "multi-agents",
+          "on-premise",
+          "openclaw",
+          "private-ai",
+          "python",
+          "regulated-industries",
+          "self-hosted"
+        ],
+        "updated_at": "2026-12-13T22:51:17Z"
+      },
+      "repo": {
+        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "forks": 1877,
+        "full_name": "MervinPraison/PraisonAI",
+        "language": "Python",
+        "name": "PraisonAI",
+        "owner": "MervinPraison",
+        "rank": 10,
+        "stars_today": 27,
+        "total_stars": 10272,
+        "url": "https://github.com/MervinPraison/PraisonAI"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.44,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 70.39
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 27 stars today; score 70.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-22T22:22:28Z",
+        "default_branch": "main",
+        "description": "The agent that grows with you",
+        "fork": false,
+        "full_name": "NousResearch/hermes-agent",
+        "homepage": "https://hermesagent.com",
+        "latest_release": "v1.0.3",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 55892,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-13T22:51:40Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"> </p> # Hermes Agent \u2624 <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a> </p> <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a> <a href=\"https://discord.gg/NousRese",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updated_at": "2026-12-13T23:00:47Z"
+      },
+      "repo": {
+        "description": "The agent that grows with you",
+        "forks": 62405,
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "name": "hermes-agent",
+        "owner": "NousResearch",
+        "rank": 8,
+        "stars_today": 579,
+        "total_stars": 271631,
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.54,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 66.84
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 579 stars today; score 66.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-08T17:26:06Z",
+        "default_branch": "main",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "fork": false,
+        "full_name": "koala73/worldmonitor",
+        "homepage": "https://www.worldmonitor.app",
+        "latest_release": "v2.11.11",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 360,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-13T21:09:27Z",
+        "readme_excerpt": "# World Monitor [\u7b80\u4f53\u4e2d\u6587](README.zh-CN.md) | [\u65e5\u672c\u8a9e](README.ja-JP.md) | [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](README.ru.md) **Real-time global intelligence dashboard** \u2014 AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site. [![GitHub stars](https://img.shields.io/github/stars/koala73/w",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "updated_at": "2026-12-13T23:00:41Z"
+      },
+      "repo": {
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "forks": 14928,
+        "full_name": "koala73/worldmonitor",
+        "language": "TypeScript",
+        "name": "worldmonitor",
+        "owner": "koala73",
+        "rank": 5,
+        "stars_today": 606,
+        "total_stars": 94115,
+        "url": "https://github.com/koala73/worldmonitor"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 6.11,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 65.06
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 606 stars today; score 65.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-11T04:00:54Z",
+        "default_branch": "main",
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "fork": false,
+        "full_name": "twobirdsfly/Hentai-Park",
+        "homepage": null,
+        "latest_release": "v0.15.6",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 35,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-13T13:30:23Z",
+        "readme_excerpt": "[\u7b80\u4f53\u4e2d\u6587](README.md) \u00b7 [\u7e41\u9ad4\u4e2d\u6587](docs/i18n/zh-Hant/README.md) \u00b7 [\u65e5\u672c\u8a9e](docs/i18n/ja/README.md) \u00b7 [\ud55c\uad6d\uc5b4](docs/i18n/ko/README.md) \u00b7 [English](docs/i18n/en/README.md) \u00b7 [Espa\u00f1ol](docs/i18n/es/README.md) \u00b7 [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](docs/i18n/ru/README.md) \u00b7 [\u0627\u0644\u0639\u0631\u0628\u064a\u0629](docs/i18n/ar/README.md) <p align=\"center\"><img src=\"docs/images/banner.svg\" alt=\"HentaiPark \u00b7 18+\" width=\"100%\"></p> <p align=\"center\"><strong>\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\u3002\u53d1\u73b0\u3001\u9605\u8bfb\u3001\u89c2\u770b\u4e0e\u6536\u85cf\uff0c\u4e00\u7ad9\u5b8c\u6210\u3002</strong></p> <p align=\"center\">\u6c47\u805a\u672c\u5b50\u3001\u91cc\u756a\u3001JAV\u3001\u5199\u771f\u3001\u89c6\u9891\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\uff0c\u8de8\u7ad9\u68c0\u7d22\u4e0e\u5185\u5bb9\u7ba1\u7406\u8d2f\u7a7f\u9605\u8bfb\u3001\u89c2\u770b\u548c\u6536\u85cf\u3002</p> <p align=",
+        "topics": [],
+        "updated_at": "2026-12-13T23:00:49Z"
+      },
+      "repo": {
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "forks": 1474,
+        "full_name": "twobirdsfly/Hentai-Park",
+        "language": "TypeScript",
+        "name": "Hentai-Park",
+        "owner": "twobirdsfly",
+        "rank": 4,
+        "stars_today": 1651,
+        "total_stars": 11540,
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 11.57,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 4.72,
+        "technical_quality": 14.0,
+        "total": 63.83
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 1651 stars today; score 63.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-18T14:08:44Z",
+        "default_branch": "main",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "fork": false,
+        "full_name": "cloudflare/security-audit-skill",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 174,
+        "primary_language": "JavaScript",
+        "pushed_at": "2026-12-09T20:51:48Z",
+        "readme_excerpt": "# security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in [Build your own vulnerability harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness). The harness grew into a multi-",
+        "topics": [],
+        "updated_at": "2026-12-13T22:59:44Z"
+      },
+      "repo": {
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "forks": 6361,
+        "full_name": "cloudflare/security-audit-skill",
+        "language": "JavaScript",
+        "name": "security-audit-skill",
+        "owner": "cloudflare",
+        "rank": 3,
+        "stars_today": 835,
+        "total_stars": 86984,
+        "url": "https://github.com/cloudflare/security-audit-skill"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.56,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 5.53,
+        "technical_quality": 11.9,
+        "total": 63.61
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 835 stars today; score 63.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-05-06T14:25:44Z",
+        "default_branch": "main",
+        "description": "An OSINT tool to search for accounts by username and email in social networks.",
+        "fork": false,
+        "full_name": "antoniaci/blackbird",
+        "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 17,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-03T19:14:38Z",
+        "readme_excerpt": "# Blackbird <figure><img src=\"./docs/.gitbook/assets/ai-demo.png\" alt=\"\"><figcaption></figcaption></figure> > Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Features include smart filters, polished PDF/CSV exports, and fully automated analysis \u2014 all from a single CLI. <br> [![Sherl",
+        "topics": [
+          "cybersecurity",
+          "osint",
+          "pentesting",
+          "python"
+        ],
+        "updated_at": "2026-12-13T22:59:56Z"
+      },
+      "repo": {
+        "description": "An OSINT tool to search for accounts by username and email in social networks.",
+        "forks": 1649,
+        "full_name": "antoniaci/blackbird",
+        "language": "Python",
+        "name": "blackbird",
+        "owner": "antoniaci",
+        "rank": 11,
+        "stars_today": 61,
+        "total_stars": 10817,
+        "url": "https://github.com/antoniaci/blackbird"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.47,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 3.85,
+        "strategic_relevance": 4.27,
+        "technical_quality": 9.1,
+        "total": 58.57
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 61 stars today; score 58.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-01T02:54:32Z",
+        "default_branch": "master",
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "fork": false,
+        "full_name": "shiyu-coder/Kronos",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 303,
+        "primary_language": "Python",
+        "pushed_at": "2026-04-13T12:38:49Z",
+        "readme_excerpt": "<div align=\"center\"> <h2><b>Kronos: A Foundation Model for the Language of Financial Markets </b></h2> </div> <div align=\"center\"> </a> <a href=\"https://huggingface.co/NeoQuasar\"> <img src=\"https://img.shields.io/badge/\ud83e\udd17-Hugging_Face-yellow\" alt=\"Hugging Face\"> </a> <a href=\"https://shiyu-coder.github.io/Kronos-demo/\"> <img src=\"https://img.shields.io/badge/\ud83d\ude80-Live_Demo-brightgreen\" alt=\"Live Demo\"> </a> <a href=\"https://github.com/shiyu-coder/Kronos/graphs/commit-activity\"> <img src=\"https://img",
+        "topics": [],
+        "updated_at": "2026-12-13T22:55:47Z"
+      },
+      "repo": {
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "forks": 8172,
+        "full_name": "shiyu-coder/Kronos",
+        "language": "Python",
+        "name": "Kronos",
+        "owner": "shiyu-coder",
+        "rank": 9,
+        "stars_today": 65,
+        "total_stars": 49046,
+        "url": "https://github.com/shiyu-coder/Kronos"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.78,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 55.03
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 65 stars today; score 55.0/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mksglu",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "forks": 2777,
+        "full_name": "sponsors/mksglu",
+        "language": "JavaScript",
+        "name": "mksglu",
+        "owner": "sponsors",
+        "rank": 1,
+        "stars_today": 1067,
+        "total_stars": 38976,
+        "url": "https://github.com/sponsors/mksglu"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 9.03,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 7.0,
+        "technical_quality": 3.5,
+        "total": 52.43
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 1067 stars today; score 52.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/DietrichGebert",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "forks": 12758,
+        "full_name": "sponsors/DietrichGebert",
+        "language": "JavaScript",
+        "name": "DietrichGebert",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 1323,
+        "total_stars": 211870,
+        "url": "https://github.com/sponsors/DietrichGebert"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 10.19,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 38.64
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: JavaScript project with 1323 stars today; score 38.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/AlexsJones",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "forks": 2739,
+        "full_name": "sponsors/AlexsJones",
+        "language": "Rust",
+        "name": "AlexsJones",
+        "owner": "sponsors",
+        "rank": 7,
+        "stars_today": 193,
+        "total_stars": 40159,
+        "url": "https://github.com/sponsors/AlexsJones"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.72,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 37.37
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 193 stars today; score 37.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/abhinavxd",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "forks": 518,
+        "full_name": "sponsors/abhinavxd",
+        "language": "Go",
+        "name": "abhinavxd",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 247,
+        "total_stars": 4148,
+        "url": "https://github.com/sponsors/abhinavxd"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.27,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 1.34,
+        "technical_quality": 3.5,
+        "total": 23.01
+      },
+      "tags": [
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "Watch, Hype Risk: Go project with 247 stars today; score 23.0/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-14",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is KeygraphHQ/shannon."
+}
