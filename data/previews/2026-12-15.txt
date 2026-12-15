@@ -1,0 +1,31 @@
+GitHub Trending: AI workflow signal - 2026-12-15
+
+Today leans toward AI workflow signal; the strongest pick is heygen-com/hyperframes.
+
+Top picks
+1. heygen-com/hyperframes - 78.4/100
+   https://github.com/heygen-com/hyperframes
+   AI Workflow, DevTools: TypeScript project with 1514 stars today; score 78.4/100.
+2. openai/skills - 68.0/100
+   https://github.com/openai/skills
+   AI Workflow, DevTools: Python project with 95 stars today; score 68.0/100.
+3. Alishahryar1/free-claude-code - 63.6/100
+   https://github.com/Alishahryar1/free-claude-code
+   AI Workflow, DevTools: Python project with 496 stars today; score 63.6/100.
+4. openai/openai-cookbook - 62.8/100
+   https://github.com/openai/openai-cookbook
+   AI Workflow, DevTools: Jupyter Notebook project with 61 stars today; score 62.8/100.
+5. qbittorrent/qBittorrent - 58.6/100
+   https://github.com/qbittorrent/qBittorrent
+   AI Workflow, DevTools: C++ project with 45 stars today; score 58.6/100.
+
+Full reviewed list
+- heygen-com/hyperframes: 78.4/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 1514 stars today; score 78.4/100.
+- openai/skills: 68.0/100 [AI Workflow, DevTools, Deep Dive] AI Workflow, DevTools: Python project with 95 stars today; score 68.0/100.
+- Alishahryar1/free-claude-code: 63.6/100 [AI Workflow, DevTools, Deep Dive] AI Workflow, DevTools: Python project with 496 stars today; score 63.6/100.
+- openai/openai-cookbook: 62.8/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Jupyter Notebook project with 61 stars today; score 62.8/100.
+- qbittorrent/qBittorrent: 58.6/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: C++ project with 45 stars today; score 58.6/100.
+- Genymobile/scrcpy: 58.0/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: C project with 174 stars today; score 58.0/100.
+- horizon-rust/horizon: 46.3/100 [Try Today] Try Today: Rust project with 85 stars today; score 46.3/100.
+
+Generated for 2026-12-15 from GitHub Trending daily.

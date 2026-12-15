@@ -1,0 +1,1138 @@
+{
+  "date": "2026-12-15",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-10T01:51:06Z",
+        "default_branch": "main",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "fork": false,
+        "full_name": "heygen-com/hyperframes",
+        "homepage": "https://hyperframes.studio",
+        "latest_release": "v0.10.45",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 297,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-15T03:50:05Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/logo/light.svg\"> <img alt=\"HyperFrames\" src=\"docs/logo/light.svg\" width=\"300\"> </picture> </p> <p align=\"center\"> <a href=\"https://skills.sh/heygen-com/hyperframes\"><img src=\"https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fskills.sh%2Fapi%2Fbadge%2Fheygen-com%2Fhyperframes\" alt=\"Skills downloads\"></a> <a href=\"https://www.s",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "ai-agents",
+          "ai-video",
+          "ai-video-editor",
+          "animation",
+          "claude-code",
+          "ffmpeg",
+          "gsap",
+          "html",
+          "html-to-video",
+          "mcp",
+          "motion-graphics",
+          "puppeteer",
+          "remotion-alternative",
+          "rendering",
+          "typescript",
+          "video-editing",
+          "video-editor",
+          "video-generation"
+        ],
+        "updated_at": "2026-12-15T03:58:13Z"
+      },
+      "repo": {
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "forks": 9954,
+        "full_name": "heygen-com/hyperframes",
+        "language": "TypeScript",
+        "name": "hyperframes",
+        "owner": "heygen-com",
+        "rank": 1,
+        "stars_today": 1514,
+        "total_stars": 104719,
+        "url": "https://github.com/heygen-com/hyperframes"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.37,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 78.42
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 1514 stars today; score 78.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-11-25T06:25:42Z",
+        "default_branch": "main",
+        "description": "Skills Catalog for Codex",
+        "fork": false,
+        "full_name": "openai/skills",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 305,
+        "primary_language": "Python",
+        "pushed_at": "2026-10-28T17:31:41Z",
+        "readme_excerpt": "> [!IMPORTANT] > **This repository is deprecated.** For current Codex skill and plugin examples, use the [OpenAI Plugins repository](https://github.com/openai/plugins). If you want to add your own skills to Codex, follow the [Build plugins](https://developers.openai.com/codex/plugins/build) guide, which includes instructions for creating a skill-only plugin. # Agent Skills Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific ",
+        "topics": [],
+        "updated_at": "2026-12-15T03:57:07Z"
+      },
+      "repo": {
+        "description": "Skills Catalog for Codex",
+        "forks": 2234,
+        "full_name": "openai/skills",
+        "language": "Python",
+        "name": "skills",
+        "owner": "openai",
+        "rank": 5,
+        "stars_today": 95,
+        "total_stars": 29942,
+        "url": "https://github.com/openai/skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 3.26,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 2.8,
+        "strategic_relevance": 7.0,
+        "technical_quality": 9.1,
+        "total": 68.0
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 95 stars today; score 68.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-28T19:02:30Z",
+        "default_branch": "main",
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "fork": false,
+        "full_name": "Alishahryar1/free-claude-code",
+        "homepage": null,
+        "latest_release": "v6.19.80",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 488,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-14T19:36:28Z",
+        "readme_excerpt": "<div align=\"center\"> <h1> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/free-claude-code-wordmark-light.svg\"> <img src=\"assets/free-claude-code-wordmark-dark.svg\" alt=\"Free Claude Code\" width=\"610\"> </picture> </h1> [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-2e7d32.svg?style=for-the-badge)](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE) [![Python 3.14](https://img.shields.io/badge/python-3.14-3776ab.svg?style=for-the-badge&logo",
+        "topics": [],
+        "updated_at": "2026-12-15T03:58:18Z"
+      },
+      "repo": {
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "forks": 12465,
+        "full_name": "Alishahryar1/free-claude-code",
+        "language": "Python",
+        "name": "free-claude-code",
+        "owner": "Alishahryar1",
+        "rank": 6,
+        "stars_today": 496,
+        "total_stars": 80124,
+        "url": "https://github.com/Alishahryar1/free-claude-code"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.11,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.2,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 63.61
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 496 stars today; score 63.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-03-11T02:08:53Z",
+        "default_branch": "main",
+        "description": "Examples and guides for using the OpenAI API",
+        "fork": false,
+        "full_name": "openai/openai-cookbook",
+        "homepage": "https://cookbook.openai.com",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 423,
+        "primary_language": "Jupyter Notebook",
+        "pushed_at": "2026-12-15T01:40:21Z",
+        "readme_excerpt": "<a href=\"https://cookbook.openai.com/#gh-dark-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/images/openai-cookbook-white.png\" width=\"400\"></a> <a href=\"https://cookbook.openai.com/#gh-light-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/images/openai-cookbook.png\" width=\"400\"></a> <h3></h3> > \u2728 Navigate at [cookbook.openai.com](https://cookbook.openai.com) Example code and guides for accomplishing common tasks with the [OpenAI API](https://platform.openai.com/docs/introduction). To run thes",
+        "topics": [
+          "chatgpt",
+          "gpt-4",
+          "openai",
+          "openai-api"
+        ],
+        "updated_at": "2026-12-15T03:58:18Z"
+      },
+      "repo": {
+        "description": "Examples and guides for using the OpenAI API",
+        "forks": 13259,
+        "full_name": "openai/openai-cookbook",
+        "language": "Jupyter Notebook",
+        "name": "openai-cookbook",
+        "owner": "openai",
+        "rank": 12,
+        "stars_today": 61,
+        "total_stars": 78194,
+        "url": "https://github.com/openai/openai-cookbook"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 8.96,
+        "momentum": 2.17,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 5.6,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.9,
+        "total": 62.76
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Jupyter Notebook project with 61 stars today; score 62.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2012-02-04T09:37:46Z",
+        "default_branch": "master",
+        "description": "qBittorrent BitTorrent client",
+        "fork": false,
+        "full_name": "qbittorrent/qBittorrent",
+        "homepage": "https://www.qbittorrent.org",
+        "latest_release": "release-5.3.1",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 2824,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-14T14:27:25Z",
+        "readme_excerpt": "# qBittorrent - A BitTorrent client in Qt [![GitHub Actions CI Status](https://github.com/qbittorrent/qBittorrent/actions/workflows/ci_ubuntu.yaml/badge.svg)](https://github.com/qbittorrent/qBittorrent/actions) qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg. It aims to be a good alternative to all other BitTorrent clients out there. qBittorrent is fast, stable and provides Unicode support as well as many",
+        "topics": [
+          "bittorrent",
+          "bittorrent-client",
+          "c-plus-plus",
+          "crossplatform",
+          "torrent",
+          "torrent-client"
+        ],
+        "updated_at": "2026-12-15T03:48:18Z"
+      },
+      "repo": {
+        "description": "qBittorrent BitTorrent client",
+        "forks": 5164,
+        "full_name": "qbittorrent/qBittorrent",
+        "language": "C++",
+        "name": "qBittorrent",
+        "owner": "qbittorrent",
+        "rank": 11,
+        "stars_today": 45,
+        "total_stars": 42652,
+        "url": "https://github.com/qbittorrent/qBittorrent"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.27,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.25,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.2,
+        "total": 58.63
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: C++ project with 45 stars today; score 58.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2017-11-21T18:00:27Z",
+        "default_branch": "master",
+        "description": "Display and control your Android device",
+        "fork": false,
+        "full_name": "Genymobile/scrcpy",
+        "homepage": null,
+        "latest_release": "v5.1",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 2961,
+        "primary_language": "C",
+        "pushed_at": "2026-12-14T21:45:14Z",
+        "readme_excerpt": "> [!WARNING] > **This GitHub repo (<https://github.com/Genymobile/scrcpy>) is the only official source for the project. Do not download releases from random websites, even if their name contains `scrcpy`.** # scrcpy (v5.1) <img src=\"app/data/scrcpy.svg\" width=\"128\" height=\"128\" alt=\"scrcpy\" align=\"right\" /> _pronounced \"**scr**een **c**o**py**\"_ This application mirrors Android devices (video and audio) connected via USB or [TCP/IP](doc/connection.md#tcpip-wireless) and allows control using the ",
+        "topics": [
+          "android",
+          "c",
+          "camera",
+          "ffmpeg",
+          "libav",
+          "mirroring",
+          "recording",
+          "screen",
+          "sdl3",
+          "virtualdisplay"
+        ],
+        "updated_at": "2026-12-15T03:56:09Z"
+      },
+      "repo": {
+        "description": "Display and control your Android device",
+        "forks": 14520,
+        "full_name": "Genymobile/scrcpy",
+        "language": "C",
+        "name": "scrcpy",
+        "owner": "Genymobile",
+        "rank": 13,
+        "stars_today": 174,
+        "total_stars": 157916,
+        "url": "https://github.com/Genymobile/scrcpy"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.3,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 58.05
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: C project with 174 stars today; score 58.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-03T17:08:48Z",
+        "default_branch": "main",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "fork": false,
+        "full_name": "horizon-rust/horizon",
+        "homepage": "https://playhorizon.dev",
+        "latest_release": "launcher@0.2.110",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 1725,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-15T03:58:19Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/readme/title-dark.png\"> <img src=\"docs/media/readme/title-light.png\" alt=\"Horizon\" width=\"320\"> </picture> </p> <p align=\"center\"> <b>Minecraft 26.3, rewritten from scratch in Rust.</b><br> Play on existing worlds and servers. </p> <p align=\"center\"> <a href=\"https://playhorizon.dev/download\"><img src=\"docs/media/readme/download-button.png\" alt=\"Download the Horizon launcher for Windows, macOS and Linux\"",
+        "topics": [
+          "game-engine",
+          "gamedev",
+          "linux",
+          "minecraft",
+          "minecraft-java",
+          "reimplementation",
+          "rust",
+          "voxel",
+          "vulkan",
+          "wgpu"
+        ],
+        "updated_at": "2026-12-15T03:57:09Z"
+      },
+      "repo": {
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "forks": 2519,
+        "full_name": "horizon-rust/horizon",
+        "language": "Rust",
+        "name": "horizon",
+        "owner": "horizon-rust",
+        "rank": 4,
+        "stars_today": 85,
+        "total_stars": 13082,
+        "url": "https://github.com/horizon-rust/horizon"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.38,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 1.38,
+        "technical_quality": 11.2,
+        "total": 46.26
+      },
+      "tags": [
+        "Try Today"
+      ],
+      "verdict": "Try Today: Rust project with 85 stars today; score 46.3/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-10T01:51:06Z",
+        "default_branch": "main",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "fork": false,
+        "full_name": "heygen-com/hyperframes",
+        "homepage": "https://hyperframes.studio",
+        "latest_release": "v0.10.45",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 297,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-15T03:50:05Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/logo/light.svg\"> <img alt=\"HyperFrames\" src=\"docs/logo/light.svg\" width=\"300\"> </picture> </p> <p align=\"center\"> <a href=\"https://skills.sh/heygen-com/hyperframes\"><img src=\"https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fskills.sh%2Fapi%2Fbadge%2Fheygen-com%2Fhyperframes\" alt=\"Skills downloads\"></a> <a href=\"https://www.s",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "ai-agents",
+          "ai-video",
+          "ai-video-editor",
+          "animation",
+          "claude-code",
+          "ffmpeg",
+          "gsap",
+          "html",
+          "html-to-video",
+          "mcp",
+          "motion-graphics",
+          "puppeteer",
+          "remotion-alternative",
+          "rendering",
+          "typescript",
+          "video-editing",
+          "video-editor",
+          "video-generation"
+        ],
+        "updated_at": "2026-12-15T03:58:13Z"
+      },
+      "repo": {
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "forks": 9954,
+        "full_name": "heygen-com/hyperframes",
+        "language": "TypeScript",
+        "name": "hyperframes",
+        "owner": "heygen-com",
+        "rank": 1,
+        "stars_today": 1514,
+        "total_stars": 104719,
+        "url": "https://github.com/heygen-com/hyperframes"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.37,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 78.42
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 1514 stars today; score 78.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-09-27T01:51:47Z",
+        "default_branch": "main",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "fork": false,
+        "full_name": "KeygraphHQ/shannon",
+        "homepage": "https://keygraph.io/",
+        "latest_release": "v3.7.0",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 28,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-02T09:11:25Z",
+        "readme_excerpt": "> [!NOTE] > **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts. <div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/github-banner-dark.png\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/github-banner-light.png\"> <img src=\"./assets/github-banner-light.png\" a",
+        "topics": [
+          "ai-penetration-testing",
+          "ai-security",
+          "api-security",
+          "appsec",
+          "ci-cd",
+          "cybersecurity",
+          "devsecops",
+          "ethical-hacking",
+          "offensive-security",
+          "owasp",
+          "penetration-testing",
+          "pentesting",
+          "pentesting-tools",
+          "red-teaming",
+          "sarif",
+          "security",
+          "security-audit",
+          "security-automation",
+          "security-testing",
+          "security-tools"
+        ],
+        "updated_at": "2026-12-15T03:58:25Z"
+      },
+      "repo": {
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "forks": 6637,
+        "full_name": "KeygraphHQ/shannon",
+        "language": "TypeScript",
+        "name": "shannon",
+        "owner": "KeygraphHQ",
+        "rank": 9,
+        "stars_today": 673,
+        "total_stars": 54153,
+        "url": "https://github.com/KeygraphHQ/shannon"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.12,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 72.07
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 673 stars today; score 72.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-11-25T06:25:42Z",
+        "default_branch": "main",
+        "description": "Skills Catalog for Codex",
+        "fork": false,
+        "full_name": "openai/skills",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 305,
+        "primary_language": "Python",
+        "pushed_at": "2026-10-28T17:31:41Z",
+        "readme_excerpt": "> [!IMPORTANT] > **This repository is deprecated.** For current Codex skill and plugin examples, use the [OpenAI Plugins repository](https://github.com/openai/plugins). If you want to add your own skills to Codex, follow the [Build plugins](https://developers.openai.com/codex/plugins/build) guide, which includes instructions for creating a skill-only plugin. # Agent Skills Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific ",
+        "topics": [],
+        "updated_at": "2026-12-15T03:57:07Z"
+      },
+      "repo": {
+        "description": "Skills Catalog for Codex",
+        "forks": 2234,
+        "full_name": "openai/skills",
+        "language": "Python",
+        "name": "skills",
+        "owner": "openai",
+        "rank": 5,
+        "stars_today": 95,
+        "total_stars": 29942,
+        "url": "https://github.com/openai/skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 3.26,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 2.8,
+        "strategic_relevance": 7.0,
+        "technical_quality": 9.1,
+        "total": 68.0
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 95 stars today; score 68.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-22T22:22:28Z",
+        "default_branch": "main",
+        "description": "The agent that grows with you",
+        "fork": false,
+        "full_name": "NousResearch/hermes-agent",
+        "homepage": "https://hermesagent.com",
+        "latest_release": "v1.0.4",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 56329,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-15T03:55:49Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"> </p> # Hermes Agent \u2624 <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a> </p> <p align=\"center\"> <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a> <a href=\"https://discord.gg/NousRese",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updated_at": "2026-12-15T03:57:49Z"
+      },
+      "repo": {
+        "description": "The agent that grows with you",
+        "forks": 62454,
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "name": "hermes-agent",
+        "owner": "NousResearch",
+        "rank": 10,
+        "stars_today": 671,
+        "total_stars": 272392,
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.97,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 65.27
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 671 stars today; score 65.3/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-28T19:02:30Z",
+        "default_branch": "main",
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "fork": false,
+        "full_name": "Alishahryar1/free-claude-code",
+        "homepage": null,
+        "latest_release": "v6.19.80",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 488,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-14T19:36:28Z",
+        "readme_excerpt": "<div align=\"center\"> <h1> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/free-claude-code-wordmark-light.svg\"> <img src=\"assets/free-claude-code-wordmark-dark.svg\" alt=\"Free Claude Code\" width=\"610\"> </picture> </h1> [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-2e7d32.svg?style=for-the-badge)](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE) [![Python 3.14](https://img.shields.io/badge/python-3.14-3776ab.svg?style=for-the-badge&logo",
+        "topics": [],
+        "updated_at": "2026-12-15T03:58:18Z"
+      },
+      "repo": {
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "forks": 12465,
+        "full_name": "Alishahryar1/free-claude-code",
+        "language": "Python",
+        "name": "free-claude-code",
+        "owner": "Alishahryar1",
+        "rank": 6,
+        "stars_today": 496,
+        "total_stars": 80124,
+        "url": "https://github.com/Alishahryar1/free-claude-code"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.11,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.2,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 63.61
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 496 stars today; score 63.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-11T04:00:54Z",
+        "default_branch": "main",
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "fork": false,
+        "full_name": "twobirdsfly/Hentai-Park",
+        "homepage": null,
+        "latest_release": "v0.15.6",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 17,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-15T03:43:57Z",
+        "readme_excerpt": "[\u7b80\u4f53\u4e2d\u6587](README.md) \u00b7 [\u7e41\u9ad4\u4e2d\u6587](docs/i18n/zh-Hant/README.md) \u00b7 [\u65e5\u672c\u8a9e](docs/i18n/ja/README.md) \u00b7 [\ud55c\uad6d\uc5b4](docs/i18n/ko/README.md) \u00b7 [English](docs/i18n/en/README.md) \u00b7 [Espa\u00f1ol](docs/i18n/es/README.md) \u00b7 [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](docs/i18n/ru/README.md) \u00b7 [\u0627\u0644\u0639\u0631\u0628\u064a\u0629](docs/i18n/ar/README.md) <p align=\"center\"><img src=\"docs/images/banner.svg\" alt=\"HentaiPark \u00b7 18+\" width=\"100%\"></p> <p align=\"center\"><strong>\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\u3002\u53d1\u73b0\u3001\u9605\u8bfb\u3001\u89c2\u770b\u4e0e\u6536\u85cf\uff0c\u4e00\u7ad9\u5b8c\u6210\u3002</strong></p> <p align=\"center\">\u6c47\u805a\u672c\u5b50\u3001\u91cc\u756a\u3001JAV\u3001\u5199\u771f\u3001\u89c6\u9891\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\uff0c\u8de8\u7ad9\u68c0\u7d22\u4e0e\u5185\u5bb9\u7ba1\u7406\u8d2f\u7a7f\u9605\u8bfb\u3001\u89c2\u770b\u548c\u6536\u85cf\u3002</p> <p align=",
+        "topics": [],
+        "updated_at": "2026-12-15T03:57:49Z"
+      },
+      "repo": {
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "forks": 1814,
+        "full_name": "twobirdsfly/Hentai-Park",
+        "language": "TypeScript",
+        "name": "Hentai-Park",
+        "owner": "twobirdsfly",
+        "rank": 7,
+        "stars_today": 3377,
+        "total_stars": 15499,
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 11.14,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 4.55,
+        "technical_quality": 14.0,
+        "total": 63.23
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 3377 stars today; score 63.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-03-11T02:08:53Z",
+        "default_branch": "main",
+        "description": "Examples and guides for using the OpenAI API",
+        "fork": false,
+        "full_name": "openai/openai-cookbook",
+        "homepage": "https://cookbook.openai.com",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 423,
+        "primary_language": "Jupyter Notebook",
+        "pushed_at": "2026-12-15T01:40:21Z",
+        "readme_excerpt": "<a href=\"https://cookbook.openai.com/#gh-dark-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/images/openai-cookbook-white.png\" width=\"400\"></a> <a href=\"https://cookbook.openai.com/#gh-light-mode-only\"><img alt=\"OpenAI Cookbook Logo\" src=\"/images/openai-cookbook.png\" width=\"400\"></a> <h3></h3> > \u2728 Navigate at [cookbook.openai.com](https://cookbook.openai.com) Example code and guides for accomplishing common tasks with the [OpenAI API](https://platform.openai.com/docs/introduction). To run thes",
+        "topics": [
+          "chatgpt",
+          "gpt-4",
+          "openai",
+          "openai-api"
+        ],
+        "updated_at": "2026-12-15T03:58:18Z"
+      },
+      "repo": {
+        "description": "Examples and guides for using the OpenAI API",
+        "forks": 13259,
+        "full_name": "openai/openai-cookbook",
+        "language": "Jupyter Notebook",
+        "name": "openai-cookbook",
+        "owner": "openai",
+        "rank": 12,
+        "stars_today": 61,
+        "total_stars": 78194,
+        "url": "https://github.com/openai/openai-cookbook"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 8.96,
+        "momentum": 2.17,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 5.6,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.9,
+        "total": 62.76
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Jupyter Notebook project with 61 stars today; score 62.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2012-02-04T09:37:46Z",
+        "default_branch": "master",
+        "description": "qBittorrent BitTorrent client",
+        "fork": false,
+        "full_name": "qbittorrent/qBittorrent",
+        "homepage": "https://www.qbittorrent.org",
+        "latest_release": "release-5.3.1",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 2824,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-14T14:27:25Z",
+        "readme_excerpt": "# qBittorrent - A BitTorrent client in Qt [![GitHub Actions CI Status](https://github.com/qbittorrent/qBittorrent/actions/workflows/ci_ubuntu.yaml/badge.svg)](https://github.com/qbittorrent/qBittorrent/actions) qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg. It aims to be a good alternative to all other BitTorrent clients out there. qBittorrent is fast, stable and provides Unicode support as well as many",
+        "topics": [
+          "bittorrent",
+          "bittorrent-client",
+          "c-plus-plus",
+          "crossplatform",
+          "torrent",
+          "torrent-client"
+        ],
+        "updated_at": "2026-12-15T03:48:18Z"
+      },
+      "repo": {
+        "description": "qBittorrent BitTorrent client",
+        "forks": 5164,
+        "full_name": "qbittorrent/qBittorrent",
+        "language": "C++",
+        "name": "qBittorrent",
+        "owner": "qbittorrent",
+        "rank": 11,
+        "stars_today": 45,
+        "total_stars": 42652,
+        "url": "https://github.com/qbittorrent/qBittorrent"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.27,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.25,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.2,
+        "total": 58.63
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: C++ project with 45 stars today; score 58.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2017-11-21T18:00:27Z",
+        "default_branch": "master",
+        "description": "Display and control your Android device",
+        "fork": false,
+        "full_name": "Genymobile/scrcpy",
+        "homepage": null,
+        "latest_release": "v5.1",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 2961,
+        "primary_language": "C",
+        "pushed_at": "2026-12-14T21:45:14Z",
+        "readme_excerpt": "> [!WARNING] > **This GitHub repo (<https://github.com/Genymobile/scrcpy>) is the only official source for the project. Do not download releases from random websites, even if their name contains `scrcpy`.** # scrcpy (v5.1) <img src=\"app/data/scrcpy.svg\" width=\"128\" height=\"128\" alt=\"scrcpy\" align=\"right\" /> _pronounced \"**scr**een **c**o**py**\"_ This application mirrors Android devices (video and audio) connected via USB or [TCP/IP](doc/connection.md#tcpip-wireless) and allows control using the ",
+        "topics": [
+          "android",
+          "c",
+          "camera",
+          "ffmpeg",
+          "libav",
+          "mirroring",
+          "recording",
+          "screen",
+          "sdl3",
+          "virtualdisplay"
+        ],
+        "updated_at": "2026-12-15T03:56:09Z"
+      },
+      "repo": {
+        "description": "Display and control your Android device",
+        "forks": 14520,
+        "full_name": "Genymobile/scrcpy",
+        "language": "C",
+        "name": "scrcpy",
+        "owner": "Genymobile",
+        "rank": 13,
+        "stars_today": 174,
+        "total_stars": 157916,
+        "url": "https://github.com/Genymobile/scrcpy"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.3,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 58.05
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: C project with 174 stars today; score 58.0/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mksglu",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "forks": 2677,
+        "full_name": "sponsors/mksglu",
+        "language": "JavaScript",
+        "name": "mksglu",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 1527,
+        "total_stars": 40464,
+        "url": "https://github.com/sponsors/mksglu"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 7.25,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 7.0,
+        "technical_quality": 3.5,
+        "total": 50.65
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 1527 stars today; score 50.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-03T17:08:48Z",
+        "default_branch": "main",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "fork": false,
+        "full_name": "horizon-rust/horizon",
+        "homepage": "https://playhorizon.dev",
+        "latest_release": "launcher@0.2.110",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 1725,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-15T03:58:19Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/media/readme/title-dark.png\"> <img src=\"docs/media/readme/title-light.png\" alt=\"Horizon\" width=\"320\"> </picture> </p> <p align=\"center\"> <b>Minecraft 26.3, rewritten from scratch in Rust.</b><br> Play on existing worlds and servers. </p> <p align=\"center\"> <a href=\"https://playhorizon.dev/download\"><img src=\"docs/media/readme/download-button.png\" alt=\"Download the Horizon launcher for Windows, macOS and Linux\"",
+        "topics": [
+          "game-engine",
+          "gamedev",
+          "linux",
+          "minecraft",
+          "minecraft-java",
+          "reimplementation",
+          "rust",
+          "voxel",
+          "vulkan",
+          "wgpu"
+        ],
+        "updated_at": "2026-12-15T03:57:09Z"
+      },
+      "repo": {
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "forks": 2519,
+        "full_name": "horizon-rust/horizon",
+        "language": "Rust",
+        "name": "horizon",
+        "owner": "horizon-rust",
+        "rank": 4,
+        "stars_today": 85,
+        "total_stars": 13082,
+        "url": "https://github.com/horizon-rust/horizon"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.38,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 1.38,
+        "technical_quality": 11.2,
+        "total": 46.26
+      },
+      "tags": [
+        "Try Today"
+      ],
+      "verdict": "Try Today: Rust project with 85 stars today; score 46.3/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/AlexsJones",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "forks": 2938,
+        "full_name": "sponsors/AlexsJones",
+        "language": "Rust",
+        "name": "AlexsJones",
+        "owner": "sponsors",
+        "rank": 8,
+        "stars_today": 547,
+        "total_stars": 40831,
+        "url": "https://github.com/sponsors/AlexsJones"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.95,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 32.4
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 547 stars today; score 32.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/abhinavxd",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "forks": 701,
+        "full_name": "sponsors/abhinavxd",
+        "language": "Go",
+        "name": "abhinavxd",
+        "owner": "sponsors",
+        "rank": 3,
+        "stars_today": 768,
+        "total_stars": 5061,
+        "url": "https://github.com/sponsors/abhinavxd"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.22,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 2.13,
+        "technical_quality": 3.5,
+        "total": 20.55
+      },
+      "tags": [
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "Watch, Hype Risk: Go project with 768 stars today; score 20.6/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-15",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is heygen-com/hyperframes."
+}
