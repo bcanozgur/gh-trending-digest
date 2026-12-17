@@ -1,0 +1,31 @@
+GitHub Trending: AI workflow signal - 2026-12-17
+
+Today leans toward AI workflow signal; the strongest pick is shanraisshan/claude-code-best-practice.
+
+Top picks
+1. shanraisshan/claude-code-best-practice - 81.2/100
+   https://github.com/shanraisshan/claude-code-best-practice
+   AI Workflow, DevTools: HTML project with 1270 stars today; score 81.2/100.
+2. google-gemini/gemini-skills - 76.2/100
+   https://github.com/google-gemini/gemini-skills
+   AI Workflow, DevTools: Python project with 242 stars today; score 76.2/100.
+3. Zaneris/passenger - 66.0/100
+   https://github.com/Zaneris/passenger
+   AI Workflow, DevTools: C# project with 388 stars today; score 66.0/100.
+4. aquasecurity/trivy - 64.3/100
+   https://github.com/aquasecurity/trivy
+   AI Workflow, DevTools: Go project with 366 stars today; score 64.3/100.
+5. commaai/openpilot - 61.1/100
+   https://github.com/commaai/openpilot
+   AI Workflow, Try Today: Python project with 264 stars today; score 61.1/100.
+
+Full reviewed list
+- shanraisshan/claude-code-best-practice: 81.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: HTML project with 1270 stars today; score 81.2/100.
+- google-gemini/gemini-skills: 76.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 242 stars today; score 76.2/100.
+- Zaneris/passenger: 66.0/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: C# project with 388 stars today; score 66.0/100.
+- aquasecurity/trivy: 64.3/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Go project with 366 stars today; score 64.3/100.
+- commaai/openpilot: 61.1/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 264 stars today; score 61.1/100.
+- sponsors/danieldaeschle: 33.6/100 [DevTools, Watch, Hype Risk] DevTools, Watch: Rust project with 669 stars today; score 33.6/100.
+- sponsors/gofiber: 31.8/100 [DevTools, Watch, Hype Risk] DevTools, Watch: Go project with 388 stars today; score 31.8/100.
+
+Generated for 2026-12-17 from GitHub Trending daily.

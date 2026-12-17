@@ -1,0 +1,1022 @@
+{
+  "date": "2026-12-17",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-10-31T14:15:28Z",
+        "default_branch": "main",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "fork": false,
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "homepage": "https://linkedin.com/in/shanraisshan",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 65,
+        "primary_language": "HTML",
+        "pushed_at": "2026-12-17T03:37:48Z",
+        "readme_excerpt": "# claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect ![updated with Claude Code](https://img.shields.io/badge/updated_with_Claude_Code-Dec%2016%2C%202026%209%3A39%20AM%20PKT-white?style=flat&labelColor=555) <a href=\"https://github.com/shanraisshan/claude-code-best-practice/stargazers\"><img src=\"https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat&label=%E2%98%85&labelColor=555&color=white\" alt=\"GitHub Stars\"></a><br>",
+        "topics": [
+          "agentic-ai",
+          "agentic-coding",
+          "agentic-engineering",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "best-practices",
+          "boris",
+          "claude",
+          "claude-ai",
+          "claude-code",
+          "claude-code-agents",
+          "claude-code-best-practices",
+          "claude-code-commands",
+          "claude-code-skills",
+          "context-engineering",
+          "pakistan",
+          "pakistani-developer",
+          "vibe-coding"
+        ],
+        "updated_at": "2026-12-17T14:31:36Z"
+      },
+      "repo": {
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "forks": 7079,
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "language": "HTML",
+        "name": "claude-code-best-practice",
+        "owner": "shanraisshan",
+        "rank": 3,
+        "stars_today": 1270,
+        "total_stars": 72059,
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.76,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 81.16
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: HTML project with 1270 stars today; score 81.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-06T04:17:28Z",
+        "default_branch": "main",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "fork": false,
+        "full_name": "google-gemini/gemini-skills",
+        "homepage": "https://ai.google.dev/gemini-api/docs",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 19,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-17T10:10:29Z",
+        "readme_excerpt": "# Gemini API skills A library of skills for the Gemini API, SDK and model interactions. ## About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best prac",
+        "topics": [
+          "gemini",
+          "gemini-api",
+          "skills"
+        ],
+        "updated_at": "2026-12-17T14:32:59Z"
+      },
+      "repo": {
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "forks": 630,
+        "full_name": "google-gemini/gemini-skills",
+        "language": "Python",
+        "name": "gemini-skills",
+        "owner": "google-gemini",
+        "rank": 4,
+        "stars_today": 242,
+        "total_stars": 5733,
+        "url": "https://github.com/google-gemini/gemini-skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.59,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 76.25
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 242 stars today; score 76.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-11T23:52:13Z",
+        "default_branch": "main",
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "fork": false,
+        "full_name": "Zaneris/passenger",
+        "homepage": "https://passenger-ide.net",
+        "latest_release": "v0.5.7",
+        "license_spdx": "MIT",
+        "open_issues": 189,
+        "primary_language": "C#",
+        "pushed_at": "2026-12-16T16:30:52Z",
+        "readme_excerpt": "# Passenger **Debugger, profiler and Hot Reload, built in.** The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your databases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your coding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written ([.NET 11](#net-11-and-c-15)).",
+        "topics": [
+          "avalonia",
+          "csharp",
+          "debugger",
+          "dotnet",
+          "ide",
+          "mcp",
+          "profiler",
+          "roslyn"
+        ],
+        "updated_at": "2026-12-17T14:32:14Z"
+      },
+      "repo": {
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "forks": 147,
+        "full_name": "Zaneris/passenger",
+        "language": "C#",
+        "name": "passenger",
+        "owner": "Zaneris",
+        "rank": 9,
+        "stars_today": 388,
+        "total_stars": 2073,
+        "url": "https://github.com/Zaneris/passenger"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.72,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 66.02
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: C# project with 388 stars today; score 66.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2019-04-11T01:01:07Z",
+        "default_branch": "main",
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "fork": false,
+        "full_name": "aquasecurity/trivy",
+        "homepage": "https://trivy.dev",
+        "latest_release": "v0.77.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 383,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-17T12:22:33Z",
+        "readme_excerpt": "<div align=\"center\"> <img src=\"docs/imgs/logo.png\" width=\"200\"> [![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][docker-pulls] [\ud83d\udcd6 Documentation][docs] </div> Trivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner. Trivy has *scanners* that look for security issues, and *targets* where",
+        "topics": [
+          "containers",
+          "devsecops",
+          "docker",
+          "go",
+          "golang",
+          "hacktoberfest",
+          "iac",
+          "infrastructure-as-code",
+          "kubernetes",
+          "misconfiguration",
+          "security",
+          "security-tools",
+          "vulnerability",
+          "vulnerability-detection",
+          "vulnerability-scanners"
+        ],
+        "updated_at": "2026-12-17T14:31:40Z"
+      },
+      "repo": {
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "forks": 1077,
+        "full_name": "aquasecurity/trivy",
+        "language": "Go",
+        "name": "trivy",
+        "owner": "aquasecurity",
+        "rank": 8,
+        "stars_today": 366,
+        "total_stars": 40699,
+        "url": "https://github.com/aquasecurity/trivy"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.74,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 64.33
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Go project with 366 stars today; score 64.3/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2016-11-24T01:33:30Z",
+        "default_branch": "master",
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "fork": false,
+        "full_name": "commaai/openpilot",
+        "homepage": "https://comma.ai/openpilot",
+        "latest_release": "v1.0",
+        "license_spdx": "MIT",
+        "open_issues": 210,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-17T14:22:08Z",
+        "readme_excerpt": "<div align=\"center\" style=\"text-align: center;\"> <h1>openpilot</h1> <p> <b>openpilot is an operating system for robotics.</b> <br> Currently, it upgrades the driver assistance system in 325+ supported cars. </p> <h3> <a href=\"https://docs.comma.ai\">Docs</a> <span> \u00b7 </span> <a href=\"https://docs.comma.ai/contributing/roadmap/\">Roadmap</a> <span> \u00b7 </span> <a href=\"https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md\">Contribute</a> <span> \u00b7 </span> <a href=\"https://discord.comma",
+        "topics": [
+          "advanced-driver-assistance-systems",
+          "driver-assistance-systems",
+          "robotics"
+        ],
+        "updated_at": "2026-12-17T14:33:13Z"
+      },
+      "repo": {
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "forks": 11560,
+        "full_name": "commaai/openpilot",
+        "language": "Python",
+        "name": "openpilot",
+        "owner": "commaai",
+        "rank": 7,
+        "stars_today": 264,
+        "total_stars": 65025,
+        "url": "https://github.com/commaai/openpilot"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.28,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 61.08
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 264 stars today; score 61.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/danieldaeschle",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "A fast, native Microsoft Teams chat client.",
+        "forks": 314,
+        "full_name": "sponsors/danieldaeschle",
+        "language": "Rust",
+        "name": "danieldaeschle",
+        "owner": "sponsors",
+        "rank": 5,
+        "stars_today": 669,
+        "total_stars": 2936,
+        "url": "https://github.com/sponsors/danieldaeschle"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.95,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 33.56
+      },
+      "tags": [
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "DevTools, Watch: Rust project with 669 stars today; score 33.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/gofiber",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "\u26a1\ufe0f Express inspired web framework written in Go",
+        "forks": 2246,
+        "full_name": "sponsors/gofiber",
+        "language": "Go",
+        "name": "gofiber",
+        "owner": "sponsors",
+        "rank": 6,
+        "stars_today": 388,
+        "total_stars": 40872,
+        "url": "https://github.com/sponsors/gofiber"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.16,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 31.77
+      },
+      "tags": [
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "DevTools, Watch: Go project with 388 stars today; score 31.8/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-10-31T14:15:28Z",
+        "default_branch": "main",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "fork": false,
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "homepage": "https://linkedin.com/in/shanraisshan",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 65,
+        "primary_language": "HTML",
+        "pushed_at": "2026-12-17T03:37:48Z",
+        "readme_excerpt": "# claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect ![updated with Claude Code](https://img.shields.io/badge/updated_with_Claude_Code-Dec%2016%2C%202026%209%3A39%20AM%20PKT-white?style=flat&labelColor=555) <a href=\"https://github.com/shanraisshan/claude-code-best-practice/stargazers\"><img src=\"https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat&label=%E2%98%85&labelColor=555&color=white\" alt=\"GitHub Stars\"></a><br>",
+        "topics": [
+          "agentic-ai",
+          "agentic-coding",
+          "agentic-engineering",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "best-practices",
+          "boris",
+          "claude",
+          "claude-ai",
+          "claude-code",
+          "claude-code-agents",
+          "claude-code-best-practices",
+          "claude-code-commands",
+          "claude-code-skills",
+          "context-engineering",
+          "pakistan",
+          "pakistani-developer",
+          "vibe-coding"
+        ],
+        "updated_at": "2026-12-17T14:31:36Z"
+      },
+      "repo": {
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "forks": 7079,
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "language": "HTML",
+        "name": "claude-code-best-practice",
+        "owner": "shanraisshan",
+        "rank": 3,
+        "stars_today": 1270,
+        "total_stars": 72059,
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.76,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 81.16
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: HTML project with 1270 stars today; score 81.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-06T04:17:28Z",
+        "default_branch": "main",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "fork": false,
+        "full_name": "google-gemini/gemini-skills",
+        "homepage": "https://ai.google.dev/gemini-api/docs",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 19,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-17T10:10:29Z",
+        "readme_excerpt": "# Gemini API skills A library of skills for the Gemini API, SDK and model interactions. ## About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best prac",
+        "topics": [
+          "gemini",
+          "gemini-api",
+          "skills"
+        ],
+        "updated_at": "2026-12-17T14:32:59Z"
+      },
+      "repo": {
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "forks": 630,
+        "full_name": "google-gemini/gemini-skills",
+        "language": "Python",
+        "name": "gemini-skills",
+        "owner": "google-gemini",
+        "rank": 4,
+        "stars_today": 242,
+        "total_stars": 5733,
+        "url": "https://github.com/google-gemini/gemini-skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.59,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 76.25
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 242 stars today; score 76.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-04T21:52:32Z",
+        "default_branch": "main",
+        "description": "OpenAI Plugins",
+        "fork": false,
+        "full_name": "openai/plugins",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 100,
+        "primary_language": "JavaScript",
+        "pushed_at": "2026-12-14T22:05:03Z",
+        "readme_excerpt": "# Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/<name>/` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate mar",
+        "topics": [],
+        "updated_at": "2026-12-17T14:32:46Z"
+      },
+      "repo": {
+        "description": "OpenAI Plugins",
+        "forks": 1316,
+        "full_name": "openai/plugins",
+        "language": "JavaScript",
+        "name": "plugins",
+        "owner": "openai",
+        "rank": 1,
+        "stars_today": 1238,
+        "total_stars": 10833,
+        "url": "https://github.com/openai/plugins"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 10.86,
+        "novelty": 2.8,
+        "practical_usefulness": 10.88,
+        "production_readiness": 2.8,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 72.5
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 1238 stars today; score 72.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-06-06T12:55:02Z",
+        "default_branch": "main",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "fork": false,
+        "full_name": "BitterSecurity/Decepticon",
+        "homepage": "https://decepticon.red",
+        "latest_release": "v2.2.2",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 96,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-17T14:31:40Z",
+        "readme_excerpt": "<a href=\"README.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/> </picture> </a> <a href=\"README_KO.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-\ud55c\uad6d\uc5b4-red?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shield",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "updated_at": "2026-12-17T14:31:58Z"
+      },
+      "repo": {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "forks": 3199,
+        "full_name": "BitterSecurity/Decepticon",
+        "language": "Python",
+        "name": "Decepticon",
+        "owner": "BitterSecurity",
+        "rank": 10,
+        "stars_today": 1432,
+        "total_stars": 18717,
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.7,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 71.3
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 1432 stars today; score 71.3/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-11T23:52:13Z",
+        "default_branch": "main",
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "fork": false,
+        "full_name": "Zaneris/passenger",
+        "homepage": "https://passenger-ide.net",
+        "latest_release": "v0.5.7",
+        "license_spdx": "MIT",
+        "open_issues": 189,
+        "primary_language": "C#",
+        "pushed_at": "2026-12-16T16:30:52Z",
+        "readme_excerpt": "# Passenger **Debugger, profiler and Hot Reload, built in.** The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your databases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your coding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written ([.NET 11](#net-11-and-c-15)).",
+        "topics": [
+          "avalonia",
+          "csharp",
+          "debugger",
+          "dotnet",
+          "ide",
+          "mcp",
+          "profiler",
+          "roslyn"
+        ],
+        "updated_at": "2026-12-17T14:32:14Z"
+      },
+      "repo": {
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "forks": 147,
+        "full_name": "Zaneris/passenger",
+        "language": "C#",
+        "name": "passenger",
+        "owner": "Zaneris",
+        "rank": 9,
+        "stars_today": 388,
+        "total_stars": 2073,
+        "url": "https://github.com/Zaneris/passenger"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.72,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 66.02
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: C# project with 388 stars today; score 66.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2019-04-11T01:01:07Z",
+        "default_branch": "main",
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "fork": false,
+        "full_name": "aquasecurity/trivy",
+        "homepage": "https://trivy.dev",
+        "latest_release": "v0.77.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 383,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-17T12:22:33Z",
+        "readme_excerpt": "<div align=\"center\"> <img src=\"docs/imgs/logo.png\" width=\"200\"> [![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][docker-pulls] [\ud83d\udcd6 Documentation][docs] </div> Trivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner. Trivy has *scanners* that look for security issues, and *targets* where",
+        "topics": [
+          "containers",
+          "devsecops",
+          "docker",
+          "go",
+          "golang",
+          "hacktoberfest",
+          "iac",
+          "infrastructure-as-code",
+          "kubernetes",
+          "misconfiguration",
+          "security",
+          "security-tools",
+          "vulnerability",
+          "vulnerability-detection",
+          "vulnerability-scanners"
+        ],
+        "updated_at": "2026-12-17T14:31:40Z"
+      },
+      "repo": {
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "forks": 1077,
+        "full_name": "aquasecurity/trivy",
+        "language": "Go",
+        "name": "trivy",
+        "owner": "aquasecurity",
+        "rank": 8,
+        "stars_today": 366,
+        "total_stars": 40699,
+        "url": "https://github.com/aquasecurity/trivy"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.74,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 64.33
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Go project with 366 stars today; score 64.3/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2016-11-24T01:33:30Z",
+        "default_branch": "master",
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "fork": false,
+        "full_name": "commaai/openpilot",
+        "homepage": "https://comma.ai/openpilot",
+        "latest_release": "v1.0",
+        "license_spdx": "MIT",
+        "open_issues": 210,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-17T14:22:08Z",
+        "readme_excerpt": "<div align=\"center\" style=\"text-align: center;\"> <h1>openpilot</h1> <p> <b>openpilot is an operating system for robotics.</b> <br> Currently, it upgrades the driver assistance system in 325+ supported cars. </p> <h3> <a href=\"https://docs.comma.ai\">Docs</a> <span> \u00b7 </span> <a href=\"https://docs.comma.ai/contributing/roadmap/\">Roadmap</a> <span> \u00b7 </span> <a href=\"https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md\">Contribute</a> <span> \u00b7 </span> <a href=\"https://discord.comma",
+        "topics": [
+          "advanced-driver-assistance-systems",
+          "driver-assistance-systems",
+          "robotics"
+        ],
+        "updated_at": "2026-12-17T14:33:13Z"
+      },
+      "repo": {
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "forks": 11560,
+        "full_name": "commaai/openpilot",
+        "language": "Python",
+        "name": "openpilot",
+        "owner": "commaai",
+        "rank": 7,
+        "stars_today": 264,
+        "total_stars": 65025,
+        "url": "https://github.com/commaai/openpilot"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.28,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 61.08
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 264 stars today; score 61.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 29719,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 1341,
+        "total_stars": 350421,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 11.32,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 44.27
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 1341 stars today; score 44.3/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/obra",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "An agentic skills framework & software development methodology that works.",
+        "forks": 30232,
+        "full_name": "sponsors/obra",
+        "language": "Shell",
+        "name": "obra",
+        "owner": "sponsors",
+        "rank": 11,
+        "stars_today": 576,
+        "total_stars": 339538,
+        "url": "https://github.com/sponsors/obra"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.54,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 34.69
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Shell project with 576 stars today; score 34.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/danieldaeschle",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "A fast, native Microsoft Teams chat client.",
+        "forks": 314,
+        "full_name": "sponsors/danieldaeschle",
+        "language": "Rust",
+        "name": "danieldaeschle",
+        "owner": "sponsors",
+        "rank": 5,
+        "stars_today": 669,
+        "total_stars": 2936,
+        "url": "https://github.com/sponsors/danieldaeschle"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.95,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 33.56
+      },
+      "tags": [
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "DevTools, Watch: Rust project with 669 stars today; score 33.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/gofiber",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "\u26a1\ufe0f Express inspired web framework written in Go",
+        "forks": 2246,
+        "full_name": "sponsors/gofiber",
+        "language": "Go",
+        "name": "gofiber",
+        "owner": "sponsors",
+        "rank": 6,
+        "stars_today": 388,
+        "total_stars": 40872,
+        "url": "https://github.com/sponsors/gofiber"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.16,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 31.77
+      },
+      "tags": [
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "DevTools, Watch: Go project with 388 stars today; score 31.8/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-17",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is shanraisshan/claude-code-best-practice."
+}
