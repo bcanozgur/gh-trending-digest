@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-17",
+  "last_run": "2026-12-18",
   "repos": {
     "Alishahryar1/free-claude-code": {
       "first_seen": "2026-11-12",
@@ -109,6 +109,15 @@
       "last_stars_today": 413,
       "last_total_stars": 3331
     },
+    "NVIDIA/physicsnemo": {
+      "first_seen": "2026-12-18",
+      "last_rank": 13,
+      "last_score": 74.37,
+      "last_seen": "2026-12-18",
+      "last_sent": "2026-12-18",
+      "last_stars_today": 37,
+      "last_total_stars": 3688
+    },
     "NousResearch/hermes-agent": {
       "first_seen": "2026-12-11",
       "last_rank": 3,
@@ -210,12 +219,12 @@
     },
     "aquasecurity/trivy": {
       "first_seen": "2026-12-17",
-      "last_rank": 8,
-      "last_score": 64.33,
-      "last_seen": "2026-12-17",
+      "last_rank": 11,
+      "last_score": 58.71,
+      "last_seen": "2026-12-18",
       "last_sent": "2026-12-17",
-      "last_stars_today": 366,
-      "last_total_stars": 40699
+      "last_stars_today": 320,
+      "last_total_stars": 41001
     },
     "bitcoin/bitcoin": {
       "first_seen": "2026-12-04",
@@ -237,12 +246,12 @@
     },
     "commaai/openpilot": {
       "first_seen": "2026-12-17",
-      "last_rank": 7,
-      "last_score": 61.08,
-      "last_seen": "2026-12-17",
+      "last_rank": 6,
+      "last_score": 59.46,
+      "last_seen": "2026-12-18",
       "last_sent": "2026-12-17",
-      "last_stars_today": 264,
-      "last_total_stars": 65025
+      "last_stars_today": 715,
+      "last_total_stars": 65663
     },
     "cursor/plugins": {
       "first_seen": "2026-11-17",
@@ -327,12 +336,12 @@
     },
     "google-gemini/gemini-skills": {
       "first_seen": "2026-12-17",
-      "last_rank": 4,
-      "last_score": 76.25,
-      "last_seen": "2026-12-17",
+      "last_rank": 5,
+      "last_score": 74.29,
+      "last_seen": "2026-12-18",
       "last_sent": "2026-12-17",
-      "last_stars_today": 242,
-      "last_total_stars": 5733
+      "last_stars_today": 711,
+      "last_total_stars": 6383
     },
     "google-labs-code/stitch-skills": {
       "first_seen": "2026-11-15",
@@ -471,12 +480,12 @@
     },
     "openai/plugins": {
       "first_seen": "2026-12-16",
-      "last_rank": 1,
-      "last_score": 72.5,
-      "last_seen": "2026-12-17",
+      "last_rank": 3,
+      "last_score": 72.51,
+      "last_seen": "2026-12-18",
       "last_sent": "2026-12-16",
-      "last_stars_today": 1238,
-      "last_total_stars": 10833
+      "last_stars_today": 1117,
+      "last_total_stars": 11825
     },
     "openai/skills": {
       "first_seen": "2026-12-15",
@@ -495,6 +504,15 @@
       "last_sent": "2026-12-02",
       "last_stars_today": 157,
       "last_total_stars": 13656
+    },
+    "php/php-src": {
+      "first_seen": "2026-12-18",
+      "last_rank": 4,
+      "last_score": 60.08,
+      "last_seen": "2026-12-18",
+      "last_sent": "2026-12-18",
+      "last_stars_today": 17,
+      "last_total_stars": 41945
     },
     "prometheus/prometheus": {
       "first_seen": "2026-12-08",
@@ -543,12 +561,12 @@
     },
     "shanraisshan/claude-code-best-practice": {
       "first_seen": "2026-12-17",
-      "last_rank": 3,
-      "last_score": 81.16,
-      "last_seen": "2026-12-17",
+      "last_rank": 7,
+      "last_score": 75.91,
+      "last_seen": "2026-12-18",
       "last_sent": "2026-12-17",
-      "last_stars_today": 1270,
-      "last_total_stars": 72059
+      "last_stars_today": 1179,
+      "last_total_stars": 73158
     },
     "shiyu-coder/Kronos": {
       "first_seen": "2026-12-14",
@@ -585,6 +603,15 @@
       "last_sent": "2026-12-04",
       "last_stars_today": 582,
       "last_total_stars": 33017
+    },
+    "sponsors/Leonxlnx": {
+      "first_seen": "2026-12-18",
+      "last_rank": 2,
+      "last_score": 38.74,
+      "last_seen": "2026-12-18",
+      "last_sent": "2026-12-18",
+      "last_stars_today": 812,
+      "last_total_stars": 3446
     },
     "sponsors/Niko1221": {
       "first_seen": "2026-12-05",
@@ -676,6 +703,15 @@
       "last_stars_today": 241,
       "last_total_stars": 9727
     },
+    "sponsors/fastrepl": {
+      "first_seen": "2026-12-18",
+      "last_rank": 10,
+      "last_score": 31.56,
+      "last_seen": "2026-12-18",
+      "last_sent": "2026-12-18",
+      "last_stars_today": 16,
+      "last_total_stars": 10305
+    },
     "sponsors/flectar": {
       "first_seen": "2026-12-07",
       "last_rank": 11,
@@ -714,12 +750,12 @@
     },
     "sponsors/mattpocock": {
       "first_seen": "2026-06-17",
-      "last_rank": 2,
-      "last_score": 44.27,
-      "last_seen": "2026-12-17",
+      "last_rank": 1,
+      "last_score": 44.95,
+      "last_seen": "2026-12-18",
       "last_sent": "2026-12-16",
-      "last_stars_today": 1341,
-      "last_total_stars": 350421
+      "last_stars_today": 1242,
+      "last_total_stars": 351610
     },
     "sponsors/mjmirza": {
       "first_seen": "2026-11-19",
@@ -750,12 +786,12 @@
     },
     "sponsors/obra": {
       "first_seen": "2026-06-07",
-      "last_rank": 11,
-      "last_score": 34.69,
-      "last_seen": "2026-12-17",
+      "last_rank": 8,
+      "last_score": 36.6,
+      "last_seen": "2026-12-18",
       "last_sent": "2026-12-16",
-      "last_stars_today": 576,
-      "last_total_stars": 339538
+      "last_stars_today": 715,
+      "last_total_stars": 340183
     },
     "sponsors/prettier": {
       "first_seen": "2026-12-08",
@@ -792,6 +828,15 @@
       "last_stars_today": 344,
       "last_total_stars": 82839
     },
+    "sponsors/vllm-project": {
+      "first_seen": "2026-12-18",
+      "last_rank": 12,
+      "last_score": 36.59,
+      "last_seen": "2026-12-18",
+      "last_sent": "2026-12-18",
+      "last_stars_today": 136,
+      "last_total_stars": 3474
+    },
     "sponsors/zed-industries": {
       "first_seen": "2026-12-11",
       "last_rank": 2,
@@ -827,6 +872,15 @@
       "last_sent": "2026-12-13",
       "last_stars_today": 2654,
       "last_total_stars": 17531
+    },
+    "unitycatalog/unitycatalog": {
+      "first_seen": "2026-12-18",
+      "last_rank": 9,
+      "last_score": 71.96,
+      "last_seen": "2026-12-18",
+      "last_sent": "2026-12-18",
+      "last_stars_today": 137,
+      "last_total_stars": 3828
     },
     "weave-os/router": {
       "first_seen": "2026-12-12",

@@ -1,0 +1,1033 @@
+{
+  "date": "2026-12-18",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-01-26T20:34:45Z",
+        "default_branch": "main",
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "fork": false,
+        "full_name": "NVIDIA/physicsnemo",
+        "homepage": "https://developer.nvidia.com/physicsnemo",
+        "latest_release": "v2.3.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 149,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-17T21:40:12Z",
+        "readme_excerpt": "<!-- markdownlint-disable MD002 MD013 MD033 MD041 --> <h1 align=\"center\">NVIDIA PhysicsNeMo</h1> <p align=\"center\"> <strong>Build, train, and scale physics AI models with PyTorch.</strong> </p> <div align=\"center\"> <a href=\"https://pypi.org/project/nvidia-physicsnemo/\"><img alt=\"PyPI\" src=\"https://img.shields.io/pypi/v/nvidia-physicsnemo?label=PyPI&style=flat-square\"></a> <a href=\"https://pepy.tech/projects/nvidia-physicsnemo\"><img alt=\"PyPI downloads\" src=\"https://api.pepy.tech/badge/nvidia-phy",
+        "topics": [
+          "cfd",
+          "deep-learning",
+          "machine-learning",
+          "nvidia-gpu",
+          "nvidia-warp",
+          "pde",
+          "physics",
+          "physics-ai",
+          "pytorch",
+          "scientific-machine-learning",
+          "sciml",
+          "structural-engineering",
+          "weather"
+        ],
+        "updated_at": "2026-12-18T14:13:47Z"
+      },
+      "repo": {
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "forks": 886,
+        "full_name": "NVIDIA/physicsnemo",
+        "language": "Python",
+        "name": "physicsnemo",
+        "owner": "NVIDIA",
+        "rank": 13,
+        "stars_today": 37,
+        "total_stars": 3688,
+        "url": "https://github.com/NVIDIA/physicsnemo"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.12,
+        "novelty": 8.0,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 74.37
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 37 stars today; score 74.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-06-13T14:39:25Z",
+        "default_branch": "main",
+        "description": "Open, Multi-modal Catalog for Data & AI",
+        "fork": false,
+        "full_name": "unitycatalog/unitycatalog",
+        "homepage": "https://unitycatalog.io/",
+        "latest_release": "v0.8.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 555,
+        "primary_language": "Java",
+        "pushed_at": "2026-12-18T08:39:51Z",
+        "readme_excerpt": "<img src=\"./docs/assets/images/uc-logo.png\" width=\"600px\" /> # Unity Catalog: Open, Multimodal Catalog for Data, AI & Context Unity Catalog is the industry\u2019s only universal governance and ontology platform for data, AI, and agents. - **Unified catalog** for data and AI - Govern, audit and secure tabular data, unstructured assets, agents, MCPs and AI assets with a single interface. - **Unity Ontology ([prototype](https://github.com/unitycatalog/unitycatalog/blob/ontology/docs/usage/ontology.md), ",
+        "topics": [
+          "apache-iceberg",
+          "apache-spark",
+          "catalog-managed-tables",
+          "delta-lake",
+          "iceberg-rest-catalog",
+          "unity-catalog"
+        ],
+        "updated_at": "2026-12-18T14:13:51Z"
+      },
+      "repo": {
+        "description": "Open, Multi-modal Catalog for Data & AI",
+        "forks": 745,
+        "full_name": "unitycatalog/unitycatalog",
+        "language": "Java",
+        "name": "unitycatalog",
+        "owner": "unitycatalog",
+        "rank": 9,
+        "stars_today": 137,
+        "total_stars": 3828,
+        "url": "https://github.com/unitycatalog/unitycatalog"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 8.96,
+        "momentum": 3.37,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 71.96
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Java project with 137 stars today; score 72.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2011-06-16T01:52:25Z",
+        "default_branch": "master",
+        "description": "The PHP Interpreter",
+        "fork": false,
+        "full_name": "php/php-src",
+        "homepage": "https://www.php.net",
+        "latest_release": "php-8.6.1",
+        "license_spdx": "BSD-3-Clause",
+        "open_issues": 2510,
+        "primary_language": "C",
+        "pushed_at": "2026-12-18T14:15:49Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://www.php.net\"> <img alt=\"PHP\" src=\"https://www.php.net/images/logos/new-php-logo.svg\" width=\"150\"> </a> </div> # The PHP Interpreter PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world. PHP is distributed under the [Modified BSD License](LICENSE) (SPDX-License-Identifier: `BSD-3-Clause`). [![Test](https://g",
+        "topics": [],
+        "updated_at": "2026-12-18T13:55:29Z"
+      },
+      "repo": {
+        "description": "The PHP Interpreter",
+        "forks": 8563,
+        "full_name": "php/php-src",
+        "language": "C",
+        "name": "php-src",
+        "owner": "php",
+        "rank": 4,
+        "stars_today": 17,
+        "total_stars": 41945,
+        "url": "https://github.com/php/php-src"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.28,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 60.08
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: C project with 17 stars today; score 60.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Leonxlnx",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "forks": 242,
+        "full_name": "sponsors/Leonxlnx",
+        "language": "TypeScript",
+        "name": "Leonxlnx",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 812,
+        "total_stars": 3446,
+        "url": "https://github.com/sponsors/Leonxlnx"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 8.95,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.65,
+        "technical_quality": 3.5,
+        "total": 38.74
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: TypeScript project with 812 stars today; score 38.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/vllm-project",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "forks": 3079,
+        "full_name": "sponsors/vllm-project",
+        "language": "Python",
+        "name": "vllm-project",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 136,
+        "total_stars": 3474,
+        "url": "https://github.com/sponsors/vllm-project"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.94,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 36.59
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 136 stars today; score 36.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/fastrepl",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "forks": 878,
+        "full_name": "sponsors/fastrepl",
+        "language": "Rust",
+        "name": "fastrepl",
+        "owner": "sponsors",
+        "rank": 10,
+        "stars_today": 16,
+        "total_stars": 10305,
+        "url": "https://github.com/sponsors/fastrepl"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.41,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 31.56
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 16 stars today; score 31.6/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-10-31T14:15:28Z",
+        "default_branch": "main",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "fork": false,
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "homepage": "https://linkedin.com/in/shanraisshan",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 74,
+        "primary_language": "HTML",
+        "pushed_at": "2026-12-18T06:33:30Z",
+        "readme_excerpt": "# claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect ![updated with Claude Code](https://img.shields.io/badge/updated_with_Claude_Code-Dec%2018%2C%202026%209%3A39%20AM%20PKT-white?style=flat&labelColor=555) <a href=\"https://github.com/shanraisshan/claude-code-best-practice/stargazers\"><img src=\"https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat&label=%E2%98%85&labelColor=555&color=white\" alt=\"GitHub Stars\"></a><br>",
+        "topics": [
+          "agentic-ai",
+          "agentic-coding",
+          "agentic-engineering",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "best-practices",
+          "boris",
+          "claude",
+          "claude-ai",
+          "claude-code",
+          "claude-code-agents",
+          "claude-code-best-practices",
+          "claude-code-commands",
+          "claude-code-skills",
+          "context-engineering",
+          "pakistan",
+          "pakistani-developer",
+          "vibe-coding"
+        ],
+        "updated_at": "2026-12-18T14:15:03Z"
+      },
+      "repo": {
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "forks": 7125,
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "language": "HTML",
+        "name": "claude-code-best-practice",
+        "owner": "shanraisshan",
+        "rank": 7,
+        "stars_today": 1179,
+        "total_stars": 73158,
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.71,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 75.91
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: HTML project with 1179 stars today; score 75.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-01-26T20:34:45Z",
+        "default_branch": "main",
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "fork": false,
+        "full_name": "NVIDIA/physicsnemo",
+        "homepage": "https://developer.nvidia.com/physicsnemo",
+        "latest_release": "v2.3.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 149,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-17T21:40:12Z",
+        "readme_excerpt": "<!-- markdownlint-disable MD002 MD013 MD033 MD041 --> <h1 align=\"center\">NVIDIA PhysicsNeMo</h1> <p align=\"center\"> <strong>Build, train, and scale physics AI models with PyTorch.</strong> </p> <div align=\"center\"> <a href=\"https://pypi.org/project/nvidia-physicsnemo/\"><img alt=\"PyPI\" src=\"https://img.shields.io/pypi/v/nvidia-physicsnemo?label=PyPI&style=flat-square\"></a> <a href=\"https://pepy.tech/projects/nvidia-physicsnemo\"><img alt=\"PyPI downloads\" src=\"https://api.pepy.tech/badge/nvidia-phy",
+        "topics": [
+          "cfd",
+          "deep-learning",
+          "machine-learning",
+          "nvidia-gpu",
+          "nvidia-warp",
+          "pde",
+          "physics",
+          "physics-ai",
+          "pytorch",
+          "scientific-machine-learning",
+          "sciml",
+          "structural-engineering",
+          "weather"
+        ],
+        "updated_at": "2026-12-18T14:13:47Z"
+      },
+      "repo": {
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "forks": 886,
+        "full_name": "NVIDIA/physicsnemo",
+        "language": "Python",
+        "name": "physicsnemo",
+        "owner": "NVIDIA",
+        "rank": 13,
+        "stars_today": 37,
+        "total_stars": 3688,
+        "url": "https://github.com/NVIDIA/physicsnemo"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.12,
+        "novelty": 8.0,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 74.37
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 37 stars today; score 74.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-06T04:17:28Z",
+        "default_branch": "main",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "fork": false,
+        "full_name": "google-gemini/gemini-skills",
+        "homepage": "https://ai.google.dev/gemini-api/docs",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 23,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-18T08:44:00Z",
+        "readme_excerpt": "# Gemini API skills A library of skills for the Gemini API, SDK and model interactions. ## About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best prac",
+        "topics": [
+          "gemini",
+          "gemini-api",
+          "skills"
+        ],
+        "updated_at": "2026-12-18T14:11:19Z"
+      },
+      "repo": {
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "forks": 663,
+        "full_name": "google-gemini/gemini-skills",
+        "language": "Python",
+        "name": "gemini-skills",
+        "owner": "google-gemini",
+        "rank": 5,
+        "stars_today": 711,
+        "total_stars": 6383,
+        "url": "https://github.com/google-gemini/gemini-skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 7.83,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 74.29
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 711 stars today; score 74.3/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-04T21:52:32Z",
+        "default_branch": "main",
+        "description": "OpenAI Plugins",
+        "fork": false,
+        "full_name": "openai/plugins",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 111,
+        "primary_language": "JavaScript",
+        "pushed_at": "2026-12-18T00:03:26Z",
+        "readme_excerpt": "# Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under `plugins/<name>/` with a required `.codex-plugin/plugin.json` manifest and optional companion surfaces such as `skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`, `hooks.json`, `assets/`, and other supporting files. The default marketplace lives at `.agents/plugins/marketplace.json` and points at the standard `plugins/` directory. API key login users have a separate mar",
+        "topics": [],
+        "updated_at": "2026-12-18T14:16:13Z"
+      },
+      "repo": {
+        "description": "OpenAI Plugins",
+        "forks": 1393,
+        "full_name": "openai/plugins",
+        "language": "JavaScript",
+        "name": "plugins",
+        "owner": "openai",
+        "rank": 3,
+        "stars_today": 1117,
+        "total_stars": 11825,
+        "url": "https://github.com/openai/plugins"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 10.87,
+        "novelty": 2.8,
+        "practical_usefulness": 10.88,
+        "production_readiness": 2.8,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 72.51
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 1117 stars today; score 72.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-06-13T14:39:25Z",
+        "default_branch": "main",
+        "description": "Open, Multi-modal Catalog for Data & AI",
+        "fork": false,
+        "full_name": "unitycatalog/unitycatalog",
+        "homepage": "https://unitycatalog.io/",
+        "latest_release": "v0.8.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 555,
+        "primary_language": "Java",
+        "pushed_at": "2026-12-18T08:39:51Z",
+        "readme_excerpt": "<img src=\"./docs/assets/images/uc-logo.png\" width=\"600px\" /> # Unity Catalog: Open, Multimodal Catalog for Data, AI & Context Unity Catalog is the industry\u2019s only universal governance and ontology platform for data, AI, and agents. - **Unified catalog** for data and AI - Govern, audit and secure tabular data, unstructured assets, agents, MCPs and AI assets with a single interface. - **Unity Ontology ([prototype](https://github.com/unitycatalog/unitycatalog/blob/ontology/docs/usage/ontology.md), ",
+        "topics": [
+          "apache-iceberg",
+          "apache-spark",
+          "catalog-managed-tables",
+          "delta-lake",
+          "iceberg-rest-catalog",
+          "unity-catalog"
+        ],
+        "updated_at": "2026-12-18T14:13:51Z"
+      },
+      "repo": {
+        "description": "Open, Multi-modal Catalog for Data & AI",
+        "forks": 745,
+        "full_name": "unitycatalog/unitycatalog",
+        "language": "Java",
+        "name": "unitycatalog",
+        "owner": "unitycatalog",
+        "rank": 9,
+        "stars_today": 137,
+        "total_stars": 3828,
+        "url": "https://github.com/unitycatalog/unitycatalog"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 8.96,
+        "momentum": 3.37,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 71.96
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Java project with 137 stars today; score 72.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2011-06-16T01:52:25Z",
+        "default_branch": "master",
+        "description": "The PHP Interpreter",
+        "fork": false,
+        "full_name": "php/php-src",
+        "homepage": "https://www.php.net",
+        "latest_release": "php-8.6.1",
+        "license_spdx": "BSD-3-Clause",
+        "open_issues": 2510,
+        "primary_language": "C",
+        "pushed_at": "2026-12-18T14:15:49Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://www.php.net\"> <img alt=\"PHP\" src=\"https://www.php.net/images/logos/new-php-logo.svg\" width=\"150\"> </a> </div> # The PHP Interpreter PHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world. PHP is distributed under the [Modified BSD License](LICENSE) (SPDX-License-Identifier: `BSD-3-Clause`). [![Test](https://g",
+        "topics": [],
+        "updated_at": "2026-12-18T13:55:29Z"
+      },
+      "repo": {
+        "description": "The PHP Interpreter",
+        "forks": 8563,
+        "full_name": "php/php-src",
+        "language": "C",
+        "name": "php-src",
+        "owner": "php",
+        "rank": 4,
+        "stars_today": 17,
+        "total_stars": 41945,
+        "url": "https://github.com/php/php-src"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.28,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 60.08
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: C project with 17 stars today; score 60.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2016-11-24T01:33:30Z",
+        "default_branch": "master",
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "fork": false,
+        "full_name": "commaai/openpilot",
+        "homepage": "https://comma.ai/openpilot",
+        "latest_release": "v1.0",
+        "license_spdx": "MIT",
+        "open_issues": 216,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-18T14:14:36Z",
+        "readme_excerpt": "<div align=\"center\" style=\"text-align: center;\"> <h1>openpilot</h1> <p> <b>openpilot is an operating system for robotics.</b> <br> Currently, it upgrades the driver assistance system in 325+ supported cars. </p> <h3> <a href=\"https://docs.comma.ai\">Docs</a> <span> \u00b7 </span> <a href=\"https://docs.comma.ai/contributing/roadmap/\">Roadmap</a> <span> \u00b7 </span> <a href=\"https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md\">Contribute</a> <span> \u00b7 </span> <a href=\"https://discord.comma",
+        "topics": [
+          "advanced-driver-assistance-systems",
+          "driver-assistance-systems",
+          "robotics"
+        ],
+        "updated_at": "2026-12-18T14:07:19Z"
+      },
+      "repo": {
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "forks": 11606,
+        "full_name": "commaai/openpilot",
+        "language": "Python",
+        "name": "openpilot",
+        "owner": "commaai",
+        "rank": 6,
+        "stars_today": 715,
+        "total_stars": 65663,
+        "url": "https://github.com/commaai/openpilot"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.72,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.15,
+        "technical_quality": 14.0,
+        "total": 59.46
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 715 stars today; score 59.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2019-04-11T01:01:07Z",
+        "default_branch": "main",
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "fork": false,
+        "full_name": "aquasecurity/trivy",
+        "homepage": "https://trivy.dev",
+        "latest_release": "v0.77.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 382,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-18T12:14:29Z",
+        "readme_excerpt": "<div align=\"center\"> <img src=\"docs/imgs/logo.png\" width=\"200\"> [![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][docker-pulls] [\ud83d\udcd6 Documentation][docs] </div> Trivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner. Trivy has *scanners* that look for security issues, and *targets* where",
+        "topics": [
+          "containers",
+          "devsecops",
+          "docker",
+          "go",
+          "golang",
+          "hacktoberfest",
+          "iac",
+          "infrastructure-as-code",
+          "kubernetes",
+          "misconfiguration",
+          "security",
+          "security-tools",
+          "vulnerability",
+          "vulnerability-detection",
+          "vulnerability-scanners"
+        ],
+        "updated_at": "2026-12-18T14:13:38Z"
+      },
+      "repo": {
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "forks": 1085,
+        "full_name": "aquasecurity/trivy",
+        "language": "Go",
+        "name": "trivy",
+        "owner": "aquasecurity",
+        "rank": 11,
+        "stars_today": 320,
+        "total_stars": 41001,
+        "url": "https://github.com/aquasecurity/trivy"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.32,
+        "novelty": 2.8,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 58.71
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Go project with 320 stars today; score 58.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 29814,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 1,
+        "stars_today": 1242,
+        "total_stars": 351610,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 12.0,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 44.95
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 1242 stars today; score 45.0/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Leonxlnx",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "forks": 242,
+        "full_name": "sponsors/Leonxlnx",
+        "language": "TypeScript",
+        "name": "Leonxlnx",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 812,
+        "total_stars": 3446,
+        "url": "https://github.com/sponsors/Leonxlnx"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 8.95,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.65,
+        "technical_quality": 3.5,
+        "total": 38.74
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: TypeScript project with 812 stars today; score 38.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/obra",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "An agentic skills framework & software development methodology that works.",
+        "forks": 30286,
+        "full_name": "sponsors/obra",
+        "language": "Shell",
+        "name": "obra",
+        "owner": "sponsors",
+        "rank": 8,
+        "stars_today": 715,
+        "total_stars": 340183,
+        "url": "https://github.com/sponsors/obra"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 7.43,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.03,
+        "technical_quality": 3.5,
+        "total": 36.6
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Shell project with 715 stars today; score 36.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/vllm-project",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "forks": 3079,
+        "full_name": "sponsors/vllm-project",
+        "language": "Python",
+        "name": "vllm-project",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 136,
+        "total_stars": 3474,
+        "url": "https://github.com/sponsors/vllm-project"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.94,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 36.59
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 136 stars today; score 36.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/fastrepl",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "forks": 878,
+        "full_name": "sponsors/fastrepl",
+        "language": "Rust",
+        "name": "fastrepl",
+        "owner": "sponsors",
+        "rank": 10,
+        "stars_today": 16,
+        "total_stars": 10305,
+        "url": "https://github.com/sponsors/fastrepl"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.41,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 31.56
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 16 stars today; score 31.6/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-18",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is NVIDIA/physicsnemo."
+}

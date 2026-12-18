@@ -1,0 +1,32 @@
+GitHub Trending: AI workflow signal - 2026-12-18
+
+Today leans toward AI workflow signal; the strongest pick is NVIDIA/physicsnemo.
+
+Top picks
+1. NVIDIA/physicsnemo - 74.4/100
+   https://github.com/NVIDIA/physicsnemo
+   AI Workflow, DevTools: Python project with 37 stars today; score 74.4/100.
+2. unitycatalog/unitycatalog - 72.0/100
+   https://github.com/unitycatalog/unitycatalog
+   AI Workflow, Try Today: Java project with 137 stars today; score 72.0/100.
+3. php/php-src - 60.1/100
+   https://github.com/php/php-src
+   AI Workflow, Try Today: C project with 17 stars today; score 60.1/100.
+4. sponsors/Leonxlnx - 38.7/100
+   https://github.com/sponsors/Leonxlnx
+   AI Workflow, Watch: TypeScript project with 812 stars today; score 38.7/100.
+   Caution: Weak onboarding evidence.
+5. sponsors/vllm-project - 36.6/100
+   https://github.com/sponsors/vllm-project
+   AI Workflow, Watch: Python project with 136 stars today; score 36.6/100.
+   Caution: Weak onboarding evidence.
+
+Full reviewed list
+- NVIDIA/physicsnemo: 74.4/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 37 stars today; score 74.4/100.
+- unitycatalog/unitycatalog: 72.0/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Java project with 137 stars today; score 72.0/100.
+- php/php-src: 60.1/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: C project with 17 stars today; score 60.1/100.
+- sponsors/Leonxlnx: 38.7/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: TypeScript project with 812 stars today; score 38.7/100.
+- sponsors/vllm-project: 36.6/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Python project with 136 stars today; score 36.6/100.
+- sponsors/fastrepl: 31.6/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Rust project with 16 stars today; score 31.6/100.
+
+Generated for 2026-12-18 from GitHub Trending daily.
