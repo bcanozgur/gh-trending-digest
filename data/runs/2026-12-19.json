@@ -1,0 +1,1245 @@
+{
+  "date": "2026-12-19",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-10T17:53:18Z",
+        "default_branch": "master",
+        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "fork": false,
+        "full_name": "0x4m4/hexstrike-ai",
+        "homepage": "https://www.hexstrike.com/",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 138,
+        "primary_language": "Python",
+        "pushed_at": "2026-08-03T14:33:09Z",
+        "readme_excerpt": "<div align=\"center\"> <img src=\"assets/hexstrike-logo.png\" alt=\"HexStrike AI Logo\" width=\"220\" style=\"margin-bottom: 20px;\"/> # HexStrike AI MCP Agents v6.0 ### AI-Powered MCP Cybersecurity Automation Platform [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Security](https://img.shields.io/badge/Security-Penetration%20Testing-red.svg)](https://github.com/0x4m4/hexstrike-ai) [![MC",
+        "topics": [
+          "0x4m4",
+          "ai",
+          "ai-agents",
+          "ai-cybersecurity",
+          "ai-hacking",
+          "ai-penetration-testing",
+          "ai-security-tool",
+          "artificial-intelligence",
+          "ctf-tools",
+          "generative-ai",
+          "hexstrike",
+          "kali-linux",
+          "kali-tools",
+          "llm",
+          "llm-integration",
+          "mcp",
+          "mcp-server",
+          "mcp-tools",
+          "pentesting",
+          "pentesting-tools"
+        ],
+        "updated_at": "2026-12-19T13:28:27Z"
+      },
+      "repo": {
+        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "forks": 3245,
+        "full_name": "0x4m4/hexstrike-ai",
+        "language": "Python",
+        "name": "hexstrike-ai",
+        "owner": "0x4m4",
+        "rank": 10,
+        "stars_today": 654,
+        "total_stars": 15458,
+        "url": "https://github.com/0x4m4/hexstrike-ai"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 6.47,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 74.02
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 654 stars today; score 74.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-05-06T17:17:05Z",
+        "default_branch": "main",
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "fork": false,
+        "full_name": "antirez/ds4",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 947,
+        "primary_language": "C",
+        "pushed_at": "2026-12-19T11:08:59Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"logo.svg\" alt=\"DwarfStar logo\" width=\"220\"> </p> **DwarfStar** aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for **DeepSeek V4 Flash** (including the experimental vision model), **DeepSeek V4.1 Flash** (Metal, and text inference on CUDA), **[Mistral 5 Nano and Flash](docs/MODELS.md#mistral-5)",
+        "topics": [],
+        "updated_at": "2026-12-19T13:29:38Z"
+      },
+      "repo": {
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "forks": 2445,
+        "full_name": "antirez/ds4",
+        "language": "C",
+        "name": "ds4",
+        "owner": "antirez",
+        "rank": 9,
+        "stars_today": 75,
+        "total_stars": 24769,
+        "url": "https://github.com/antirez/ds4"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.93,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.9,
+        "total": 68.68
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: C project with 75 stars today; score 68.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-01T09:52:20Z",
+        "default_branch": "main",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "fork": false,
+        "full_name": "HKUDS/Vibe-Trading",
+        "homepage": "https://vibetrading.wiki/",
+        "latest_release": "v0.1.21",
+        "license_spdx": "MIT",
+        "open_issues": 17,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-19T05:01:04Z",
+        "readme_excerpt": "<p align=\"center\"> <b>English</b> | <a href=\"README_zh.md\">\u4e2d\u6587</a> | <a href=\"README_ja.md\">\u65e5\u672c\u8a9e</a> | <a href=\"README_ko.md\">\ud55c\uad6d\uc5b4</a> | <a href=\"README_ar.md\">\u0627\u0644\u0639\u0631\u0628\u064a\u0629</a> | <a href=\"README_es.md\">Espa\u00f1ol</a> | <a href=\"README_id.md\">Bahasa Indonesia</a> </p> <p align=\"center\"> <img src=\"assets/icon.png\" width=\"120\" alt=\"Vibe-Trading Logo\"/> </p> <h1 align=\"center\">Vibe-Trading: Your Personal Trading Agent</h1> <p align=\"center\"> <b>One Command to Empower Your Agent with Comprehensive Trading Capab",
+        "topics": [
+          "ai-agent",
+          "algorithmic-trading",
+          "backtesting",
+          "fintech",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "python",
+          "quantitative-finance",
+          "trading"
+        ],
+        "updated_at": "2026-12-19T13:29:04Z"
+      },
+      "repo": {
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "forks": 6555,
+        "full_name": "HKUDS/Vibe-Trading",
+        "language": "Python",
+        "name": "Vibe-Trading",
+        "owner": "HKUDS",
+        "rank": 14,
+        "stars_today": 62,
+        "total_stars": 40371,
+        "url": "https://github.com/HKUDS/Vibe-Trading"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.12,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 67.92
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 62 stars today; score 67.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-23T14:54:38Z",
+        "default_branch": "main",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "fork": false,
+        "full_name": "google/GNM",
+        "homepage": "https://google.github.io/GNM/",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 32,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-19T13:00:20Z",
+        "readme_excerpt": "<h1 align=\"center\">GNM: Generative aNthropometric Model and Ecosystem</h1> <h3 align=\"center\"> [ <a href=\"https://google.github.io/GNM/\">\ud83c\udf10 Project Webpage</a> ] </h3> ![GNM Teaser Image](assets/readme/gnm_logo.png) Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/\u02c8d\u0292i\u02d0.no\u028am/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. 3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and ",
+        "topics": [
+          "3dmm",
+          "digital-human",
+          "gnm",
+          "parametric-model"
+        ],
+        "updated_at": "2026-12-19T13:29:13Z"
+      },
+      "repo": {
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "forks": 257,
+        "full_name": "google/GNM",
+        "language": "Python",
+        "name": "GNM",
+        "owner": "google",
+        "rank": 1,
+        "stars_today": 329,
+        "total_stars": 2410,
+        "url": "https://github.com/google/GNM"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.7,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.9,
+        "total": 63.5
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 329 stars today; score 63.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2021-02-22T13:23:06Z",
+        "default_branch": "main",
+        "description": "Build your own 'AirTags' \ud83c\udff7 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+        "fork": false,
+        "full_name": "seemoo-lab/openhaystack",
+        "homepage": "https://owlink.org",
+        "latest_release": "v0.5.3",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 146,
+        "primary_language": "Swift",
+        "pushed_at": "2026-08-17T12:23:59Z",
+        "readme_excerpt": "# <img src=\"Resources/Icon/OpenHaystackIcon.png\" alt=\"OpenHaystack application icon\" height=42 width=42 valign=bottom /> OpenHaystack OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking _tags_ that you can append to physical objects (keyrings, backpacks, ...) or integrate it into other Bluetooth-capable devices such as notebooks. <img src=\"Resources/OpenHaystack-Screenshot.png\" alt=\"Screenshot of the app\" wid",
+        "topics": [
+          "airtag",
+          "apple",
+          "bluetooth",
+          "find-my",
+          "location-tracker",
+          "macos",
+          "microbit",
+          "offline-finding",
+          "reverse-engineering"
+        ],
+        "updated_at": "2026-12-19T13:28:22Z"
+      },
+      "repo": {
+        "description": "Build your own 'AirTags' \ud83c\udff7 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+        "forks": 745,
+        "full_name": "seemoo-lab/openhaystack",
+        "language": "Swift",
+        "name": "openhaystack",
+        "owner": "seemoo-lab",
+        "rank": 11,
+        "stars_today": 245,
+        "total_stars": 14754,
+        "url": "https://github.com/seemoo-lab/openhaystack"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.72,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 60.52
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Swift project with 245 stars today; score 60.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/sickn33",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "forks": 7579,
+        "full_name": "sponsors/sickn33",
+        "language": "Python",
+        "name": "sickn33",
+        "owner": "sponsors",
+        "rank": 3,
+        "stars_today": 83,
+        "total_stars": 51857,
+        "url": "https://github.com/sponsors/sickn33"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.84,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 51.69
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 83 stars today; score 51.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-02-03T15:56:27Z",
+        "default_branch": "main",
+        "description": "High performance self-hosted photo and video management solution.",
+        "fork": false,
+        "full_name": "immich-app/immich",
+        "homepage": "https://immich.app",
+        "latest_release": "v4.0.0",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 647,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-19T12:47:51Z",
+        "readme_excerpt": "<p align=\"center\"> <br/> <a href=\"https://opensource.org/license/agpl-v3\"><img src=\"https://img.shields.io/badge/License-AGPL_v3-blue.svg?color=3F51B5&style=for-the-badge&label=License&logoColor=000000&labelColor=ececec\" alt=\"License: AGPLv3\"></a> <a href=\"https://discord.immich.app\"> <img src=\"https://img.shields.io/discord/979116623879368755.svg?label=Discord&logo=Discord&style=for-the-badge&logoColor=000000&labelColor=ececec\" alt=\"Discord\"/> </a> <br/> <br/> </p> <p align=\"center\"> <picture> ",
+        "topics": [
+          "backup-tool",
+          "flutter",
+          "google-photos",
+          "google-photos-alternative",
+          "javascript",
+          "mobile-app",
+          "nestjs",
+          "nodejs",
+          "photo-gallery",
+          "photos",
+          "photos-management",
+          "self-hosted",
+          "svelte",
+          "sveltekit",
+          "typescript",
+          "videos"
+        ],
+        "updated_at": "2026-12-19T13:28:48Z"
+      },
+      "repo": {
+        "description": "High performance self-hosted photo and video management solution.",
+        "forks": 7937,
+        "full_name": "immich-app/immich",
+        "language": "TypeScript",
+        "name": "immich",
+        "owner": "immich-app",
+        "rank": 12,
+        "stars_today": 197,
+        "total_stars": 121992,
+        "url": "https://github.com/immich-app/immich"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.27,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 1.34,
+        "technical_quality": 14.0,
+        "total": 50.66
+      },
+      "tags": [
+        "Try Today"
+      ],
+      "verdict": "Try Today: TypeScript project with 197 stars today; score 50.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/HiveForensics-AI",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "forks": 247,
+        "full_name": "sponsors/HiveForensics-AI",
+        "language": "JavaScript",
+        "name": "HiveForensics-AI",
+        "owner": "sponsors",
+        "rank": 4,
+        "stars_today": 12,
+        "total_stars": 309,
+        "url": "https://github.com/sponsors/HiveForensics-AI"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.24,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 46.59
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 12 stars today; score 46.6/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-10T17:53:18Z",
+        "default_branch": "master",
+        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "fork": false,
+        "full_name": "0x4m4/hexstrike-ai",
+        "homepage": "https://www.hexstrike.com/",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 138,
+        "primary_language": "Python",
+        "pushed_at": "2026-08-03T14:33:09Z",
+        "readme_excerpt": "<div align=\"center\"> <img src=\"assets/hexstrike-logo.png\" alt=\"HexStrike AI Logo\" width=\"220\" style=\"margin-bottom: 20px;\"/> # HexStrike AI MCP Agents v6.0 ### AI-Powered MCP Cybersecurity Automation Platform [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/) [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Security](https://img.shields.io/badge/Security-Penetration%20Testing-red.svg)](https://github.com/0x4m4/hexstrike-ai) [![MC",
+        "topics": [
+          "0x4m4",
+          "ai",
+          "ai-agents",
+          "ai-cybersecurity",
+          "ai-hacking",
+          "ai-penetration-testing",
+          "ai-security-tool",
+          "artificial-intelligence",
+          "ctf-tools",
+          "generative-ai",
+          "hexstrike",
+          "kali-linux",
+          "kali-tools",
+          "llm",
+          "llm-integration",
+          "mcp",
+          "mcp-server",
+          "mcp-tools",
+          "pentesting",
+          "pentesting-tools"
+        ],
+        "updated_at": "2026-12-19T13:28:27Z"
+      },
+      "repo": {
+        "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+        "forks": 3245,
+        "full_name": "0x4m4/hexstrike-ai",
+        "language": "Python",
+        "name": "hexstrike-ai",
+        "owner": "0x4m4",
+        "rank": 10,
+        "stars_today": 654,
+        "total_stars": 15458,
+        "url": "https://github.com/0x4m4/hexstrike-ai"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 6.47,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 74.02
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 654 stars today; score 74.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-01-26T20:34:45Z",
+        "default_branch": "main",
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "fork": false,
+        "full_name": "NVIDIA/physicsnemo",
+        "homepage": "https://developer.nvidia.com/physicsnemo",
+        "latest_release": "v2.3.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 156,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-19T01:01:53Z",
+        "readme_excerpt": "<!-- markdownlint-disable MD002 MD013 MD033 MD041 --> <h1 align=\"center\">NVIDIA PhysicsNeMo</h1> <p align=\"center\"> <strong>Build, train, and scale physics AI models with PyTorch.</strong> </p> <div align=\"center\"> <a href=\"https://pypi.org/project/nvidia-physicsnemo/\"><img alt=\"PyPI\" src=\"https://img.shields.io/pypi/v/nvidia-physicsnemo?label=PyPI&style=flat-square\"></a> <a href=\"https://pepy.tech/projects/nvidia-physicsnemo\"><img alt=\"PyPI downloads\" src=\"https://api.pepy.tech/badge/nvidia-phy",
+        "topics": [
+          "cfd",
+          "deep-learning",
+          "machine-learning",
+          "nvidia-gpu",
+          "nvidia-warp",
+          "pde",
+          "physics",
+          "physics-ai",
+          "pytorch",
+          "scientific-machine-learning",
+          "sciml",
+          "structural-engineering",
+          "weather"
+        ],
+        "updated_at": "2026-12-19T13:29:35Z"
+      },
+      "repo": {
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "forks": 903,
+        "full_name": "NVIDIA/physicsnemo",
+        "language": "Python",
+        "name": "physicsnemo",
+        "owner": "NVIDIA",
+        "rank": 8,
+        "stars_today": 305,
+        "total_stars": 3972,
+        "url": "https://github.com/NVIDIA/physicsnemo"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.53,
+        "novelty": 2.8,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 71.58
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 305 stars today; score 71.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-06T04:17:28Z",
+        "default_branch": "main",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "fork": false,
+        "full_name": "google-gemini/gemini-skills",
+        "homepage": "https://ai.google.dev/gemini-api/docs",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 26,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-18T16:38:38Z",
+        "readme_excerpt": "# Gemini API skills A library of skills for the Gemini API, SDK and model interactions. ## About LLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly. This leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best prac",
+        "topics": [
+          "gemini",
+          "gemini-api",
+          "skills"
+        ],
+        "updated_at": "2026-12-19T13:29:41Z"
+      },
+      "repo": {
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "forks": 695,
+        "full_name": "google-gemini/gemini-skills",
+        "language": "Python",
+        "name": "gemini-skills",
+        "owner": "google-gemini",
+        "rank": 13,
+        "stars_today": 464,
+        "total_stars": 6844,
+        "url": "https://github.com/google-gemini/gemini-skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.83,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 5.6,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.9,
+        "total": 71.29
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 464 stars today; score 71.3/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-05-06T17:17:05Z",
+        "default_branch": "main",
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "fork": false,
+        "full_name": "antirez/ds4",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 947,
+        "primary_language": "C",
+        "pushed_at": "2026-12-19T11:08:59Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"logo.svg\" alt=\"DwarfStar logo\" width=\"220\"> </p> **DwarfStar** aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for **DeepSeek V4 Flash** (including the experimental vision model), **DeepSeek V4.1 Flash** (Metal, and text inference on CUDA), **[Mistral 5 Nano and Flash](docs/MODELS.md#mistral-5)",
+        "topics": [],
+        "updated_at": "2026-12-19T13:29:38Z"
+      },
+      "repo": {
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "forks": 2445,
+        "full_name": "antirez/ds4",
+        "language": "C",
+        "name": "ds4",
+        "owner": "antirez",
+        "rank": 9,
+        "stars_today": 75,
+        "total_stars": 24769,
+        "url": "https://github.com/antirez/ds4"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.93,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.9,
+        "total": 68.68
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: C project with 75 stars today; score 68.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-01T09:52:20Z",
+        "default_branch": "main",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "fork": false,
+        "full_name": "HKUDS/Vibe-Trading",
+        "homepage": "https://vibetrading.wiki/",
+        "latest_release": "v0.1.21",
+        "license_spdx": "MIT",
+        "open_issues": 17,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-19T05:01:04Z",
+        "readme_excerpt": "<p align=\"center\"> <b>English</b> | <a href=\"README_zh.md\">\u4e2d\u6587</a> | <a href=\"README_ja.md\">\u65e5\u672c\u8a9e</a> | <a href=\"README_ko.md\">\ud55c\uad6d\uc5b4</a> | <a href=\"README_ar.md\">\u0627\u0644\u0639\u0631\u0628\u064a\u0629</a> | <a href=\"README_es.md\">Espa\u00f1ol</a> | <a href=\"README_id.md\">Bahasa Indonesia</a> </p> <p align=\"center\"> <img src=\"assets/icon.png\" width=\"120\" alt=\"Vibe-Trading Logo\"/> </p> <h1 align=\"center\">Vibe-Trading: Your Personal Trading Agent</h1> <p align=\"center\"> <b>One Command to Empower Your Agent with Comprehensive Trading Capab",
+        "topics": [
+          "ai-agent",
+          "algorithmic-trading",
+          "backtesting",
+          "fintech",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "python",
+          "quantitative-finance",
+          "trading"
+        ],
+        "updated_at": "2026-12-19T13:29:04Z"
+      },
+      "repo": {
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "forks": 6555,
+        "full_name": "HKUDS/Vibe-Trading",
+        "language": "Python",
+        "name": "Vibe-Trading",
+        "owner": "HKUDS",
+        "rank": 14,
+        "stars_today": 62,
+        "total_stars": 40371,
+        "url": "https://github.com/HKUDS/Vibe-Trading"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.12,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 67.92
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 62 stars today; score 67.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-23T14:54:38Z",
+        "default_branch": "main",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "fork": false,
+        "full_name": "google/GNM",
+        "homepage": "https://google.github.io/GNM/",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 32,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-19T13:00:20Z",
+        "readme_excerpt": "<h1 align=\"center\">GNM: Generative aNthropometric Model and Ecosystem</h1> <h3 align=\"center\"> [ <a href=\"https://google.github.io/GNM/\">\ud83c\udf10 Project Webpage</a> ] </h3> ![GNM Teaser Image](assets/readme/gnm_logo.png) Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/\u02c8d\u0292i\u02d0.no\u028am/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. 3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and ",
+        "topics": [
+          "3dmm",
+          "digital-human",
+          "gnm",
+          "parametric-model"
+        ],
+        "updated_at": "2026-12-19T13:29:13Z"
+      },
+      "repo": {
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "forks": 257,
+        "full_name": "google/GNM",
+        "language": "Python",
+        "name": "GNM",
+        "owner": "google",
+        "rank": 1,
+        "stars_today": 329,
+        "total_stars": 2410,
+        "url": "https://github.com/google/GNM"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.7,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 4.27,
+        "technical_quality": 11.9,
+        "total": 63.5
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 329 stars today; score 63.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2021-02-22T13:23:06Z",
+        "default_branch": "main",
+        "description": "Build your own 'AirTags' \ud83c\udff7 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+        "fork": false,
+        "full_name": "seemoo-lab/openhaystack",
+        "homepage": "https://owlink.org",
+        "latest_release": "v0.5.3",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 146,
+        "primary_language": "Swift",
+        "pushed_at": "2026-08-17T12:23:59Z",
+        "readme_excerpt": "# <img src=\"Resources/Icon/OpenHaystackIcon.png\" alt=\"OpenHaystack application icon\" height=42 width=42 valign=bottom /> OpenHaystack OpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking _tags_ that you can append to physical objects (keyrings, backpacks, ...) or integrate it into other Bluetooth-capable devices such as notebooks. <img src=\"Resources/OpenHaystack-Screenshot.png\" alt=\"Screenshot of the app\" wid",
+        "topics": [
+          "airtag",
+          "apple",
+          "bluetooth",
+          "find-my",
+          "location-tracker",
+          "macos",
+          "microbit",
+          "offline-finding",
+          "reverse-engineering"
+        ],
+        "updated_at": "2026-12-19T13:28:22Z"
+      },
+      "repo": {
+        "description": "Build your own 'AirTags' \ud83c\udff7 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+        "forks": 745,
+        "full_name": "seemoo-lab/openhaystack",
+        "language": "Swift",
+        "name": "openhaystack",
+        "owner": "seemoo-lab",
+        "rank": 11,
+        "stars_today": 245,
+        "total_stars": 14754,
+        "url": "https://github.com/seemoo-lab/openhaystack"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.72,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 60.52
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Swift project with 245 stars today; score 60.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2016-11-24T01:33:30Z",
+        "default_branch": "master",
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "fork": false,
+        "full_name": "commaai/openpilot",
+        "homepage": "https://comma.ai/openpilot",
+        "latest_release": "v1.0",
+        "license_spdx": "MIT",
+        "open_issues": 233,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-19T12:11:02Z",
+        "readme_excerpt": "<div align=\"center\" style=\"text-align: center;\"> <h1>openpilot</h1> <p> <b>openpilot is an operating system for robotics.</b> <br> Currently, it upgrades the driver assistance system in 325+ supported cars. </p> <h3> <a href=\"https://docs.comma.ai\">Docs</a> <span> \u00b7 </span> <a href=\"https://docs.comma.ai/contributing/roadmap/\">Roadmap</a> <span> \u00b7 </span> <a href=\"https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md\">Contribute</a> <span> \u00b7 </span> <a href=\"https://discord.comma",
+        "topics": [
+          "advanced-driver-assistance-systems",
+          "driver-assistance-systems",
+          "robotics"
+        ],
+        "updated_at": "2026-12-19T13:28:14Z"
+      },
+      "repo": {
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "forks": 11630,
+        "full_name": "commaai/openpilot",
+        "language": "Python",
+        "name": "openpilot",
+        "owner": "commaai",
+        "rank": 6,
+        "stars_today": 383,
+        "total_stars": 66020,
+        "url": "https://github.com/commaai/openpilot"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.32,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 56.92
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 383 stars today; score 56.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/sickn33",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "forks": 7579,
+        "full_name": "sponsors/sickn33",
+        "language": "Python",
+        "name": "sickn33",
+        "owner": "sponsors",
+        "rank": 3,
+        "stars_today": 83,
+        "total_stars": 51857,
+        "url": "https://github.com/sponsors/sickn33"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.84,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 51.69
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 83 stars today; score 51.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-02-03T15:56:27Z",
+        "default_branch": "main",
+        "description": "High performance self-hosted photo and video management solution.",
+        "fork": false,
+        "full_name": "immich-app/immich",
+        "homepage": "https://immich.app",
+        "latest_release": "v4.0.0",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 647,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-19T12:47:51Z",
+        "readme_excerpt": "<p align=\"center\"> <br/> <a href=\"https://opensource.org/license/agpl-v3\"><img src=\"https://img.shields.io/badge/License-AGPL_v3-blue.svg?color=3F51B5&style=for-the-badge&label=License&logoColor=000000&labelColor=ececec\" alt=\"License: AGPLv3\"></a> <a href=\"https://discord.immich.app\"> <img src=\"https://img.shields.io/discord/979116623879368755.svg?label=Discord&logo=Discord&style=for-the-badge&logoColor=000000&labelColor=ececec\" alt=\"Discord\"/> </a> <br/> <br/> </p> <p align=\"center\"> <picture> ",
+        "topics": [
+          "backup-tool",
+          "flutter",
+          "google-photos",
+          "google-photos-alternative",
+          "javascript",
+          "mobile-app",
+          "nestjs",
+          "nodejs",
+          "photo-gallery",
+          "photos",
+          "photos-management",
+          "self-hosted",
+          "svelte",
+          "sveltekit",
+          "typescript",
+          "videos"
+        ],
+        "updated_at": "2026-12-19T13:28:48Z"
+      },
+      "repo": {
+        "description": "High performance self-hosted photo and video management solution.",
+        "forks": 7937,
+        "full_name": "immich-app/immich",
+        "language": "TypeScript",
+        "name": "immich",
+        "owner": "immich-app",
+        "rank": 12,
+        "stars_today": 197,
+        "total_stars": 121992,
+        "url": "https://github.com/immich-app/immich"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.27,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 1.34,
+        "technical_quality": 14.0,
+        "total": 50.66
+      },
+      "tags": [
+        "Try Today"
+      ],
+      "verdict": "Try Today: TypeScript project with 197 stars today; score 50.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/HiveForensics-AI",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "forks": 247,
+        "full_name": "sponsors/HiveForensics-AI",
+        "language": "JavaScript",
+        "name": "HiveForensics-AI",
+        "owner": "sponsors",
+        "rank": 4,
+        "stars_today": 12,
+        "total_stars": 309,
+        "url": "https://github.com/sponsors/HiveForensics-AI"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.24,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 46.59
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 12 stars today; score 46.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 29908,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 5,
+        "stars_today": 1170,
+        "total_stars": 352640,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 10.48,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 43.43
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 1170 stars today; score 43.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Leonxlnx",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "forks": 307,
+        "full_name": "sponsors/Leonxlnx",
+        "language": "TypeScript",
+        "name": "Leonxlnx",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 1319,
+        "total_stars": 4701,
+        "url": "https://github.com/sponsors/Leonxlnx"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 11.86,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.84,
+        "technical_quality": 3.5,
+        "total": 37.64
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: TypeScript project with 1319 stars today; score 37.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/fastrepl",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "forks": 893,
+        "full_name": "sponsors/fastrepl",
+        "language": "Rust",
+        "name": "fastrepl",
+        "owner": "sponsors",
+        "rank": 7,
+        "stars_today": 598,
+        "total_stars": 10853,
+        "url": "https://github.com/sponsors/fastrepl"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.54,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 30.49
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 598 stars today; score 30.5/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-19",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is 0x4m4/hexstrike-ai."
+}

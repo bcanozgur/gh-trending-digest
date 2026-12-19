@@ -1,0 +1,32 @@
+GitHub Trending: AI workflow signal - 2026-12-19
+
+Today leans toward AI workflow signal; the strongest pick is 0x4m4/hexstrike-ai.
+
+Top picks
+1. 0x4m4/hexstrike-ai - 74.0/100
+   https://github.com/0x4m4/hexstrike-ai
+   AI Workflow, DevTools: Python project with 654 stars today; score 74.0/100.
+2. antirez/ds4 - 68.7/100
+   https://github.com/antirez/ds4
+   AI Workflow, Try Today: C project with 75 stars today; score 68.7/100.
+3. HKUDS/Vibe-Trading - 67.9/100
+   https://github.com/HKUDS/Vibe-Trading
+   AI Workflow, DevTools: Python project with 62 stars today; score 67.9/100.
+4. google/GNM - 63.5/100
+   https://github.com/google/GNM
+   AI Workflow, Try Today: Python project with 329 stars today; score 63.5/100.
+5. seemoo-lab/openhaystack - 60.5/100
+   https://github.com/seemoo-lab/openhaystack
+   AI Workflow, DevTools: Swift project with 245 stars today; score 60.5/100.
+
+Full reviewed list
+- 0x4m4/hexstrike-ai: 74.0/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 654 stars today; score 74.0/100.
+- antirez/ds4: 68.7/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: C project with 75 stars today; score 68.7/100.
+- HKUDS/Vibe-Trading: 67.9/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 62 stars today; score 67.9/100.
+- google/GNM: 63.5/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 329 stars today; score 63.5/100.
+- seemoo-lab/openhaystack: 60.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Swift project with 245 stars today; score 60.5/100.
+- sponsors/sickn33: 51.7/100 [AI Workflow, DevTools, Watch, Hype Risk] AI Workflow, DevTools: Python project with 83 stars today; score 51.7/100.
+- immich-app/immich: 50.7/100 [Try Today] Try Today: TypeScript project with 197 stars today; score 50.7/100.
+- sponsors/HiveForensics-AI: 46.6/100 [AI Workflow, DevTools, Watch, Hype Risk] AI Workflow, DevTools: JavaScript project with 12 stars today; score 46.6/100.
+
+Generated for 2026-12-19 from GitHub Trending daily.
