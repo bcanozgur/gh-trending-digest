@@ -1,0 +1,31 @@
+GitHub Trending: AI workflow signal - 2026-12-20
+
+Today leans toward AI workflow signal; the strongest pick is openhackai/OpenHack.
+
+Top picks
+1. openhackai/OpenHack - 75.5/100
+   https://github.com/openhackai/OpenHack
+   AI Workflow, DevTools: TypeScript project with 512 stars today; score 75.5/100.
+2. ag-ui-protocol/ag-ui - 69.5/100
+   https://github.com/ag-ui-protocol/ag-ui
+   AI Workflow, DevTools: TypeScript project with 94 stars today; score 69.5/100.
+3. SnailSploit/Claude-Red - 63.9/100
+   https://github.com/SnailSploit/Claude-Red
+   AI Workflow, Try Today: Python project with 191 stars today; score 63.9/100.
+4. ZigZagBoi1/V14.00-v14.23-Research - 54.4/100
+   https://github.com/ZigZagBoi1/V14.00-v14.23-Research
+   AI Workflow, DevTools: Assembly project with 42 stars today; score 54.4/100.
+5. google-research/harness2 - 50.8/100
+   https://github.com/google-research/harness2
+   AI Workflow: Python project with 357 stars today; score 50.8/100.
+
+Full reviewed list
+- openhackai/OpenHack: 75.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 512 stars today; score 75.5/100.
+- ag-ui-protocol/ag-ui: 69.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 94 stars today; score 69.5/100.
+- SnailSploit/Claude-Red: 63.9/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 191 stars today; score 63.9/100.
+- ZigZagBoi1/V14.00-v14.23-Research: 54.4/100 [AI Workflow, DevTools, Try Today] AI Workflow, DevTools: Assembly project with 42 stars today; score 54.4/100.
+- google-research/harness2: 50.8/100 [AI Workflow] AI Workflow: Python project with 357 stars today; score 50.8/100.
+- sponsors/1jehuang: 38.5/100 [AI Workflow, DevTools, Watch, Hype Risk] AI Workflow, DevTools: Rust project with 180 stars today; score 38.5/100.
+- sponsors/debpalash: 21.3/100 [Watch, Hype Risk] Watch, Hype Risk: Python project with 656 stars today; score 21.3/100.
+
+Generated for 2026-12-20 from GitHub Trending daily.

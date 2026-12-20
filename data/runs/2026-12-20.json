@@ -1,0 +1,1114 @@
+{
+  "date": "2026-12-20",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-05-23T06:52:21Z",
+        "default_branch": "main",
+        "description": "The #1 Open Source Pentest Harness",
+        "fork": false,
+        "full_name": "openhackai/OpenHack",
+        "homepage": "https://openhack.com",
+        "latest_release": "v2.1.1",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 51,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-20T03:40:21Z",
+        "readme_excerpt": "# OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal. ![OpenHack v2 demo showing onboarding, scanning, and reviewing findings](docs/assets/openhack-v2-demo.gif) OpenHack does two things: - **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge th",
+        "topics": [
+          "agents",
+          "ai",
+          "cybersecurity",
+          "hacking",
+          "llm",
+          "pentest",
+          "sast",
+          "security"
+        ],
+        "updated_at": "2026-12-20T13:38:44Z"
+      },
+      "repo": {
+        "description": "The #1 Open Source Pentest Harness",
+        "forks": 477,
+        "full_name": "openhackai/OpenHack",
+        "language": "TypeScript",
+        "name": "OpenHack",
+        "owner": "openhackai",
+        "rank": 12,
+        "stars_today": 512,
+        "total_stars": 2440,
+        "url": "https://github.com/openhackai/OpenHack"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.16,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 75.46
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 512 stars today; score 75.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-05-07T12:49:37Z",
+        "default_branch": "main",
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "fork": false,
+        "full_name": "ag-ui-protocol/ag-ui",
+        "homepage": "https://ag-ui.com",
+        "latest_release": "release/2026-12-18",
+        "license_spdx": "MIT",
+        "open_issues": 745,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-20T07:29:59Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://docs.ag-ui.com\"><img alt=\"AG-UI\" src=\".github/readme/wordmark.svg\" width=\"320\"></a> ### The open protocol that connects any agent to any app. <a href=\"https://www.npmjs.com/package/@ag-ui/core\"><img src=\"https://img.shields.io/npm/v/%40ag-ui%2Fcore?logo=npm&logoColor=white&label=npm&color=6963ff\" alt=\"npm version\"></a> <a href=\"https://www.npmjs.com/package/@ag-ui/core\"><img src=\"https://img.shields.io/npm/dw/%40ag-ui%2Fcore?logo=npm&logoColor=white&label=do",
+        "topics": [
+          "ag-ui-protocol",
+          "agent-frontend",
+          "agent-ui",
+          "agentic-workflow",
+          "ai-agents"
+        ],
+        "updated_at": "2026-12-20T13:25:32Z"
+      },
+      "repo": {
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "forks": 2055,
+        "full_name": "ag-ui-protocol/ag-ui",
+        "language": "TypeScript",
+        "name": "ag-ui",
+        "owner": "ag-ui-protocol",
+        "rank": 4,
+        "stars_today": 94,
+        "total_stars": 23162,
+        "url": "https://github.com/ag-ui-protocol/ag-ui"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.75,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 69.55
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 94 stars today; score 69.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-04T05:52:35Z",
+        "default_branch": "main",
+        "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface \u2014 from SQLi to shellcode, EDR evasion to exploit development.",
+        "fork": false,
+        "full_name": "SnailSploit/Claude-Red",
+        "homepage": null,
+        "latest_release": "v0.3.0",
+        "license_spdx": "MIT",
+        "open_issues": 49,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-17T14:13:12Z",
+        "readme_excerpt": "![claude-red banner](/assets/banner.png) <div align=\"center\"> # claude-red **Offensive security skills for Claude \u2014 drop-in `SKILL.md` files that turn Claude into a context-aware red team operator.** [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Skills](https://img.shields.io/badge/skills-78-red.svg)](#skill-index) [![Categories](https://img.shields.io/badge/categories-23-orange.svg)](#categories) [![Stars](https://img.shields.io/github/stars/SnailSploit/claude",
+        "topics": [
+          "claude-ai",
+          "claude-pt",
+          "claude-skills",
+          "redteam",
+          "redteam-tools",
+          "skills"
+        ],
+        "updated_at": "2026-12-20T13:34:13Z"
+      },
+      "repo": {
+        "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface \u2014 from SQLi to shellcode, EDR evasion to exploit development.",
+        "forks": 1831,
+        "full_name": "SnailSploit/Claude-Red",
+        "language": "Python",
+        "name": "Claude-Red",
+        "owner": "SnailSploit",
+        "rank": 9,
+        "stars_today": 191,
+        "total_stars": 12758,
+        "url": "https://github.com/SnailSploit/Claude-Red"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.62,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 63.87
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 191 stars today; score 63.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-16T00:46:59Z",
+        "default_branch": "master",
+        "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+        "fork": false,
+        "full_name": "ZigZagBoi1/V14.00-v14.23-Research",
+        "homepage": "http://paypal.me/salwanstudios",
+        "latest_release": "marhen-v0.1",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 10,
+        "primary_language": "Assembly",
+        "pushed_at": "2026-12-19T17:09:37Z",
+        "readme_excerpt": "<div align=\"center\"> # PS5 Firmware 14.00 to 14.23 Jailbreak Research **Open, evidence-graded research toward a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.23.** WebKit userland exploitation, kernel attack-surface analysis, and a reproducible probe-and-evidence workflow. [![Firmware](https://img.shields.io/badge/firmware-14.00--14.23-00439C)](findings/state/STATE.md) [![Milestone](https://img.shields.io/badge/milestone-100%25-brightgreen)](findings/PROGRESS_AUDIT.md) [![Code exec](h",
+        "topics": [
+          "ps5",
+          "ps5-homebrew",
+          "ps5-jailbreak",
+          "ps5-tools"
+        ],
+        "updated_at": "2026-12-20T13:39:12Z"
+      },
+      "repo": {
+        "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+        "forks": 172,
+        "full_name": "ZigZagBoi1/V14.00-v14.23-Research",
+        "language": "Assembly",
+        "name": "V14.00-v14.23-Research",
+        "owner": "ZigZagBoi1",
+        "rank": 13,
+        "stars_today": 42,
+        "total_stars": 852,
+        "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.13,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.2,
+        "total": 54.38
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today"
+      ],
+      "verdict": "AI Workflow, DevTools: Assembly project with 42 stars today; score 54.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-06T21:48:11Z",
+        "default_branch": "main",
+        "description": null,
+        "fork": false,
+        "full_name": "google-research/harness2",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 224,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-02T02:17:27Z",
+        "readme_excerpt": "<h3 align=\"center\"> <img src=\"assets/Harness2-wordmark.png\" alt=\"Harness\u00b2\" width=\"360\"><br> Recursive Agent Harnessing for an Open World </h3> <p align=\"center\"> <a href=\"https://arxiv.org/pdf/2610.14224\"><img src=\"https://img.shields.io/badge/Paper-arXiv-EA4335?logo=arxiv&logoColor=white\" alt=\"Paper\"></a> <a href=\"https://harness2.github.io\"><img src=\"https://img.shields.io/badge/Website-harness2.github.io-4285F4?logo=googlechrome&logoColor=white\" alt=\"Website\"></a> <a href=\"docs/BENCHMARKS.md\"",
+        "topics": [],
+        "updated_at": "2026-12-20T13:39:00Z"
+      },
+      "repo": {
+        "description": "",
+        "forks": 3055,
+        "full_name": "google-research/harness2",
+        "language": "Python",
+        "name": "harness2",
+        "owner": "google-research",
+        "rank": 8,
+        "stars_today": 357,
+        "total_stars": 30596,
+        "url": "https://github.com/google-research/harness2"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 4.9,
+        "momentum": 4.78,
+        "novelty": 8.0,
+        "practical_usefulness": 5.95,
+        "production_readiness": 4.55,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 50.83
+      },
+      "tags": [
+        "AI Workflow"
+      ],
+      "verdict": "AI Workflow: Python project with 357 stars today; score 50.8/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/1jehuang",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "forks": 2707,
+        "full_name": "sponsors/1jehuang",
+        "language": "Rust",
+        "name": "1jehuang",
+        "owner": "sponsors",
+        "rank": 5,
+        "stars_today": 180,
+        "total_stars": 22870,
+        "url": "https://github.com/sponsors/1jehuang"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.13,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 38.48
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 180 stars today; score 38.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/debpalash",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "forks": 14764,
+        "full_name": "sponsors/debpalash",
+        "language": "Python",
+        "name": "debpalash",
+        "owner": "sponsors",
+        "rank": 14,
+        "stars_today": 656,
+        "total_stars": 130812,
+        "url": "https://github.com/sponsors/debpalash"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.76,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 2.35,
+        "technical_quality": 3.5,
+        "total": 21.31
+      },
+      "tags": [
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "Watch, Hype Risk: Python project with 656 stars today; score 21.3/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-05-23T06:52:21Z",
+        "default_branch": "main",
+        "description": "The #1 Open Source Pentest Harness",
+        "fork": false,
+        "full_name": "openhackai/OpenHack",
+        "homepage": "https://openhack.com",
+        "latest_release": "v2.1.1",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 51,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-20T03:40:21Z",
+        "readme_excerpt": "# OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal. ![OpenHack v2 demo showing onboarding, scanning, and reviewing findings](docs/assets/openhack-v2-demo.gif) OpenHack does two things: - **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge th",
+        "topics": [
+          "agents",
+          "ai",
+          "cybersecurity",
+          "hacking",
+          "llm",
+          "pentest",
+          "sast",
+          "security"
+        ],
+        "updated_at": "2026-12-20T13:38:44Z"
+      },
+      "repo": {
+        "description": "The #1 Open Source Pentest Harness",
+        "forks": 477,
+        "full_name": "openhackai/OpenHack",
+        "language": "TypeScript",
+        "name": "OpenHack",
+        "owner": "openhackai",
+        "rank": 12,
+        "stars_today": 512,
+        "total_stars": 2440,
+        "url": "https://github.com/openhackai/OpenHack"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.16,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 75.46
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 512 stars today; score 75.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-05-07T12:49:37Z",
+        "default_branch": "main",
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "fork": false,
+        "full_name": "ag-ui-protocol/ag-ui",
+        "homepage": "https://ag-ui.com",
+        "latest_release": "release/2026-12-18",
+        "license_spdx": "MIT",
+        "open_issues": 745,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-20T07:29:59Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://docs.ag-ui.com\"><img alt=\"AG-UI\" src=\".github/readme/wordmark.svg\" width=\"320\"></a> ### The open protocol that connects any agent to any app. <a href=\"https://www.npmjs.com/package/@ag-ui/core\"><img src=\"https://img.shields.io/npm/v/%40ag-ui%2Fcore?logo=npm&logoColor=white&label=npm&color=6963ff\" alt=\"npm version\"></a> <a href=\"https://www.npmjs.com/package/@ag-ui/core\"><img src=\"https://img.shields.io/npm/dw/%40ag-ui%2Fcore?logo=npm&logoColor=white&label=do",
+        "topics": [
+          "ag-ui-protocol",
+          "agent-frontend",
+          "agent-ui",
+          "agentic-workflow",
+          "ai-agents"
+        ],
+        "updated_at": "2026-12-20T13:25:32Z"
+      },
+      "repo": {
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "forks": 2055,
+        "full_name": "ag-ui-protocol/ag-ui",
+        "language": "TypeScript",
+        "name": "ag-ui",
+        "owner": "ag-ui-protocol",
+        "rank": 4,
+        "stars_today": 94,
+        "total_stars": 23162,
+        "url": "https://github.com/ag-ui-protocol/ag-ui"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.75,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 69.55
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 94 stars today; score 69.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-05-06T17:17:05Z",
+        "default_branch": "main",
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "fork": false,
+        "full_name": "antirez/ds4",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 960,
+        "primary_language": "C",
+        "pushed_at": "2026-12-19T11:08:59Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"logo.svg\" alt=\"DwarfStar logo\" width=\"220\"> </p> **DwarfStar** aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for **DeepSeek V4 Flash** (including the experimental vision model), **DeepSeek V4.1 Flash** (Metal, and text inference on CUDA), **[Mistral 5 Nano and Flash](docs/MODELS.md#mistral-5)",
+        "topics": [],
+        "updated_at": "2026-12-20T13:39:15Z"
+      },
+      "repo": {
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "forks": 2453,
+        "full_name": "antirez/ds4",
+        "language": "C",
+        "name": "ds4",
+        "owner": "antirez",
+        "rank": 6,
+        "stars_today": 202,
+        "total_stars": 24960,
+        "url": "https://github.com/antirez/ds4"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.12,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.9,
+        "total": 64.67
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: C project with 202 stars today; score 64.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-23T14:54:38Z",
+        "default_branch": "main",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "fork": false,
+        "full_name": "google/GNM",
+        "homepage": "https://google.github.io/GNM/",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 52,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-20T03:10:27Z",
+        "readme_excerpt": "<h1 align=\"center\">GNM: Generative aNthropometric Model and Ecosystem</h1> <h3 align=\"center\"> [ <a href=\"https://google.github.io/GNM/\">\ud83c\udf10 Project Webpage</a> ] </h3> ![GNM Teaser Image](assets/readme/gnm_logo.png) Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/\u02c8d\u0292i\u02d0.no\u028am/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. 3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and ",
+        "topics": [
+          "3dmm",
+          "digital-human",
+          "gnm",
+          "parametric-model"
+        ],
+        "updated_at": "2026-12-20T13:38:55Z"
+      },
+      "repo": {
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "forks": 340,
+        "full_name": "google/GNM",
+        "language": "Python",
+        "name": "GNM",
+        "owner": "google",
+        "rank": 1,
+        "stars_today": 1241,
+        "total_stars": 3635,
+        "url": "https://github.com/google/GNM"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 11.22,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 4.58,
+        "technical_quality": 11.9,
+        "total": 64.13
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 1241 stars today; score 64.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-04T05:52:35Z",
+        "default_branch": "main",
+        "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface \u2014 from SQLi to shellcode, EDR evasion to exploit development.",
+        "fork": false,
+        "full_name": "SnailSploit/Claude-Red",
+        "homepage": null,
+        "latest_release": "v0.3.0",
+        "license_spdx": "MIT",
+        "open_issues": 49,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-17T14:13:12Z",
+        "readme_excerpt": "![claude-red banner](/assets/banner.png) <div align=\"center\"> # claude-red **Offensive security skills for Claude \u2014 drop-in `SKILL.md` files that turn Claude into a context-aware red team operator.** [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Skills](https://img.shields.io/badge/skills-78-red.svg)](#skill-index) [![Categories](https://img.shields.io/badge/categories-23-orange.svg)](#categories) [![Stars](https://img.shields.io/github/stars/SnailSploit/claude",
+        "topics": [
+          "claude-ai",
+          "claude-pt",
+          "claude-skills",
+          "redteam",
+          "redteam-tools",
+          "skills"
+        ],
+        "updated_at": "2026-12-20T13:34:13Z"
+      },
+      "repo": {
+        "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface \u2014 from SQLi to shellcode, EDR evasion to exploit development.",
+        "forks": 1831,
+        "full_name": "SnailSploit/Claude-Red",
+        "language": "Python",
+        "name": "Claude-Red",
+        "owner": "SnailSploit",
+        "rank": 9,
+        "stars_today": 191,
+        "total_stars": 12758,
+        "url": "https://github.com/SnailSploit/Claude-Red"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.62,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 63.87
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 191 stars today; score 63.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-16T00:46:59Z",
+        "default_branch": "master",
+        "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+        "fork": false,
+        "full_name": "ZigZagBoi1/V14.00-v14.23-Research",
+        "homepage": "http://paypal.me/salwanstudios",
+        "latest_release": "marhen-v0.1",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 10,
+        "primary_language": "Assembly",
+        "pushed_at": "2026-12-19T17:09:37Z",
+        "readme_excerpt": "<div align=\"center\"> # PS5 Firmware 14.00 to 14.23 Jailbreak Research **Open, evidence-graded research toward a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.23.** WebKit userland exploitation, kernel attack-surface analysis, and a reproducible probe-and-evidence workflow. [![Firmware](https://img.shields.io/badge/firmware-14.00--14.23-00439C)](findings/state/STATE.md) [![Milestone](https://img.shields.io/badge/milestone-100%25-brightgreen)](findings/PROGRESS_AUDIT.md) [![Code exec](h",
+        "topics": [
+          "ps5",
+          "ps5-homebrew",
+          "ps5-jailbreak",
+          "ps5-tools"
+        ],
+        "updated_at": "2026-12-20T13:39:12Z"
+      },
+      "repo": {
+        "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+        "forks": 172,
+        "full_name": "ZigZagBoi1/V14.00-v14.23-Research",
+        "language": "Assembly",
+        "name": "V14.00-v14.23-Research",
+        "owner": "ZigZagBoi1",
+        "rank": 13,
+        "stars_today": 42,
+        "total_stars": 852,
+        "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.13,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.2,
+        "total": 54.38
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today"
+      ],
+      "verdict": "AI Workflow, DevTools: Assembly project with 42 stars today; score 54.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-06T21:48:11Z",
+        "default_branch": "main",
+        "description": null,
+        "fork": false,
+        "full_name": "google-research/harness2",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 224,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-02T02:17:27Z",
+        "readme_excerpt": "<h3 align=\"center\"> <img src=\"assets/Harness2-wordmark.png\" alt=\"Harness\u00b2\" width=\"360\"><br> Recursive Agent Harnessing for an Open World </h3> <p align=\"center\"> <a href=\"https://arxiv.org/pdf/2610.14224\"><img src=\"https://img.shields.io/badge/Paper-arXiv-EA4335?logo=arxiv&logoColor=white\" alt=\"Paper\"></a> <a href=\"https://harness2.github.io\"><img src=\"https://img.shields.io/badge/Website-harness2.github.io-4285F4?logo=googlechrome&logoColor=white\" alt=\"Website\"></a> <a href=\"docs/BENCHMARKS.md\"",
+        "topics": [],
+        "updated_at": "2026-12-20T13:39:00Z"
+      },
+      "repo": {
+        "description": "",
+        "forks": 3055,
+        "full_name": "google-research/harness2",
+        "language": "Python",
+        "name": "harness2",
+        "owner": "google-research",
+        "rank": 8,
+        "stars_today": 357,
+        "total_stars": 30596,
+        "url": "https://github.com/google-research/harness2"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 4.9,
+        "momentum": 4.78,
+        "novelty": 8.0,
+        "practical_usefulness": 5.95,
+        "production_readiness": 4.55,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 50.83
+      },
+      "tags": [
+        "AI Workflow"
+      ],
+      "verdict": "AI Workflow: Python project with 357 stars today; score 50.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2022-02-03T15:56:27Z",
+        "default_branch": "main",
+        "description": "High performance self-hosted photo and video management solution.",
+        "fork": false,
+        "full_name": "immich-app/immich",
+        "homepage": "https://immich.app",
+        "latest_release": "v4.0.0",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 658,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-20T12:12:56Z",
+        "readme_excerpt": "<p align=\"center\"> <br/> <a href=\"https://opensource.org/license/agpl-v3\"><img src=\"https://img.shields.io/badge/License-AGPL_v3-blue.svg?color=3F51B5&style=for-the-badge&label=License&logoColor=000000&labelColor=ececec\" alt=\"License: AGPLv3\"></a> <a href=\"https://discord.immich.app\"> <img src=\"https://img.shields.io/discord/979116623879368755.svg?label=Discord&logo=Discord&style=for-the-badge&logoColor=000000&labelColor=ececec\" alt=\"Discord\"/> </a> <br/> <br/> </p> <p align=\"center\"> <picture> ",
+        "topics": [
+          "backup-tool",
+          "flutter",
+          "google-photos",
+          "google-photos-alternative",
+          "javascript",
+          "mobile-app",
+          "nestjs",
+          "nodejs",
+          "photo-gallery",
+          "photos",
+          "photos-management",
+          "self-hosted",
+          "svelte",
+          "sveltekit",
+          "typescript",
+          "videos"
+        ],
+        "updated_at": "2026-12-20T13:37:17Z"
+      },
+      "repo": {
+        "description": "High performance self-hosted photo and video management solution.",
+        "forks": 7971,
+        "full_name": "immich-app/immich",
+        "language": "TypeScript",
+        "name": "immich",
+        "owner": "immich-app",
+        "rank": 11,
+        "stars_today": 684,
+        "total_stars": 122654,
+        "url": "https://github.com/immich-app/immich"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 6.36,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 2.6,
+        "technical_quality": 14.0,
+        "total": 49.81
+      },
+      "tags": [
+        "Try Today"
+      ],
+      "verdict": "Try Today: TypeScript project with 684 stars today; score 49.8/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/sickn33",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "forks": 7624,
+        "full_name": "sponsors/sickn33",
+        "language": "Python",
+        "name": "sickn33",
+        "owner": "sponsors",
+        "rank": 7,
+        "stars_today": 613,
+        "total_stars": 52485,
+        "url": "https://github.com/sponsors/sickn33"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.5,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 49.15
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 613 stars today; score 49.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/HiveForensics-AI",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "forks": 297,
+        "full_name": "sponsors/HiveForensics-AI",
+        "language": "JavaScript",
+        "name": "HiveForensics-AI",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 326,
+        "total_stars": 623,
+        "url": "https://github.com/sponsors/HiveForensics-AI"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.46,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 43.61
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 326 stars today; score 43.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/1jehuang",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "forks": 2707,
+        "full_name": "sponsors/1jehuang",
+        "language": "Rust",
+        "name": "1jehuang",
+        "owner": "sponsors",
+        "rank": 5,
+        "stars_today": 180,
+        "total_stars": 22870,
+        "url": "https://github.com/sponsors/1jehuang"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.13,
+        "novelty": 8.0,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 38.48
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 180 stars today; score 38.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Leonxlnx",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "forks": 401,
+        "full_name": "sponsors/Leonxlnx",
+        "language": "TypeScript",
+        "name": "Leonxlnx",
+        "owner": "sponsors",
+        "rank": 3,
+        "stars_today": 1368,
+        "total_stars": 6131,
+        "url": "https://github.com/sponsors/Leonxlnx"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 11.71,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.78,
+        "technical_quality": 3.5,
+        "total": 37.43
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: TypeScript project with 1368 stars today; score 37.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/fastrepl",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "forks": 916,
+        "full_name": "sponsors/fastrepl",
+        "language": "Rust",
+        "name": "fastrepl",
+        "owner": "sponsors",
+        "rank": 10,
+        "stars_today": 532,
+        "total_stars": 11387,
+        "url": "https://github.com/sponsors/fastrepl"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.57,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 29.52
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 532 stars today; score 29.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/debpalash",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "forks": 14764,
+        "full_name": "sponsors/debpalash",
+        "language": "Python",
+        "name": "debpalash",
+        "owner": "sponsors",
+        "rank": 14,
+        "stars_today": 656,
+        "total_stars": 130812,
+        "url": "https://github.com/sponsors/debpalash"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.76,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 2.35,
+        "technical_quality": 3.5,
+        "total": 21.31
+      },
+      "tags": [
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "Watch, Hype Risk: Python project with 656 stars today; score 21.3/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-20",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is openhackai/OpenHack."
+}
