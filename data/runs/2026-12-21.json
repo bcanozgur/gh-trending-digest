@@ -1,0 +1,1221 @@
+{
+  "date": "2026-12-21",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-05-10T18:52:16Z",
+        "default_branch": "main",
+        "description": "the LLM vulnerability scanner",
+        "fork": false,
+        "full_name": "NVIDIA/garak",
+        "homepage": "https://discord.gg/uVch4puUCs",
+        "latest_release": "v0.18.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 726,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-17T23:44:45Z",
+        "readme_excerpt": "# garak, LLM vulnerability scanner *Generative AI Red-teaming & Assessment Kit* `garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things. `garak` works with anything from a bare model to a full application wit",
+        "topics": [
+          "ai",
+          "llm-evaluation",
+          "llm-security",
+          "security-scanners",
+          "vulnerability-assessment"
+        ],
+        "updated_at": "2026-12-21T17:04:45Z"
+      },
+      "repo": {
+        "description": "the LLM vulnerability scanner",
+        "forks": 1798,
+        "full_name": "NVIDIA/garak",
+        "language": "Python",
+        "name": "garak",
+        "owner": "NVIDIA",
+        "rank": 7,
+        "stars_today": 647,
+        "total_stars": 11567,
+        "url": "https://github.com/NVIDIA/garak"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.57,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 75.87
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 647 stars today; score 75.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-03T10:10:55Z",
+        "default_branch": "main",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "fork": false,
+        "full_name": "MengTo/Skills",
+        "homepage": "https://designcode.io",
+        "latest_release": "bw",
+        "license_spdx": "MIT",
+        "open_issues": 22,
+        "primary_language": "HTML",
+        "pushed_at": "2026-12-21T09:29:42Z",
+        "readme_excerpt": "# Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked `SKILL.md` to Codex, Claude Code or Cursor with the page or scene you want to build. At [DesignCode](https://designcode.io), I teach courses on using AI tools to build apps and games. ![Exuvia in the rain and Folvra\u2019s coin handoff above Saltmere\u2019s coastal atlas and the Cloud Pass motorbike ride](assets/landing-page-skills.gif) ## Skills from the cover | Try the page | How I made it | Open-sou",
+        "topics": [],
+        "updated_at": "2026-12-21T17:05:23Z"
+      },
+      "repo": {
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "forks": 1339,
+        "full_name": "MengTo/Skills",
+        "language": "HTML",
+        "name": "Skills",
+        "owner": "MengTo",
+        "rank": 15,
+        "stars_today": 462,
+        "total_stars": 12110,
+        "url": "https://github.com/MengTo/Skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.61,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.66
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: HTML project with 462 stars today; score 74.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-08-12T10:08:49Z",
+        "default_branch": "main",
+        "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+        "fork": false,
+        "full_name": "scenario-labs/skills",
+        "homepage": "https://www.skills.sh/scenario-labs/skills",
+        "latest_release": "skills-v0.64.0",
+        "license_spdx": "MIT",
+        "open_issues": 59,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-20T18:02:05Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://scenario.com\" target=\"_blank\" rel=\"noopener noreferrer\"> <img src=\"./resources/scenario-logo.png\" height=\"84\" alt=\"Scenario\" /> </a> <br /> </p> <div align=\"center\"> <h1> Scenario Agent Skills </h1> <a href=\"https://skills.sh/scenario-labs/skills\"> <img alt=\"skills.sh\" src=\"https://skills.sh/b/scenario-labs/skills\" /> </a> <a href=\"https://github.com/scenario-labs/skills/releases\"> <img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/scenario",
+        "topics": [
+          "3d-models",
+          "agent-skills",
+          "ai-agents",
+          "ai-art",
+          "blender",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "game-assets",
+          "game-development",
+          "generative-ai",
+          "image-generation",
+          "maya",
+          "mcp",
+          "model-context-protocol",
+          "skills-sh",
+          "unity",
+          "unreal-engine",
+          "video-generation",
+          "zbrush"
+        ],
+        "updated_at": "2026-12-21T17:04:53Z"
+      },
+      "repo": {
+        "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+        "forks": 539,
+        "full_name": "scenario-labs/skills",
+        "language": "Python",
+        "name": "skills",
+        "owner": "scenario-labs",
+        "rank": 8,
+        "stars_today": 102,
+        "total_stars": 5509,
+        "url": "https://github.com/scenario-labs/skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.04,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.09
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 102 stars today; score 74.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-02-27T13:36:53Z",
+        "default_branch": "vnext",
+        "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+        "fork": false,
+        "full_name": "deepseek-ai/3FS",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 225,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-21T10:01:44Z",
+        "readme_excerpt": "# Fire-Flyer File System (3FS) [![License](https://img.shields.io/badge/LICENSE-MIT-blue.svg)](LICENSE) [![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](docs/3fs_paper.pdf) > [!NOTE] > Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **[KVCache client](src/client/kvcache/lib/README.md)**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File Sys",
+        "topics": [
+          "ai-infra",
+          "distributed-file-system",
+          "erasure-coding",
+          "kvcache",
+          "rdma"
+        ],
+        "updated_at": "2026-12-21T17:04:04Z"
+      },
+      "repo": {
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "forks": 1258,
+        "full_name": "deepseek-ai/3FS",
+        "language": "C++",
+        "name": "3FS",
+        "owner": "deepseek-ai",
+        "rank": 13,
+        "stars_today": 482,
+        "total_stars": 11466,
+        "url": "https://github.com/deepseek-ai/3FS"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.98,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 4.55,
+        "strategic_relevance": 5.53,
+        "technical_quality": 11.9,
+        "total": 68.08
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: C++ project with 482 stars today; score 68.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-09-14T23:30:01Z",
+        "default_branch": "main",
+        "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+        "fork": false,
+        "full_name": "HuskerMinion/techo5",
+        "homepage": null,
+        "latest_release": "v1.6.85",
+        "license_spdx": "MIT",
+        "open_issues": 40,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-21T17:01:29Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"logo/TECHO5_logo.png\" alt=\"TECHO5\" width=\"220\"> </p> <h3 align=\"center\">Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud.</h3> <p align=\"center\"> <a href=\"https://github.com/HuskerMinion/techo5/releases/latest\"><img src=\"https://img.shields.io/github/v/release/HuskerMinion/techo5?label=release&color=e9a23b\" alt=\"Latest release\"></a> <img src=\"https://img.shields.io/badge/Linux-Alpine-0D597F?logo=alpinelinux&logoColor=white\" alt=\"Alpine Linu",
+        "topics": [
+          "alexa-alternative",
+          "alpine-linux",
+          "checkers",
+          "cronos",
+          "echo-show",
+          "echo-show-5",
+          "esphome",
+          "firmware",
+          "home-assistant",
+          "linux",
+          "local-first",
+          "microwakeword",
+          "mt8163",
+          "ota-updates",
+          "privacy",
+          "voice-assistant",
+          "wake-word"
+        ],
+        "updated_at": "2026-12-21T17:02:54Z"
+      },
+      "repo": {
+        "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+        "forks": 220,
+        "full_name": "HuskerMinion/techo5",
+        "language": "Go",
+        "name": "techo5",
+        "owner": "HuskerMinion",
+        "rank": 11,
+        "stars_today": 158,
+        "total_stars": 1614,
+        "url": "https://github.com/HuskerMinion/techo5"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.85,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 58.6
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Go project with 158 stars today; score 58.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/affaan-m",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "forks": 47656,
+        "full_name": "sponsors/affaan-m",
+        "language": "JavaScript",
+        "name": "affaan-m",
+        "owner": "sponsors",
+        "rank": 9,
+        "stars_today": 630,
+        "total_stars": 326135,
+        "url": "https://github.com/sponsors/affaan-m"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.21,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 43.36
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: JavaScript project with 630 stars today; score 43.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/ZhuLinsen",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "forks": 60292,
+        "full_name": "sponsors/ZhuLinsen",
+        "language": "Python",
+        "name": "ZhuLinsen",
+        "owner": "sponsors",
+        "rank": 14,
+        "stars_today": 110,
+        "total_stars": 77999,
+        "url": "https://github.com/sponsors/ZhuLinsen"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.21,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 31.36
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 110 stars today; score 31.4/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-05-10T18:52:16Z",
+        "default_branch": "main",
+        "description": "the LLM vulnerability scanner",
+        "fork": false,
+        "full_name": "NVIDIA/garak",
+        "homepage": "https://discord.gg/uVch4puUCs",
+        "latest_release": "v0.18.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 726,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-17T23:44:45Z",
+        "readme_excerpt": "# garak, LLM vulnerability scanner *Generative AI Red-teaming & Assessment Kit* `garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things. `garak` works with anything from a bare model to a full application wit",
+        "topics": [
+          "ai",
+          "llm-evaluation",
+          "llm-security",
+          "security-scanners",
+          "vulnerability-assessment"
+        ],
+        "updated_at": "2026-12-21T17:04:45Z"
+      },
+      "repo": {
+        "description": "the LLM vulnerability scanner",
+        "forks": 1798,
+        "full_name": "NVIDIA/garak",
+        "language": "Python",
+        "name": "garak",
+        "owner": "NVIDIA",
+        "rank": 7,
+        "stars_today": 647,
+        "total_stars": 11567,
+        "url": "https://github.com/NVIDIA/garak"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.57,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 75.87
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 647 stars today; score 75.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-03T10:10:55Z",
+        "default_branch": "main",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "fork": false,
+        "full_name": "MengTo/Skills",
+        "homepage": "https://designcode.io",
+        "latest_release": "bw",
+        "license_spdx": "MIT",
+        "open_issues": 22,
+        "primary_language": "HTML",
+        "pushed_at": "2026-12-21T09:29:42Z",
+        "readme_excerpt": "# Agent Skills These are the skills I open sourced from my landing pages, games and films. Give a linked `SKILL.md` to Codex, Claude Code or Cursor with the page or scene you want to build. At [DesignCode](https://designcode.io), I teach courses on using AI tools to build apps and games. ![Exuvia in the rain and Folvra\u2019s coin handoff above Saltmere\u2019s coastal atlas and the Cloud Pass motorbike ride](assets/landing-page-skills.gif) ## Skills from the cover | Try the page | How I made it | Open-sou",
+        "topics": [],
+        "updated_at": "2026-12-21T17:05:23Z"
+      },
+      "repo": {
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "forks": 1339,
+        "full_name": "MengTo/Skills",
+        "language": "HTML",
+        "name": "Skills",
+        "owner": "MengTo",
+        "rank": 15,
+        "stars_today": 462,
+        "total_stars": 12110,
+        "url": "https://github.com/MengTo/Skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.61,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.66
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: HTML project with 462 stars today; score 74.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-08-12T10:08:49Z",
+        "default_branch": "main",
+        "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+        "fork": false,
+        "full_name": "scenario-labs/skills",
+        "homepage": "https://www.skills.sh/scenario-labs/skills",
+        "latest_release": "skills-v0.64.0",
+        "license_spdx": "MIT",
+        "open_issues": 59,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-20T18:02:05Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://scenario.com\" target=\"_blank\" rel=\"noopener noreferrer\"> <img src=\"./resources/scenario-logo.png\" height=\"84\" alt=\"Scenario\" /> </a> <br /> </p> <div align=\"center\"> <h1> Scenario Agent Skills </h1> <a href=\"https://skills.sh/scenario-labs/skills\"> <img alt=\"skills.sh\" src=\"https://skills.sh/b/scenario-labs/skills\" /> </a> <a href=\"https://github.com/scenario-labs/skills/releases\"> <img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/scenario",
+        "topics": [
+          "3d-models",
+          "agent-skills",
+          "ai-agents",
+          "ai-art",
+          "blender",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "game-assets",
+          "game-development",
+          "generative-ai",
+          "image-generation",
+          "maya",
+          "mcp",
+          "model-context-protocol",
+          "skills-sh",
+          "unity",
+          "unreal-engine",
+          "video-generation",
+          "zbrush"
+        ],
+        "updated_at": "2026-12-21T17:04:53Z"
+      },
+      "repo": {
+        "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+        "forks": 539,
+        "full_name": "scenario-labs/skills",
+        "language": "Python",
+        "name": "skills",
+        "owner": "scenario-labs",
+        "rank": 8,
+        "stars_today": 102,
+        "total_stars": 5509,
+        "url": "https://github.com/scenario-labs/skills"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.04,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.09
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 102 stars today; score 74.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-05-23T06:52:21Z",
+        "default_branch": "main",
+        "description": "The #1 Open Source Pentest Harness",
+        "fork": false,
+        "full_name": "openhackai/OpenHack",
+        "homepage": "https://openhack.com",
+        "latest_release": "v2.1.1",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 66,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-21T13:11:00Z",
+        "readme_excerpt": "# OpenHack <p align=\"center\"> <a href=\"https://www.star-history.com/openhackai/openhack\"> <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /><img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /></picture> <picture><source me",
+        "topics": [
+          "agents",
+          "ai",
+          "cybersecurity",
+          "hacking",
+          "llm",
+          "pentest",
+          "sast",
+          "security"
+        ],
+        "updated_at": "2026-12-21T17:05:32Z"
+      },
+      "repo": {
+        "description": "The #1 Open Source Pentest Harness",
+        "forks": 635,
+        "full_name": "openhackai/OpenHack",
+        "language": "TypeScript",
+        "name": "OpenHack",
+        "owner": "openhackai",
+        "rank": 3,
+        "stars_today": 1189,
+        "total_stars": 3782,
+        "url": "https://github.com/openhackai/OpenHack"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 8.52,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 73.62
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 1189 stars today; score 73.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-02-27T13:36:53Z",
+        "default_branch": "vnext",
+        "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+        "fork": false,
+        "full_name": "deepseek-ai/3FS",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 225,
+        "primary_language": "C++",
+        "pushed_at": "2026-12-21T10:01:44Z",
+        "readme_excerpt": "# Fire-Flyer File System (3FS) [![License](https://img.shields.io/badge/LICENSE-MIT-blue.svg)](LICENSE) [![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](docs/3fs_paper.pdf) > [!NOTE] > Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **[KVCache client](src/client/kvcache/lib/README.md)**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API. The Fire-Flyer File Sys",
+        "topics": [
+          "ai-infra",
+          "distributed-file-system",
+          "erasure-coding",
+          "kvcache",
+          "rdma"
+        ],
+        "updated_at": "2026-12-21T17:04:04Z"
+      },
+      "repo": {
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "forks": 1258,
+        "full_name": "deepseek-ai/3FS",
+        "language": "C++",
+        "name": "3FS",
+        "owner": "deepseek-ai",
+        "rank": 13,
+        "stars_today": 482,
+        "total_stars": 11466,
+        "url": "https://github.com/deepseek-ai/3FS"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.98,
+        "novelty": 8.0,
+        "practical_usefulness": 12.2,
+        "production_readiness": 4.55,
+        "strategic_relevance": 5.53,
+        "technical_quality": 11.9,
+        "total": 68.08
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: C++ project with 482 stars today; score 68.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-01T09:52:20Z",
+        "default_branch": "main",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "fork": false,
+        "full_name": "HKUDS/Vibe-Trading",
+        "homepage": "https://vibetrading.wiki/",
+        "latest_release": "v0.1.21",
+        "license_spdx": "MIT",
+        "open_issues": 68,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-21T12:13:45Z",
+        "readme_excerpt": "<p align=\"center\"> <b>English</b> | <a href=\"README_zh.md\">\u4e2d\u6587</a> | <a href=\"README_ja.md\">\u65e5\u672c\u8a9e</a> | <a href=\"README_ko.md\">\ud55c\uad6d\uc5b4</a> | <a href=\"README_ar.md\">\u0627\u0644\u0639\u0631\u0628\u064a\u0629</a> | <a href=\"README_es.md\">Espa\u00f1ol</a> | <a href=\"README_id.md\">Bahasa Indonesia</a> </p> <p align=\"center\"> <img src=\"assets/icon.png\" width=\"120\" alt=\"Vibe-Trading Logo\"/> </p> <h1 align=\"center\">Vibe-Trading: Your Personal Trading Agent</h1> <p align=\"center\"> <b>One Command to Empower Your Agent with Comprehensive Trading Capab",
+        "topics": [
+          "ai-agent",
+          "algorithmic-trading",
+          "backtesting",
+          "fintech",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "python",
+          "quantitative-finance",
+          "trading"
+        ],
+        "updated_at": "2026-12-21T17:04:39Z"
+      },
+      "repo": {
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "forks": 6681,
+        "full_name": "HKUDS/Vibe-Trading",
+        "language": "Python",
+        "name": "Vibe-Trading",
+        "owner": "HKUDS",
+        "rank": 6,
+        "stars_today": 302,
+        "total_stars": 41485,
+        "url": "https://github.com/HKUDS/Vibe-Trading"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.2,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 64.8
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 302 stars today; score 64.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-03-23T14:54:38Z",
+        "default_branch": "main",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "fork": false,
+        "full_name": "google/GNM",
+        "homepage": "https://google.github.io/GNM/",
+        "latest_release": null,
+        "license_spdx": "Apache-2.0",
+        "open_issues": 67,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-21T16:13:27Z",
+        "readme_excerpt": "<h1 align=\"center\">GNM: Generative aNthropometric Model and Ecosystem</h1> <h3 align=\"center\"> [ <a href=\"https://google.github.io/GNM/\">\ud83c\udf10 Project Webpage</a> ] </h3> ![GNM Teaser Image](assets/readme/gnm_logo.png) Welcome to the **GNM Ecosystem** repository. GNM - pronounced as genome (/\u02c8d\u0292i\u02d0.no\u028am/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model. 3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and ",
+        "topics": [
+          "3dmm",
+          "digital-human",
+          "gnm",
+          "parametric-model"
+        ],
+        "updated_at": "2026-12-21T17:05:45Z"
+      },
+      "repo": {
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "forks": 545,
+        "full_name": "google/GNM",
+        "language": "Python",
+        "name": "GNM",
+        "owner": "google",
+        "rank": 2,
+        "stars_today": 1826,
+        "total_stars": 6124,
+        "url": "https://github.com/google/GNM"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 11.45,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 4.67,
+        "technical_quality": 11.9,
+        "total": 64.45
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 1826 stars today; score 64.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-09-14T23:30:01Z",
+        "default_branch": "main",
+        "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+        "fork": false,
+        "full_name": "HuskerMinion/techo5",
+        "homepage": null,
+        "latest_release": "v1.6.85",
+        "license_spdx": "MIT",
+        "open_issues": 40,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-21T17:01:29Z",
+        "readme_excerpt": "<p align=\"center\"> <img src=\"logo/TECHO5_logo.png\" alt=\"TECHO5\" width=\"220\"> </p> <h3 align=\"center\">Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud.</h3> <p align=\"center\"> <a href=\"https://github.com/HuskerMinion/techo5/releases/latest\"><img src=\"https://img.shields.io/github/v/release/HuskerMinion/techo5?label=release&color=e9a23b\" alt=\"Latest release\"></a> <img src=\"https://img.shields.io/badge/Linux-Alpine-0D597F?logo=alpinelinux&logoColor=white\" alt=\"Alpine Linu",
+        "topics": [
+          "alexa-alternative",
+          "alpine-linux",
+          "checkers",
+          "cronos",
+          "echo-show",
+          "echo-show-5",
+          "esphome",
+          "firmware",
+          "home-assistant",
+          "linux",
+          "local-first",
+          "microwakeword",
+          "mt8163",
+          "ota-updates",
+          "privacy",
+          "voice-assistant",
+          "wake-word"
+        ],
+        "updated_at": "2026-12-21T17:02:54Z"
+      },
+      "repo": {
+        "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+        "forks": 220,
+        "full_name": "HuskerMinion/techo5",
+        "language": "Go",
+        "name": "techo5",
+        "owner": "HuskerMinion",
+        "rank": 11,
+        "stars_today": 158,
+        "total_stars": 1614,
+        "url": "https://github.com/HuskerMinion/techo5"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.85,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 58.6
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Go project with 158 stars today; score 58.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/affaan-m",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "forks": 47656,
+        "full_name": "sponsors/affaan-m",
+        "language": "JavaScript",
+        "name": "affaan-m",
+        "owner": "sponsors",
+        "rank": 9,
+        "stars_today": 630,
+        "total_stars": 326135,
+        "url": "https://github.com/sponsors/affaan-m"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 5.21,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 43.36
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: JavaScript project with 630 stars today; score 43.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/HiveForensics-AI",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "forks": 355,
+        "full_name": "sponsors/HiveForensics-AI",
+        "language": "JavaScript",
+        "name": "HiveForensics-AI",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 471,
+        "total_stars": 1111,
+        "url": "https://github.com/sponsors/HiveForensics-AI"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.08,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 42.23
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: JavaScript project with 471 stars today; score 42.2/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/Leonxlnx",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "forks": 538,
+        "full_name": "sponsors/Leonxlnx",
+        "language": "TypeScript",
+        "name": "Leonxlnx",
+        "owner": "sponsors",
+        "rank": 1,
+        "stars_today": 1919,
+        "total_stars": 8363,
+        "url": "https://github.com/sponsors/Leonxlnx"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 12.0,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.9,
+        "technical_quality": 3.5,
+        "total": 37.84
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: TypeScript project with 1919 stars today; score 37.8/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/1jehuang",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "forks": 2750,
+        "full_name": "sponsors/1jehuang",
+        "language": "Rust",
+        "name": "1jehuang",
+        "owner": "sponsors",
+        "rank": 10,
+        "stars_today": 454,
+        "total_stars": 23356,
+        "url": "https://github.com/sponsors/1jehuang"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.29,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 33.44
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 454 stars today; score 33.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/ZhuLinsen",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "forks": 60292,
+        "full_name": "sponsors/ZhuLinsen",
+        "language": "Python",
+        "name": "ZhuLinsen",
+        "owner": "sponsors",
+        "rank": 14,
+        "stars_today": 110,
+        "total_stars": 77999,
+        "url": "https://github.com/sponsors/ZhuLinsen"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.21,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 31.36
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 110 stars today; score 31.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/fastrepl",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "forks": 959,
+        "full_name": "sponsors/fastrepl",
+        "language": "Rust",
+        "name": "fastrepl",
+        "owner": "sponsors",
+        "rank": 5,
+        "stars_today": 791,
+        "total_stars": 12326,
+        "url": "https://github.com/sponsors/fastrepl"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.49,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 30.44
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 791 stars today; score 30.4/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/debpalash",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "forks": 14933,
+        "full_name": "sponsors/debpalash",
+        "language": "Python",
+        "name": "debpalash",
+        "owner": "sponsors",
+        "rank": 4,
+        "stars_today": 1738,
+        "total_stars": 132756,
+        "url": "https://github.com/sponsors/debpalash"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 10.78,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.4,
+        "technical_quality": 3.5,
+        "total": 28.38
+      },
+      "tags": [
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "Watch, Hype Risk: Python project with 1738 stars today; score 28.4/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-21",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is NVIDIA/garak."
+}

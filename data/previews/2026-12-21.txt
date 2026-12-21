@@ -1,0 +1,31 @@
+GitHub Trending: AI workflow signal - 2026-12-21
+
+Today leans toward AI workflow signal; the strongest pick is NVIDIA/garak.
+
+Top picks
+1. NVIDIA/garak - 75.9/100
+   https://github.com/NVIDIA/garak
+   AI Workflow, DevTools: Python project with 647 stars today; score 75.9/100.
+2. MengTo/Skills - 74.7/100
+   https://github.com/MengTo/Skills
+   AI Workflow, Try Today: HTML project with 462 stars today; score 74.7/100.
+3. scenario-labs/skills - 74.1/100
+   https://github.com/scenario-labs/skills
+   AI Workflow, Try Today: Python project with 102 stars today; score 74.1/100.
+4. deepseek-ai/3FS - 68.1/100
+   https://github.com/deepseek-ai/3FS
+   AI Workflow, DevTools: C++ project with 482 stars today; score 68.1/100.
+5. HuskerMinion/techo5 - 58.6/100
+   https://github.com/HuskerMinion/techo5
+   AI Workflow, Try Today: Go project with 158 stars today; score 58.6/100.
+
+Full reviewed list
+- NVIDIA/garak: 75.9/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 647 stars today; score 75.9/100.
+- MengTo/Skills: 74.7/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: HTML project with 462 stars today; score 74.7/100.
+- scenario-labs/skills: 74.1/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 102 stars today; score 74.1/100.
+- deepseek-ai/3FS: 68.1/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: C++ project with 482 stars today; score 68.1/100.
+- HuskerMinion/techo5: 58.6/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Go project with 158 stars today; score 58.6/100.
+- sponsors/affaan-m: 43.4/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: JavaScript project with 630 stars today; score 43.4/100.
+- sponsors/ZhuLinsen: 31.4/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Python project with 110 stars today; score 31.4/100.
+
+Generated for 2026-12-21 from GitHub Trending daily.
