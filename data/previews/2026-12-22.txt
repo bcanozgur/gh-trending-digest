@@ -1,0 +1,34 @@
+GitHub Trending: AI workflow signal - 2026-12-22
+
+Today leans toward AI workflow signal; the strongest pick is NVIDIA/NOCA.
+
+Top picks
+1. NVIDIA/NOCA - 84.2/100
+   https://github.com/NVIDIA/NOCA
+   AI Workflow, DevTools: Python project with 2494 stars today; score 84.2/100.
+2. alibaba/open-code-review - 73.5/100
+   https://github.com/alibaba/open-code-review
+   AI Workflow, DevTools: Go project with 55 stars today; score 73.5/100.
+3. kalil0321/reverse-api-engineer - 73.4/100
+   https://github.com/kalil0321/reverse-api-engineer
+   AI Workflow, DevTools: Python project with 457 stars today; score 73.4/100.
+4. nextlevelbuilder/ui-ux-pro-max-skill - 73.3/100
+   https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+   AI Workflow, Try Today: Python project with 415 stars today; score 73.3/100.
+5. earendil-works/pi - 69.9/100
+   https://github.com/earendil-works/pi
+   AI Workflow, DevTools: TypeScript project with 310 stars today; score 69.9/100.
+
+Full reviewed list
+- NVIDIA/NOCA: 84.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 2494 stars today; score 84.2/100.
+- alibaba/open-code-review: 73.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Go project with 55 stars today; score 73.5/100.
+- kalil0321/reverse-api-engineer: 73.4/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 457 stars today; score 73.4/100.
+- nextlevelbuilder/ui-ux-pro-max-skill: 73.3/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 415 stars today; score 73.3/100.
+- earendil-works/pi: 69.9/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 310 stars today; score 69.9/100.
+- google/skills: 67.4/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 109 stars today; score 67.4/100.
+- Jakubantalik/transitions.dev: 52.4/100 [AI Workflow, DevTools] AI Workflow, DevTools: HTML project with 110 stars today; score 52.4/100.
+- sponsors/hacksider: 28.7/100 [DevTools, Watch, Hype Risk] DevTools, Watch: Python project with 412 stars today; score 28.7/100.
+- sponsors/twbs: 28.4/100 [DevTools, Watch, Hype Risk] DevTools, Watch: JavaScript project with 16 stars today; score 28.4/100.
+- sponsors/vitejs: 20.0/100 [Watch, Hype Risk] Watch, Hype Risk: TypeScript project with 32 stars today; score 20.0/100.
+
+Generated for 2026-12-22 from GitHub Trending daily.
