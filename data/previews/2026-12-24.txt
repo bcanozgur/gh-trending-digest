@@ -1,0 +1,34 @@
+GitHub Trending: AI workflow signal - 2026-12-24
+
+Today leans toward AI workflow signal; the strongest pick is stablyai/orca.
+
+Top picks
+1. stablyai/orca - 82.3/100
+   https://github.com/stablyai/orca
+   AI Workflow, DevTools: TypeScript project with 3007 stars today; score 82.3/100.
+2. pingdotgg/t3code - 75.7/100
+   https://github.com/pingdotgg/t3code
+   AI Workflow, Try Today: TypeScript project with 1050 stars today; score 75.7/100.
+3. anthropics/sandbox-runtime - 72.0/100
+   https://github.com/anthropics/sandbox-runtime
+   AI Workflow, Try Today: TypeScript project with 429 stars today; score 72.0/100.
+4. anthropics/skills - 67.1/100
+   https://github.com/anthropics/skills
+   AI Workflow, Deep Dive: Python project with 417 stars today; score 67.1/100.
+5. google-gemini/demolab - 66.2/100
+   https://github.com/google-gemini/demolab
+   AI Workflow, DevTools: JavaScript project with 550 stars today; score 66.2/100.
+
+Full reviewed list
+- stablyai/orca: 82.3/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 3007 stars today; score 82.3/100.
+- pingdotgg/t3code: 75.7/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: TypeScript project with 1050 stars today; score 75.7/100.
+- anthropics/sandbox-runtime: 72.0/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: TypeScript project with 429 stars today; score 72.0/100.
+- anthropics/skills: 67.1/100 [AI Workflow, Deep Dive] AI Workflow, Deep Dive: Python project with 417 stars today; score 67.1/100.
+- google-gemini/demolab: 66.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: JavaScript project with 550 stars today; score 66.2/100.
+- Thysrael/Horizon: 63.6/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 360 stars today; score 63.6/100.
+- sponsors/BerriAI: 53.8/100 [AI Workflow, DevTools, Watch, Hype Risk] AI Workflow, DevTools: Python project with 80 stars today; score 53.8/100.
+- x119/OpenIHU: 51.1/100 [AI Workflow] AI Workflow: Python project with 37 stars today; score 51.1/100.
+- sponsors/pydantic: 30.9/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Rust project with 124 stars today; score 30.9/100.
+- sponsors/f: 22.6/100 [Watch, Hype Risk] Watch, Hype Risk: MDX project with 146 stars today; score 22.6/100.
+
+Generated for 2026-12-24 from GitHub Trending daily.
