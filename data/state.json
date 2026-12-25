@@ -1,6 +1,15 @@
 {
-  "last_run": "2026-12-24",
+  "last_run": "2026-12-25",
   "repos": {
+    "0x0funky/agent-sprite-forge": {
+      "first_seen": "2026-12-25",
+      "last_rank": 13,
+      "last_score": 71.57,
+      "last_seen": "2026-12-25",
+      "last_sent": "2026-12-25",
+      "last_stars_today": 127,
+      "last_total_stars": 7253
+    },
     "0x4m4/hexstrike-ai": {
       "first_seen": "2026-12-19",
       "last_rank": 10,
@@ -63,6 +72,15 @@
       "last_sent": "2026-12-13",
       "last_stars_today": 223,
       "last_total_stars": 15515
+    },
+    "Gamer92000/echo-dot-assist": {
+      "first_seen": "2026-12-25",
+      "last_rank": 7,
+      "last_score": 51.83,
+      "last_seen": "2026-12-25",
+      "last_sent": "2026-12-25",
+      "last_stars_today": 308,
+      "last_total_stars": 3573
     },
     "Genymobile/scrcpy": {
       "first_seen": "2026-12-15",
@@ -300,12 +318,12 @@
     },
     "alibaba/open-code-review": {
       "first_seen": "2026-12-22",
-      "last_rank": 10,
-      "last_score": 69.38,
-      "last_seen": "2026-12-24",
+      "last_rank": 3,
+      "last_score": 70.76,
+      "last_seen": "2026-12-25",
       "last_sent": "2026-12-22",
-      "last_stars_today": 440,
-      "last_total_stars": 60679
+      "last_stars_today": 455,
+      "last_total_stars": 61130
     },
     "andrewyng/openworker": {
       "first_seen": "2026-12-04",
@@ -361,6 +379,15 @@
       "last_stars_today": 320,
       "last_total_stars": 41001
     },
+    "armanlife/arman-vpn-client": {
+      "first_seen": "2026-12-25",
+      "last_rank": 10,
+      "last_score": 52.76,
+      "last_seen": "2026-12-25",
+      "last_sent": "2026-12-25",
+      "last_stars_today": 396,
+      "last_total_stars": 2247
+    },
     "bitcoin/bitcoin": {
       "first_seen": "2026-12-04",
       "last_rank": 3,
@@ -369,6 +396,24 @@
       "last_sent": "2026-12-04",
       "last_stars_today": 573,
       "last_total_stars": 92030
+    },
+    "ccch1mneyyy/dsh-Go": {
+      "first_seen": "2026-12-25",
+      "last_rank": 1,
+      "last_score": 83.05,
+      "last_seen": "2026-12-25",
+      "last_sent": "2026-12-25",
+      "last_stars_today": 2386,
+      "last_total_stars": 76901
+    },
+    "ccch1mneyyy/dsh-TUI": {
+      "first_seen": "2026-12-25",
+      "last_rank": 8,
+      "last_score": 66.88,
+      "last_seen": "2026-12-25",
+      "last_sent": "2026-12-25",
+      "last_stars_today": 55,
+      "last_total_stars": 9547
     },
     "cloudflare/security-audit-skill": {
       "first_seen": "2026-12-12",
@@ -490,11 +535,11 @@
     "google-gemini/demolab": {
       "first_seen": "2026-12-24",
       "last_rank": 2,
-      "last_score": 66.24,
-      "last_seen": "2026-12-24",
+      "last_score": 62.61,
+      "last_seen": "2026-12-25",
       "last_sent": "2026-12-24",
-      "last_stars_today": 550,
-      "last_total_stars": 9081
+      "last_stars_today": 882,
+      "last_total_stars": 9901
     },
     "google-gemini/gemini-skills": {
       "first_seen": "2026-12-17",
@@ -615,12 +660,12 @@
     },
     "kalil0321/reverse-api-engineer": {
       "first_seen": "2026-12-22",
-      "last_rank": 7,
-      "last_score": 68.56,
-      "last_seen": "2026-12-24",
+      "last_rank": 6,
+      "last_score": 71.69,
+      "last_seen": "2026-12-25",
       "last_sent": "2026-12-22",
-      "last_stars_today": 851,
-      "last_total_stars": 9487
+      "last_stars_today": 1522,
+      "last_total_stars": 10970
     },
     "koala73/worldmonitor": {
       "first_seen": "2026-12-11",
@@ -658,6 +703,15 @@
       "last_stars_today": 1741,
       "last_total_stars": 16455
     },
+    "mlflow/mlflow": {
+      "first_seen": "2026-12-25",
+      "last_rank": 4,
+      "last_score": 74.55,
+      "last_seen": "2026-12-25",
+      "last_sent": "2026-12-25",
+      "last_stars_today": 95,
+      "last_total_stars": 30170
+    },
     "mvanhorn/last30days-skill": {
       "first_seen": "2026-11-16",
       "last_rank": 10,
@@ -669,12 +723,12 @@
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "first_seen": "2026-12-22",
-      "last_rank": 1,
-      "last_score": 72.24,
-      "last_seen": "2026-12-24",
+      "last_rank": 5,
+      "last_score": 75.03,
+      "last_seen": "2026-12-25",
       "last_sent": "2026-12-22",
-      "last_stars_today": 1267,
-      "last_total_stars": 169392
+      "last_stars_today": 1963,
+      "last_total_stars": 171267
     },
     "nginx/nginx": {
       "first_seen": "2026-11-19",
@@ -742,11 +796,11 @@
     "pingdotgg/t3code": {
       "first_seen": "2026-12-24",
       "last_rank": 14,
-      "last_score": 75.71,
-      "last_seen": "2026-12-24",
+      "last_score": 72.09,
+      "last_seen": "2026-12-25",
       "last_sent": "2026-12-24",
-      "last_stars_today": 1050,
-      "last_total_stars": 110511
+      "last_stars_today": 1283,
+      "last_total_stars": 111771
     },
     "prometheus/prometheus": {
       "first_seen": "2026-12-08",
@@ -849,12 +903,12 @@
     },
     "sponsors/BerriAI": {
       "first_seen": "2026-12-24",
-      "last_rank": 11,
-      "last_score": 53.83,
-      "last_seen": "2026-12-24",
+      "last_rank": 12,
+      "last_score": 49.21,
+      "last_seen": "2026-12-25",
       "last_sent": "2026-12-24",
-      "last_stars_today": 80,
-      "last_total_stars": 65706
+      "last_stars_today": 267,
+      "last_total_stars": 65962
     },
     "sponsors/DietrichGebert": {
       "first_seen": "2026-12-12",
@@ -1118,12 +1172,12 @@
     },
     "sponsors/pydantic": {
       "first_seen": "2026-12-24",
-      "last_rank": 16,
-      "last_score": 30.94,
-      "last_seen": "2026-12-24",
+      "last_rank": 9,
+      "last_score": 27.39,
+      "last_seen": "2026-12-25",
       "last_sent": "2026-12-24",
-      "last_stars_today": 124,
-      "last_total_stars": 9775
+      "last_stars_today": 281,
+      "last_total_stars": 10079
     },
     "sponsors/rohitg00": {
       "first_seen": "2026-12-08",
@@ -1208,12 +1262,12 @@
     },
     "thesysdev/openui": {
       "first_seen": "2026-12-04",
-      "last_rank": 8,
-      "last_score": 73.52,
-      "last_seen": "2026-12-08",
-      "last_sent": "2026-12-04",
-      "last_stars_today": 1182,
-      "last_total_stars": 21400
+      "last_rank": 11,
+      "last_score": 68.32,
+      "last_seen": "2026-12-25",
+      "last_sent": "2026-12-25",
+      "last_stars_today": 301,
+      "last_total_stars": 25618
     },
     "tt-a1i/archify": {
       "first_seen": "2026-12-07",

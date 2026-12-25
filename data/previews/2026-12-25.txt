@@ -1,0 +1,31 @@
+GitHub Trending: AI workflow signal - 2026-12-25
+
+Today leans toward AI workflow signal; the strongest pick is ccch1mneyyy/dsh-Go.
+
+Top picks
+1. ccch1mneyyy/dsh-Go - 83.0/100
+   https://github.com/ccch1mneyyy/dsh-Go
+   AI Workflow, DevTools: Dart project with 2386 stars today; score 83.0/100.
+2. mlflow/mlflow - 74.5/100
+   https://github.com/mlflow/mlflow
+   AI Workflow, DevTools: Python project with 95 stars today; score 74.5/100.
+3. 0x0funky/agent-sprite-forge - 71.6/100
+   https://github.com/0x0funky/agent-sprite-forge
+   AI Workflow, DevTools: Python project with 127 stars today; score 71.6/100.
+4. thesysdev/openui - 68.3/100
+   https://github.com/thesysdev/openui
+   AI Workflow, Try Today: TypeScript project with 301 stars today; score 68.3/100.
+5. ccch1mneyyy/dsh-TUI - 66.9/100
+   https://github.com/ccch1mneyyy/dsh-TUI
+   AI Workflow, DevTools: TypeScript project with 55 stars today; score 66.9/100.
+
+Full reviewed list
+- ccch1mneyyy/dsh-Go: 83.0/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Dart project with 2386 stars today; score 83.0/100.
+- mlflow/mlflow: 74.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 95 stars today; score 74.5/100.
+- 0x0funky/agent-sprite-forge: 71.6/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 127 stars today; score 71.6/100.
+- thesysdev/openui: 68.3/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: TypeScript project with 301 stars today; score 68.3/100.
+- ccch1mneyyy/dsh-TUI: 66.9/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 55 stars today; score 66.9/100.
+- armanlife/arman-vpn-client: 52.8/100 [DevTools, Try Today] DevTools, Try Today: Go project with 396 stars today; score 52.8/100.
+- Gamer92000/echo-dot-assist: 51.8/100 [DevTools, Try Today] DevTools, Try Today: C project with 308 stars today; score 51.8/100.
+
+Generated for 2026-12-25 from GitHub Trending daily.
