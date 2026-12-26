@@ -1,0 +1,31 @@
+GitHub Trending: AI workflow signal - 2026-12-26
+
+Today leans toward AI workflow signal; the strongest pick is future-agi/future-agi.
+
+Top picks
+1. future-agi/future-agi - 79.8/100
+   https://github.com/future-agi/future-agi
+   AI Workflow, DevTools: Python project with 1180 stars today; score 79.8/100.
+2. sergebulaev/linkedin-skills - 73.4/100
+   https://github.com/sergebulaev/linkedin-skills
+   AI Workflow, DevTools: Python project with 33 stars today; score 73.4/100.
+3. opendatalab/MinerU - 67.8/100
+   https://github.com/opendatalab/MinerU
+   AI Workflow, DevTools: Python project with 51 stars today; score 67.8/100.
+4. anthropics/claude-code-action - 65.5/100
+   https://github.com/anthropics/claude-code-action
+   AI Workflow, DevTools: TypeScript project with 251 stars today; score 65.5/100.
+5. meta/astryx - 64.8/100
+   https://github.com/meta/astryx
+   AI Workflow, Try Today: TypeScript project with 271 stars today; score 64.8/100.
+
+Full reviewed list
+- future-agi/future-agi: 79.8/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 1180 stars today; score 79.8/100.
+- sergebulaev/linkedin-skills: 73.4/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 33 stars today; score 73.4/100.
+- opendatalab/MinerU: 67.8/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 51 stars today; score 67.8/100.
+- anthropics/claude-code-action: 65.5/100 [AI Workflow, DevTools, Deep Dive] AI Workflow, DevTools: TypeScript project with 251 stars today; score 65.5/100.
+- meta/astryx: 64.8/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: TypeScript project with 271 stars today; score 64.8/100.
+- RxinnotRstar/Rxinns-video-museum: 61.2/100 [AI Workflow, Deep Dive] AI Workflow, Deep Dive: JavaScript project with 1526 stars today; score 61.2/100.
+- google/or-tools: 51.5/100 [Try Today] Try Today: C++ project with 127 stars today; score 51.5/100.
+
+Generated for 2026-12-26 from GitHub Trending daily.

@@ -1,14 +1,14 @@
 {
-  "last_run": "2026-12-25",
+  "last_run": "2026-12-26",
   "repos": {
     "0x0funky/agent-sprite-forge": {
       "first_seen": "2026-12-25",
-      "last_rank": 13,
-      "last_score": 71.57,
-      "last_seen": "2026-12-25",
+      "last_rank": 2,
+      "last_score": 70.36,
+      "last_seen": "2026-12-26",
       "last_sent": "2026-12-25",
-      "last_stars_today": 127,
-      "last_total_stars": 7253
+      "last_stars_today": 519,
+      "last_total_stars": 7772
     },
     "0x4m4/hexstrike-ai": {
       "first_seen": "2026-12-19",
@@ -226,6 +226,15 @@
       "last_stars_today": 1704,
       "last_total_stars": 9882
     },
+    "RxinnotRstar/Rxinns-video-museum": {
+      "first_seen": "2026-12-26",
+      "last_rank": 13,
+      "last_score": 61.25,
+      "last_seen": "2026-12-26",
+      "last_sent": "2026-12-26",
+      "last_stars_today": 1526,
+      "last_total_stars": 6121
+    },
     "SnailSploit/Claude-Red": {
       "first_seen": "2026-12-20",
       "last_rank": 9,
@@ -246,12 +255,12 @@
     },
     "Thysrael/Horizon": {
       "first_seen": "2026-12-24",
-      "last_rank": 17,
-      "last_score": 63.6,
-      "last_seen": "2026-12-24",
+      "last_rank": 1,
+      "last_score": 66.94,
+      "last_seen": "2026-12-26",
       "last_sent": "2026-12-24",
-      "last_stars_today": 360,
-      "last_total_stars": 16638
+      "last_stars_today": 1295,
+      "last_total_stars": 18965
     },
     "Tracer-Cloud/opensre": {
       "first_seen": "2026-11-19",
@@ -318,12 +327,12 @@
     },
     "alibaba/open-code-review": {
       "first_seen": "2026-12-22",
-      "last_rank": 3,
-      "last_score": 70.76,
-      "last_seen": "2026-12-25",
+      "last_rank": 8,
+      "last_score": 70.85,
+      "last_seen": "2026-12-26",
       "last_sent": "2026-12-22",
-      "last_stars_today": 455,
-      "last_total_stars": 61130
+      "last_stars_today": 437,
+      "last_total_stars": 61601
     },
     "andrewyng/openworker": {
       "first_seen": "2026-12-04",
@@ -333,6 +342,15 @@
       "last_sent": "2026-12-04",
       "last_stars_today": 241,
       "last_total_stars": 22109
+    },
+    "anthropics/claude-code-action": {
+      "first_seen": "2026-12-26",
+      "last_rank": 6,
+      "last_score": 65.46,
+      "last_seen": "2026-12-26",
+      "last_sent": "2026-12-26",
+      "last_stars_today": 251,
+      "last_total_stars": 10883
     },
     "anthropics/sandbox-runtime": {
       "first_seen": "2026-12-24",
@@ -514,6 +532,15 @@
       "last_stars_today": 213,
       "last_total_stars": 1508
     },
+    "future-agi/future-agi": {
+      "first_seen": "2026-12-26",
+      "last_rank": 10,
+      "last_score": 79.85,
+      "last_seen": "2026-12-26",
+      "last_sent": "2026-12-26",
+      "last_stars_today": 1180,
+      "last_total_stars": 6207
+    },
     "ggml-org/llama.cpp": {
       "first_seen": "2026-11-12",
       "last_rank": 7,
@@ -534,12 +561,12 @@
     },
     "google-gemini/demolab": {
       "first_seen": "2026-12-24",
-      "last_rank": 2,
-      "last_score": 62.61,
-      "last_seen": "2026-12-25",
+      "last_rank": 9,
+      "last_score": 62.55,
+      "last_seen": "2026-12-26",
       "last_sent": "2026-12-24",
-      "last_stars_today": 882,
-      "last_total_stars": 9901
+      "last_stars_today": 736,
+      "last_total_stars": 10579
     },
     "google-gemini/gemini-skills": {
       "first_seen": "2026-12-17",
@@ -576,6 +603,15 @@
       "last_sent": "2026-12-19",
       "last_stars_today": 1059,
       "last_total_stars": 8791
+    },
+    "google/or-tools": {
+      "first_seen": "2026-12-26",
+      "last_rank": 4,
+      "last_score": 51.5,
+      "last_seen": "2026-12-26",
+      "last_sent": "2026-12-26",
+      "last_stars_today": 127,
+      "last_total_stars": 15070
     },
     "google/skills": {
       "first_seen": "2026-12-22",
@@ -660,12 +696,12 @@
     },
     "kalil0321/reverse-api-engineer": {
       "first_seen": "2026-12-22",
-      "last_rank": 6,
-      "last_score": 71.69,
-      "last_seen": "2026-12-25",
+      "last_rank": 5,
+      "last_score": 74.05,
+      "last_seen": "2026-12-26",
       "last_sent": "2026-12-22",
-      "last_stars_today": 1522,
-      "last_total_stars": 10970
+      "last_stars_today": 1377,
+      "last_total_stars": 12299
     },
     "koala73/worldmonitor": {
       "first_seen": "2026-12-11",
@@ -703,6 +739,15 @@
       "last_stars_today": 1741,
       "last_total_stars": 16455
     },
+    "meta/astryx": {
+      "first_seen": "2026-12-26",
+      "last_rank": 12,
+      "last_score": 64.81,
+      "last_seen": "2026-12-26",
+      "last_sent": "2026-12-26",
+      "last_stars_today": 271,
+      "last_total_stars": 37667
+    },
     "mlflow/mlflow": {
       "first_seen": "2026-12-25",
       "last_rank": 4,
@@ -723,12 +768,12 @@
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "first_seen": "2026-12-22",
-      "last_rank": 5,
-      "last_score": 75.03,
-      "last_seen": "2026-12-25",
+      "last_rank": 3,
+      "last_score": 75.46,
+      "last_seen": "2026-12-26",
       "last_sent": "2026-12-22",
-      "last_stars_today": 1963,
-      "last_total_stars": 171267
+      "last_stars_today": 1280,
+      "last_total_stars": 172485
     },
     "nginx/nginx": {
       "first_seen": "2026-11-19",
@@ -765,6 +810,15 @@
       "last_sent": "2026-12-15",
       "last_stars_today": 95,
       "last_total_stars": 29942
+    },
+    "opendatalab/MinerU": {
+      "first_seen": "2026-12-26",
+      "last_rank": 14,
+      "last_score": 67.76,
+      "last_seen": "2026-12-26",
+      "last_sent": "2026-12-26",
+      "last_stars_today": 51,
+      "last_total_stars": 85921
     },
     "openhackai/OpenHack": {
       "first_seen": "2026-12-20",
@@ -864,6 +918,15 @@
       "last_sent": "2026-12-19",
       "last_stars_today": 245,
       "last_total_stars": 14754
+    },
+    "sergebulaev/linkedin-skills": {
+      "first_seen": "2026-12-26",
+      "last_rank": 11,
+      "last_score": 73.39,
+      "last_seen": "2026-12-26",
+      "last_sent": "2026-12-26",
+      "last_stars_today": 33,
+      "last_total_stars": 6980
     },
     "shanraisshan/claude-code-best-practice": {
       "first_seen": "2026-12-17",
@@ -1262,12 +1325,12 @@
     },
     "thesysdev/openui": {
       "first_seen": "2026-12-04",
-      "last_rank": 11,
-      "last_score": 68.32,
-      "last_seen": "2026-12-25",
+      "last_rank": 7,
+      "last_score": 72.85,
+      "last_seen": "2026-12-26",
       "last_sent": "2026-12-25",
-      "last_stars_today": 301,
-      "last_total_stars": 25618
+      "last_stars_today": 910,
+      "last_total_stars": 26460
     },
     "tt-a1i/archify": {
       "first_seen": "2026-12-07",
