@@ -1,0 +1,30 @@
+GitHub Trending: AI workflow signal - 2026-12-27
+
+Today leans toward AI workflow signal; the strongest pick is Panniantong/Agent-Reach.
+
+Top picks
+1. Panniantong/Agent-Reach - 85.6/100
+   https://github.com/Panniantong/Agent-Reach
+   AI Workflow, DevTools: Python project with 1925 stars today; score 85.6/100.
+2. lusor-ai/lusor - 75.5/100
+   https://github.com/lusor-ai/lusor
+   AI Workflow, DevTools: TypeScript project with 46 stars today; score 75.5/100.
+3. agegr/pi-web - 73.5/100
+   https://github.com/agegr/pi-web
+   AI Workflow, Try Today: TypeScript project with 196 stars today; score 73.5/100.
+4. openai/whisper - 71.2/100
+   https://github.com/openai/whisper
+   AI Workflow, Try Today: Python project with 249 stars today; score 71.2/100.
+5. NVIDIA/warp - 63.8/100
+   https://github.com/NVIDIA/warp
+   AI Workflow, DevTools: Python project with 208 stars today; score 63.8/100.
+
+Full reviewed list
+- Panniantong/Agent-Reach: 85.6/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 1925 stars today; score 85.6/100.
+- lusor-ai/lusor: 75.5/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 46 stars today; score 75.5/100.
+- agegr/pi-web: 73.5/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: TypeScript project with 196 stars today; score 73.5/100.
+- openai/whisper: 71.2/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 249 stars today; score 71.2/100.
+- NVIDIA/warp: 63.8/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 208 stars today; score 63.8/100.
+- HeyPuter/everything: 61.7/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: JavaScript project with 1465 stars today; score 61.7/100.
+
+Generated for 2026-12-27 from GitHub Trending daily.
