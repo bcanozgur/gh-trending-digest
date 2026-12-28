@@ -1,14 +1,14 @@
 {
-  "last_run": "2026-12-27",
+  "last_run": "2026-12-28",
   "repos": {
     "0x0funky/agent-sprite-forge": {
       "first_seen": "2026-12-25",
-      "last_rank": 2,
-      "last_score": 70.87,
-      "last_seen": "2026-12-27",
+      "last_rank": 1,
+      "last_score": 73.27,
+      "last_seen": "2026-12-28",
       "last_sent": "2026-12-25",
-      "last_stars_today": 770,
-      "last_total_stars": 8632
+      "last_stars_today": 1490,
+      "last_total_stars": 10416
     },
     "0x4m4/hexstrike-ai": {
       "first_seen": "2026-12-19",
@@ -48,12 +48,12 @@
     },
     "BitterSecurity/Decepticon": {
       "first_seen": "2026-12-06",
-      "last_rank": 10,
-      "last_score": 71.3,
-      "last_seen": "2026-12-17",
-      "last_sent": "2026-12-16",
-      "last_stars_today": 1432,
-      "last_total_stars": 18717
+      "last_rank": 4,
+      "last_score": 69.6,
+      "last_seen": "2026-12-28",
+      "last_sent": "2026-12-28",
+      "last_stars_today": 1547,
+      "last_total_stars": 27504
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "first_seen": "2026-11-13",
@@ -210,12 +210,12 @@
     },
     "NVIDIA/warp": {
       "first_seen": "2026-12-27",
-      "last_rank": 12,
-      "last_score": 63.83,
-      "last_seen": "2026-12-27",
+      "last_rank": 5,
+      "last_score": 61.3,
+      "last_seen": "2026-12-28",
       "last_sent": "2026-12-27",
-      "last_stars_today": 208,
-      "last_total_stars": 7845
+      "last_stars_today": 680,
+      "last_total_stars": 8559
     },
     "NousResearch/hermes-agent": {
       "first_seen": "2026-12-11",
@@ -228,12 +228,12 @@
     },
     "Panniantong/Agent-Reach": {
       "first_seen": "2026-12-27",
-      "last_rank": 3,
-      "last_score": 85.61,
-      "last_seen": "2026-12-27",
+      "last_rank": 8,
+      "last_score": 79.69,
+      "last_seen": "2026-12-28",
       "last_sent": "2026-12-27",
-      "last_stars_today": 1925,
-      "last_total_stars": 126044
+      "last_stars_today": 2228,
+      "last_total_stars": 128328
     },
     "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
       "first_seen": "2026-12-12",
@@ -282,12 +282,12 @@
     },
     "Thysrael/Horizon": {
       "first_seen": "2026-12-24",
-      "last_rank": 1,
-      "last_score": 66.6,
-      "last_seen": "2026-12-27",
+      "last_rank": 2,
+      "last_score": 66.53,
+      "last_seen": "2026-12-28",
       "last_sent": "2026-12-24",
-      "last_stars_today": 1578,
-      "last_total_stars": 20514
+      "last_stars_today": 1851,
+      "last_total_stars": 22400
     },
     "Tracer-Cloud/opensre": {
       "first_seen": "2026-11-19",
@@ -642,12 +642,12 @@
     },
     "google/or-tools": {
       "first_seen": "2026-12-26",
-      "last_rank": 5,
-      "last_score": 49.07,
-      "last_seen": "2026-12-27",
+      "last_rank": 7,
+      "last_score": 47.91,
+      "last_seen": "2026-12-28",
       "last_sent": "2026-12-26",
-      "last_stars_today": 645,
-      "last_total_stars": 15751
+      "last_stars_today": 604,
+      "last_total_stars": 16403
     },
     "google/skills": {
       "first_seen": "2026-12-22",
@@ -768,12 +768,12 @@
     },
     "lusor-ai/lusor": {
       "first_seen": "2026-12-27",
-      "last_rank": 11,
-      "last_score": 75.51,
-      "last_seen": "2026-12-27",
+      "last_rank": 6,
+      "last_score": 74.31,
+      "last_seen": "2026-12-28",
       "last_sent": "2026-12-27",
-      "last_stars_today": 46,
-      "last_total_stars": 1404
+      "last_stars_today": 922,
+      "last_total_stars": 2413
     },
     "magnitudedev/magnitude": {
       "first_seen": "2026-12-07",
@@ -867,12 +867,12 @@
     },
     "opendatalab/MinerU": {
       "first_seen": "2026-12-26",
-      "last_rank": 6,
-      "last_score": 67.63,
-      "last_seen": "2026-12-27",
+      "last_rank": 9,
+      "last_score": 67.05,
+      "last_seen": "2026-12-28",
       "last_sent": "2026-12-26",
-      "last_stars_today": 962,
-      "last_total_stars": 86851
+      "last_stars_today": 1076,
+      "last_total_stars": 88065
     },
     "openhackai/OpenHack": {
       "first_seen": "2026-12-20",
@@ -975,12 +975,12 @@
     },
     "sergebulaev/linkedin-skills": {
       "first_seen": "2026-12-26",
-      "last_rank": 4,
-      "last_score": 71.98,
-      "last_seen": "2026-12-27",
+      "last_rank": 10,
+      "last_score": 71.59,
+      "last_seen": "2026-12-28",
       "last_sent": "2026-12-26",
-      "last_stars_today": 679,
-      "last_total_stars": 7689
+      "last_stars_today": 911,
+      "last_total_stars": 8706
     },
     "shanraisshan/claude-code-best-practice": {
       "first_seen": "2026-12-17",
@@ -1385,6 +1385,15 @@
       "last_sent": "2026-12-25",
       "last_stars_today": 910,
       "last_total_stars": 26460
+    },
+    "thisnick/agent-wechat": {
+      "first_seen": "2026-12-28",
+      "last_rank": 3,
+      "last_score": 83.35,
+      "last_seen": "2026-12-28",
+      "last_sent": "2026-12-28",
+      "last_stars_today": 873,
+      "last_total_stars": 3321
     },
     "tt-a1i/archify": {
       "first_seen": "2026-12-07",

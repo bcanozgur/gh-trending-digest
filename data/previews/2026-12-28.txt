@@ -1,0 +1,17 @@
+GitHub Trending: daily developer signal - 2026-12-28
+
+Today leans toward daily developer signal; the strongest pick is thisnick/agent-wechat.
+
+Top picks
+1. thisnick/agent-wechat - 83.3/100
+   https://github.com/thisnick/agent-wechat
+   AI Workflow, DevTools: Rust project with 873 stars today; score 83.3/100.
+2. BitterSecurity/Decepticon - 69.6/100
+   https://github.com/BitterSecurity/Decepticon
+   AI Workflow, DevTools: Python project with 1547 stars today; score 69.6/100.
+
+Full reviewed list
+- thisnick/agent-wechat: 83.3/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Rust project with 873 stars today; score 83.3/100.
+- BitterSecurity/Decepticon: 69.6/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 1547 stars today; score 69.6/100.
+
+Generated for 2026-12-28 from GitHub Trending daily.
