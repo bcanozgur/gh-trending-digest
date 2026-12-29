@@ -1,0 +1,30 @@
+GitHub Trending: AI workflow signal - 2026-12-29
+
+Today leans toward AI workflow signal; the strongest pick is pbakaus/impeccable.
+
+Top picks
+1. pbakaus/impeccable - 78.0/100
+   https://github.com/pbakaus/impeccable
+   AI Workflow, DevTools: Rust project with 528 stars today; score 78.0/100.
+2. infiniflow/ragflow - 74.8/100
+   https://github.com/infiniflow/ragflow
+   AI Workflow, Try Today: Go project with 273 stars today; score 74.8/100.
+3. shinyobjectz/raea - 69.5/100
+   https://github.com/shinyobjectz/raea
+   AI Workflow, Try Today: TypeScript project with 222 stars today; score 69.5/100.
+4. NousResearch/hermes-agent - 64.7/100
+   https://github.com/NousResearch/hermes-agent
+   AI Workflow, Try Today: Python project with 365 stars today; score 64.7/100.
+5. sponsors/mattpocock - 39.1/100
+   https://github.com/sponsors/mattpocock
+   AI Workflow, Watch: Shell project with 1073 stars today; score 39.1/100.
+   Caution: Weak onboarding evidence.
+
+Full reviewed list
+- pbakaus/impeccable: 78.0/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Rust project with 528 stars today; score 78.0/100.
+- infiniflow/ragflow: 74.8/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Go project with 273 stars today; score 74.8/100.
+- shinyobjectz/raea: 69.5/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: TypeScript project with 222 stars today; score 69.5/100.
+- NousResearch/hermes-agent: 64.7/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 365 stars today; score 64.7/100.
+- sponsors/mattpocock: 39.1/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Shell project with 1073 stars today; score 39.1/100.
+
+Generated for 2026-12-29 from GitHub Trending daily.

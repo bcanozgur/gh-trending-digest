@@ -1,0 +1,973 @@
+{
+  "date": "2026-12-29",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-11-16T01:52:04Z",
+        "default_branch": "main",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "fork": false,
+        "full_name": "pbakaus/impeccable",
+        "homepage": "https://impeccable.style",
+        "latest_release": "engine-v0.1.58",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 79,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-29T15:40:39Z",
+        "readme_excerpt": "# Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`. From your project root: ```bash npx impeccable install ``` It installs the skills for your coding tools. No account needed. Reload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex). Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, ",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "anti-slop",
+          "design",
+          "slop"
+        ],
+        "updated_at": "2026-12-29T15:55:15Z"
+      },
+      "repo": {
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "forks": 8140,
+        "full_name": "pbakaus/impeccable",
+        "language": "Rust",
+        "name": "impeccable",
+        "owner": "pbakaus",
+        "rank": 9,
+        "stars_today": 528,
+        "total_stars": 132673,
+        "url": "https://github.com/pbakaus/impeccable"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.21,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 78.05
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 528 stars today; score 78.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-12-12T06:13:13Z",
+        "default_branch": "main",
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "fork": false,
+        "full_name": "infiniflow/ragflow",
+        "homepage": "https://ragflow.io",
+        "latest_release": "v1.1.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 973,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-29T14:33:45Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://cloud.ragflow.io/\"> <img src=\"https://raw.githubusercontent.com/infiniflow/ragflow/main/web/src/assets/logo-with-text.svg\" width=\"520\" alt=\"ragflow logo\"> </a> </div> <p align=\"center\"> <a href=\"./README.md\"><img alt=\"README in English\" src=\"https://img.shields.io/badge/English-DBEDFA\"></a> <a href=\"./README_zh.md\"><img alt=\"\u7b80\u4f53\u4e2d\u6587\u7248\u81ea\u8ff0\u6587\u4ef6\" src=\"https://img.shields.io/badge/\u7b80\u4f53\u4e2d\u6587-DFE0E5\"></a> <a href=\"./README_tzh.md\"><img alt=\"\u7e41\u9ad4\u7248\u4e2d\u6587\u81ea\u8ff0\u6587\u4ef6\" src=\"https://img.shields.",
+        "topics": [
+          "agent-harness",
+          "agent-native-database",
+          "agentic-ai",
+          "agentic-retrieval",
+          "agentic-search",
+          "ai",
+          "ai-agents",
+          "context-engine",
+          "context-engineering",
+          "context-management",
+          "harness-engineering",
+          "knowledge-compilation",
+          "rag",
+          "retrieval-augmented-generation",
+          "retrieval-harness",
+          "search-harness"
+        ],
+        "updated_at": "2026-12-29T15:54:43Z"
+      },
+      "repo": {
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "forks": 11835,
+        "full_name": "infiniflow/ragflow",
+        "language": "Go",
+        "name": "ragflow",
+        "owner": "infiniflow",
+        "rank": 6,
+        "stars_today": 273,
+        "total_stars": 96491,
+        "url": "https://github.com/infiniflow/ragflow"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.79,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.84
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Go project with 273 stars today; score 74.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-18T18:08:48Z",
+        "default_branch": "main",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "fork": false,
+        "full_name": "shinyobjectz/raea",
+        "homepage": "https://raea.io",
+        "latest_release": "v0.2.0",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 19,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-29T15:39:15Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/cat-white.svg\"> <img src=\"docs/logo/cat-black.svg\" width=\"72\" alt=\"raea's cat\"> </picture> </p> <h1 align=\"center\">raea</h1> <p align=\"center\"><b>Render Anything Engine</b> <i>(for Anyone)</i></p> <p align=\"center\"> Tell your AI what to make. Videos, motion graphics, 3D and games, written as React and TypeScript<br> (the code your AI already writes) and rendered on your own GPU. </p> <p align=\"center\"> <a",
+        "topics": [
+          "3d",
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "bevy",
+          "claude-code",
+          "game-engine",
+          "gpu",
+          "linux",
+          "macos",
+          "motion-design",
+          "motion-graphics",
+          "react",
+          "rust",
+          "typescript",
+          "video-editing",
+          "video-rendering",
+          "wgpu",
+          "windows"
+        ],
+        "updated_at": "2026-12-29T15:53:58Z"
+      },
+      "repo": {
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "forks": 576,
+        "full_name": "shinyobjectz/raea",
+        "language": "TypeScript",
+        "name": "raea",
+        "owner": "shinyobjectz",
+        "rank": 5,
+        "stars_today": 222,
+        "total_stars": 7312,
+        "url": "https://github.com/shinyobjectz/raea"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.77,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 69.52
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: TypeScript project with 222 stars today; score 69.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-22T22:22:28Z",
+        "default_branch": "main",
+        "description": "The agent that grows with you",
+        "fork": false,
+        "full_name": "NousResearch/hermes-agent",
+        "homepage": "https://hermesagent.com",
+        "latest_release": "v1.1.2",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 58423,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-29T15:53:30Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://hermesagent.com/\"><img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"></a> </p> <h1 align=\"center\">Hermes Agent \u2624</h1> <p align=\"center\"> <strong>The self-improving AI agent from <a href=\"https://nousresearch.com\">Nous Research</a></strong> </p> <p align=\"center\"> <a href=\"https://hermesagent.com/\">hermesagent.com</a> \u00b7 <a href=\"https://hermesagent.com/docs/\">Docs</a> \u00b7 <a href=\"https://discord.gg/NousResearch\">Discord</a> \u00b7 <a href=\"LICENSE\">MIT</a> ",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updated_at": "2026-12-29T15:54:44Z"
+      },
+      "repo": {
+        "description": "The agent that grows with you",
+        "forks": 63776,
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "name": "hermes-agent",
+        "owner": "NousResearch",
+        "rank": 11,
+        "stars_today": 365,
+        "total_stars": 277265,
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.38,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 64.68
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 365 stars today; score 64.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 30502,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 8,
+        "stars_today": 1073,
+        "total_stars": 360380,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.18,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 39.13
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 1073 stars today; score 39.1/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-01T10:54:54Z",
+        "default_branch": "main",
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef",
+        "fork": false,
+        "full_name": "thisnick/agent-wechat",
+        "homepage": "https://thisnick.github.io/agent-wechat/",
+        "latest_release": "v4.18.0",
+        "license_spdx": "MIT",
+        "open_issues": 77,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-28T11:16:17Z",
+        "readme_excerpt": "# Agent WeChat English | [\u7b80\u4f53\u4e2d\u6587](README.zh-CN.md) <a href=\"https://trendshift.io/repositories/202471\"><img src=\"https://trendshift.io/api/badge/repositories/202471\" alt=\"thisnick/agent-wechat on Trendshift\" width=\"250\" height=\"55\"></a> **Open source WeChat client alternative for desktop, AI agents, and automation.** \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef\uff1a\u652f\u6301\u684c\u9762\u7aef\u3001\u547d\u4ee4\u884c\uff08CLI\uff09\u3001HTTP API \u4e0e OpenClaw AI \u667a\u80fd\u4f53\uff0c\u65e0\u9700\u8fd0\u884c\u5b98\u65b9\u5fae\u4fe1\u3002 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent \u2014 without running the official We",
+        "topics": [],
+        "updated_at": "2026-12-29T15:54:57Z"
+      },
+      "repo": {
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef",
+        "forks": 2064,
+        "full_name": "thisnick/agent-wechat",
+        "language": "Rust",
+        "name": "agent-wechat",
+        "owner": "thisnick",
+        "rank": 4,
+        "stars_today": 1875,
+        "total_stars": 4957,
+        "url": "https://github.com/thisnick/agent-wechat"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 9.43,
+        "novelty": 2.8,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 80.98
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 1875 stars today; score 81.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-11-16T01:52:04Z",
+        "default_branch": "main",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "fork": false,
+        "full_name": "pbakaus/impeccable",
+        "homepage": "https://impeccable.style",
+        "latest_release": "engine-v0.1.58",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 79,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-29T15:40:39Z",
+        "readme_excerpt": "# Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`. From your project root: ```bash npx impeccable install ``` It installs the skills for your coding tools. No account needed. Reload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex). Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, ",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "anti-slop",
+          "design",
+          "slop"
+        ],
+        "updated_at": "2026-12-29T15:55:15Z"
+      },
+      "repo": {
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "forks": 8140,
+        "full_name": "pbakaus/impeccable",
+        "language": "Rust",
+        "name": "impeccable",
+        "owner": "pbakaus",
+        "rank": 9,
+        "stars_today": 528,
+        "total_stars": 132673,
+        "url": "https://github.com/pbakaus/impeccable"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.21,
+        "novelty": 8.0,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 78.05
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 528 stars today; score 78.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-24T02:10:24Z",
+        "default_branch": "main",
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+        "fork": false,
+        "full_name": "Panniantong/Agent-Reach",
+        "homepage": "https://agent-reach.ai",
+        "latest_release": "v1.6.3",
+        "license_spdx": "MIT",
+        "open_issues": 309,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-28T09:25:09Z",
+        "readme_excerpt": "<h1 align=\"center\">\ud83d\udc41\ufe0f Agent Reach</h1> <p align=\"center\"> <strong>\u8ba9\u4f60\u7684 AI \u8bfb\u61c2\u5c0f\u7ea2\u4e66\u3001B\u7ad9\u3001YouTube\u3001Reddit \u2014\u2014 \u4e0d\u53ea\u662f\u641c\u4e2a\u6807\u9898</strong> </p> <p align=\"center\"> \u514d\u8d39\u5f00\u6e90\uff0c\u672c\u5730\u4e00\u952e\u88c5\u8fdb Claude Code\u3001Codex\u3001Cursor\u3001OpenClaw\u3001WorkBuddy \u7b49\u5e38\u7528 Agent<br> \u7528 ChatGPT\u3001Claude App \u7b49\u7f51\u9875/\u624b\u673a\u7aef\uff1f\u4e5f\u53ef\u4ee5\u76f4\u63a5\u7528 <a href=\"https://agent-reach.ai/?lang=zh&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=hero\">\u4e91\u7aef\u7248</a>\uff08\u514d\u5b89\u88c5\uff09 </p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/24387\"><img src=\"https://trendshift.io/api/badge/repositories/243",
+        "topics": [
+          "agent-infrastructure",
+          "ai-agent",
+          "ai-search",
+          "automation",
+          "bilibili",
+          "claude-code",
+          "cli",
+          "cursor",
+          "free-api",
+          "llm-tools",
+          "mcp",
+          "python",
+          "reddit-scraper",
+          "twitter-scraper",
+          "web-scraper",
+          "xiaohongshu",
+          "youtube-transcript"
+        ],
+        "updated_at": "2026-12-29T15:54:35Z"
+      },
+      "repo": {
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+        "forks": 11669,
+        "full_name": "Panniantong/Agent-Reach",
+        "language": "Python",
+        "name": "Agent-Reach",
+        "owner": "Panniantong",
+        "rank": 7,
+        "stars_today": 1682,
+        "total_stars": 129846,
+        "url": "https://github.com/Panniantong/Agent-Reach"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 8.36,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 77.06
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 1682 stars today; score 77.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-12-12T06:13:13Z",
+        "default_branch": "main",
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "fork": false,
+        "full_name": "infiniflow/ragflow",
+        "homepage": "https://ragflow.io",
+        "latest_release": "v1.1.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 973,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-29T14:33:45Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://cloud.ragflow.io/\"> <img src=\"https://raw.githubusercontent.com/infiniflow/ragflow/main/web/src/assets/logo-with-text.svg\" width=\"520\" alt=\"ragflow logo\"> </a> </div> <p align=\"center\"> <a href=\"./README.md\"><img alt=\"README in English\" src=\"https://img.shields.io/badge/English-DBEDFA\"></a> <a href=\"./README_zh.md\"><img alt=\"\u7b80\u4f53\u4e2d\u6587\u7248\u81ea\u8ff0\u6587\u4ef6\" src=\"https://img.shields.io/badge/\u7b80\u4f53\u4e2d\u6587-DFE0E5\"></a> <a href=\"./README_tzh.md\"><img alt=\"\u7e41\u9ad4\u7248\u4e2d\u6587\u81ea\u8ff0\u6587\u4ef6\" src=\"https://img.shields.",
+        "topics": [
+          "agent-harness",
+          "agent-native-database",
+          "agentic-ai",
+          "agentic-retrieval",
+          "agentic-search",
+          "ai",
+          "ai-agents",
+          "context-engine",
+          "context-engineering",
+          "context-management",
+          "harness-engineering",
+          "knowledge-compilation",
+          "rag",
+          "retrieval-augmented-generation",
+          "retrieval-harness",
+          "search-harness"
+        ],
+        "updated_at": "2026-12-29T15:54:43Z"
+      },
+      "repo": {
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "forks": 11835,
+        "full_name": "infiniflow/ragflow",
+        "language": "Go",
+        "name": "ragflow",
+        "owner": "infiniflow",
+        "rank": 6,
+        "stars_today": 273,
+        "total_stars": 96491,
+        "url": "https://github.com/infiniflow/ragflow"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.79,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.84
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Go project with 273 stars today; score 74.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-23T20:52:52Z",
+        "default_branch": "main",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "fork": false,
+        "full_name": "0x0funky/agent-sprite-forge",
+        "homepage": null,
+        "latest_release": "v1.1.3",
+        "license_spdx": "MIT",
+        "open_issues": 31,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-28T13:38:02Z",
+        "readme_excerpt": "# Agent Sprite Forge Languages: [English](./README.md) | [\u7e41\u9ad4\u4e2d\u6587](./README.zh-TW.md) | [\u7b80\u4f53\u4e2d\u6587](./README.zh-CN.md) | [\u65e5\u672c\u8a9e](./README.ja.md) | [\ud55c\uad6d\uc5b4](./README.ko.md) <p align=\"center\"> <img src=\"./src/banner.png\" alt=\"Agent Sprite Forge banner\" width=\"900\" /> </p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/42911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-42911\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge",
+        "topics": [
+          "agent-skills",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "gemini",
+          "grok",
+          "grok-build",
+          "pixel-art",
+          "sprite-generator"
+        ],
+        "updated_at": "2026-12-29T15:55:01Z"
+      },
+      "repo": {
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "forks": 1036,
+        "full_name": "0x0funky/agent-sprite-forge",
+        "language": "Python",
+        "name": "agent-sprite-forge",
+        "owner": "0x0funky",
+        "rank": 1,
+        "stars_today": 2028,
+        "total_stars": 12471,
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.38,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 74.43
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 2028 stars today; score 74.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-06-06T12:55:02Z",
+        "default_branch": "main",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "fork": false,
+        "full_name": "BitterSecurity/Decepticon",
+        "homepage": "https://decepticon.red",
+        "latest_release": "v2.2.2",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 110,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-29T15:45:58Z",
+        "readme_excerpt": "<a href=\"README.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/> </picture> </a> <a href=\"README_KO.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-\ud55c\uad6d\uc5b4-red?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shield",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "aof",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "updated_at": "2026-12-29T15:55:11Z"
+      },
+      "repo": {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "forks": 5234,
+        "full_name": "BitterSecurity/Decepticon",
+        "language": "Python",
+        "name": "Decepticon",
+        "owner": "BitterSecurity",
+        "rank": 2,
+        "stars_today": 2514,
+        "total_stars": 29672,
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 11.86,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 72.46
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 2514 stars today; score 72.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-18T18:08:48Z",
+        "default_branch": "main",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "fork": false,
+        "full_name": "shinyobjectz/raea",
+        "homepage": "https://raea.io",
+        "latest_release": "v0.2.0",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 19,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-29T15:39:15Z",
+        "readme_excerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/cat-white.svg\"> <img src=\"docs/logo/cat-black.svg\" width=\"72\" alt=\"raea's cat\"> </picture> </p> <h1 align=\"center\">raea</h1> <p align=\"center\"><b>Render Anything Engine</b> <i>(for Anyone)</i></p> <p align=\"center\"> Tell your AI what to make. Videos, motion graphics, 3D and games, written as React and TypeScript<br> (the code your AI already writes) and rendered on your own GPU. </p> <p align=\"center\"> <a",
+        "topics": [
+          "3d",
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "bevy",
+          "claude-code",
+          "game-engine",
+          "gpu",
+          "linux",
+          "macos",
+          "motion-design",
+          "motion-graphics",
+          "react",
+          "rust",
+          "typescript",
+          "video-editing",
+          "video-rendering",
+          "wgpu",
+          "windows"
+        ],
+        "updated_at": "2026-12-29T15:53:58Z"
+      },
+      "repo": {
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+        "forks": 576,
+        "full_name": "shinyobjectz/raea",
+        "language": "TypeScript",
+        "name": "raea",
+        "owner": "shinyobjectz",
+        "rank": 5,
+        "stars_today": 222,
+        "total_stars": 7312,
+        "url": "https://github.com/shinyobjectz/raea"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.77,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 69.52
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: TypeScript project with 222 stars today; score 69.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-22T22:22:28Z",
+        "default_branch": "main",
+        "description": "The agent that grows with you",
+        "fork": false,
+        "full_name": "NousResearch/hermes-agent",
+        "homepage": "https://hermesagent.com",
+        "latest_release": "v1.1.2",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 58423,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-29T15:53:30Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://hermesagent.com/\"><img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"></a> </p> <h1 align=\"center\">Hermes Agent \u2624</h1> <p align=\"center\"> <strong>The self-improving AI agent from <a href=\"https://nousresearch.com\">Nous Research</a></strong> </p> <p align=\"center\"> <a href=\"https://hermesagent.com/\">hermesagent.com</a> \u00b7 <a href=\"https://hermesagent.com/docs/\">Docs</a> \u00b7 <a href=\"https://discord.gg/NousResearch\">Discord</a> \u00b7 <a href=\"LICENSE\">MIT</a> ",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updated_at": "2026-12-29T15:54:44Z"
+      },
+      "repo": {
+        "description": "The agent that grows with you",
+        "forks": 63776,
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "name": "hermes-agent",
+        "owner": "NousResearch",
+        "rank": 11,
+        "stars_today": 365,
+        "total_stars": 277265,
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.38,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 64.68
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 365 stars today; score 64.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-20T08:22:45Z",
+        "default_branch": "main",
+        "description": "\ud83d\udce1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+        "fork": false,
+        "full_name": "Thysrael/Horizon",
+        "homepage": "https://www.horizon1123.top",
+        "latest_release": "v2.1.0",
+        "license_spdx": "MIT",
+        "open_issues": 50,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-29T00:02:40Z",
+        "readme_excerpt": "<div align=\"center\"> <h1>\ud83c\udf05 Horizon</h1> <p><strong>Enjoy the News itself. Leave others to Horizon</strong></p> <a href=\"https://trendshift.io/repositories/22864?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-22864\" target=\"_blank\" rel=\"noopener noreferrer\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/22864?theme=dark\"/><img src=\"https://trendshift.io/api/badge/repositories/22864\" alt=\"Thysrael/Horiz",
+        "topics": [
+          "aggregator",
+          "feishu-bot",
+          "llm",
+          "mcp",
+          "news",
+          "openclaw",
+          "personal-assistant",
+          "python",
+          "webhook"
+        ],
+        "updated_at": "2026-12-29T15:54:18Z"
+      },
+      "repo": {
+        "description": "\ud83d\udce1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+        "forks": 3042,
+        "full_name": "Thysrael/Horizon",
+        "language": "Python",
+        "name": "Horizon",
+        "owner": "Thysrael",
+        "rank": 3,
+        "stars_today": 1223,
+        "total_stars": 23454,
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.4,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.27,
+        "technical_quality": 14.0,
+        "total": 63.5
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 1223 stars today; score 63.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-13T16:18:22Z",
+        "default_branch": "main",
+        "description": "We're rebuilding and open-sourcing the world\u2019s software from scratch.",
+        "fork": false,
+        "full_name": "HeyPuter/everything",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 97,
+        "primary_language": "JavaScript",
+        "pushed_at": "2026-12-18T00:54:12Z",
+        "readme_excerpt": "<p align=\"center\"><img src=\"assets/everything.png\" width=\"300\" alt=\"Everything\"></p> <h3 align=\"center\">The world\u2019s software. Rebuilt, and open-sourced.</h3> <p align=\"center\"><strong>English</strong> \u00b7 <a href=\"README.zh-CN.md\">\u7b80\u4f53\u4e2d\u6587</a> \u00b7 <a href=\"README.es.md\">Espa\u00f1ol</a> \u00b7 <a href=\"README.ja.md\">\u65e5\u672c\u8a9e</a></p> <!-- App names, descriptions, and navigation are native text. The Everything logo, app icons, and decorative hero are images. Demo and source links use project metadata where available; mi",
+        "topics": [
+          "adobe",
+          "cad",
+          "microsoft",
+          "office",
+          "photoshop",
+          "saas",
+          "spreadsheet"
+        ],
+        "updated_at": "2026-12-29T15:55:07Z"
+      },
+      "repo": {
+        "description": "We're rebuilding and open-sourcing the world\u2019s software from scratch.",
+        "forks": 1643,
+        "full_name": "HeyPuter/everything",
+        "language": "JavaScript",
+        "name": "everything",
+        "owner": "HeyPuter",
+        "rank": 10,
+        "stars_today": 865,
+        "total_stars": 16794,
+        "url": "https://github.com/HeyPuter/everything"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.19,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 4.55,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 52.24
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today"
+      ],
+      "verdict": "AI Workflow, Try Today: JavaScript project with 865 stars today; score 52.2/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 30502,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 8,
+        "stars_today": 1073,
+        "total_stars": 360380,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.18,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 39.13
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 1073 stars today; score 39.1/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-29",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is pbakaus/impeccable."
+}
