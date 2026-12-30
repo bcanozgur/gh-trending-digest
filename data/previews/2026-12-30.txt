@@ -1,0 +1,32 @@
+GitHub Trending: AI workflow signal - 2026-12-30
+
+Today leans toward AI workflow signal; the strongest pick is yushui2022/Moltskin-Browser.
+
+Top picks
+1. yushui2022/Moltskin-Browser - 74.7/100
+   https://github.com/yushui2022/Moltskin-Browser
+   AI Workflow, DevTools: Python project with 600 stars today; score 74.7/100.
+2. firecrawl/firecrawl - 68.9/100
+   https://github.com/firecrawl/firecrawl
+   AI Workflow, DevTools: TypeScript project with 504 stars today; score 68.9/100.
+3. togg53192-cmd/jailbreaks - 68.4/100
+   https://github.com/togg53192-cmd/jailbreaks
+   AI Workflow, Deep Dive: Unknown project with 1158 stars today; score 68.4/100.
+4. physicsdolphin/nv-uefi-unlocker - 62.6/100
+   https://github.com/physicsdolphin/nv-uefi-unlocker
+   AI Workflow, Try Today: Rust project with 1217 stars today; score 62.6/100.
+5. OpenBMB/VoxCPM - 61.5/100
+   https://github.com/OpenBMB/VoxCPM
+   AI Workflow, Try Today: Python project with 487 stars today; score 61.5/100.
+
+Full reviewed list
+- yushui2022/Moltskin-Browser: 74.7/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 600 stars today; score 74.7/100.
+- firecrawl/firecrawl: 68.9/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 504 stars today; score 68.9/100.
+- togg53192-cmd/jailbreaks: 68.4/100 [AI Workflow, Deep Dive] AI Workflow, Deep Dive: Unknown project with 1158 stars today; score 68.4/100.
+- physicsdolphin/nv-uefi-unlocker: 62.6/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Rust project with 1217 stars today; score 62.6/100.
+- OpenBMB/VoxCPM: 61.5/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 487 stars today; score 61.5/100.
+- cursor/plugins: 53.6/100 [DevTools] DevTools: TypeScript project with 2631 stars today; score 53.6/100.
+- sponsors/coreyhaines31: 46.3/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: JavaScript project with 375 stars today; score 46.3/100.
+- sponsors/obra: 33.0/100 [AI Workflow, DevTools, Watch, Hype Risk] AI Workflow, DevTools: Shell project with 584 stars today; score 33.0/100.
+
+Generated for 2026-12-30 from GitHub Trending daily.

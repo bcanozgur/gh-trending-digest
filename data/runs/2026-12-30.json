@@ -1,0 +1,1381 @@
+{
+  "date": "2026-12-30",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-25T15:39:06Z",
+        "default_branch": "main",
+        "description": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "fork": false,
+        "full_name": "yushui2022/Moltskin-Browser",
+        "homepage": "https://moltskin.org/zh/",
+        "latest_release": "v1.0.21",
+        "license_spdx": "MIT",
+        "open_issues": 12,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-30T14:28:29Z",
+        "readme_excerpt": "<div align=\"center\"> <picture> <img src=\"docs/logo-wordmark.svg\" width=\"280\" alt=\"Moltskin\"> </picture> ### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents <p> <a href=\"https://trendshift.io/repositories/400561?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-400561\" target=\"_blank\" rel=\"noopener noreferrer\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/400561?theme=dark\"> <",
+        "topics": [
+          "ai-agent",
+          "anti-detect-browser",
+          "browser-automation",
+          "claude-code",
+          "fingerprint-browser",
+          "mcp",
+          "mcp-server",
+          "multi-profile"
+        ],
+        "updated_at": "2026-12-30T15:28:06Z"
+      },
+      "repo": {
+        "description": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "forks": 412,
+        "full_name": "yushui2022/Moltskin-Browser",
+        "language": "Python",
+        "name": "Moltskin-Browser",
+        "owner": "yushui2022",
+        "rank": 14,
+        "stars_today": 600,
+        "total_stars": 2623,
+        "url": "https://github.com/yushui2022/Moltskin-Browser"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.64,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.69
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 600 stars today; score 74.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-04-15T21:02:29Z",
+        "default_branch": "main",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "fork": false,
+        "full_name": "firecrawl/firecrawl",
+        "homepage": "https://firecrawl.dev",
+        "latest_release": "v2.11.0",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 1263,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-30T15:22:40Z",
+        "readme_excerpt": "<h3 align=\"center\"> <a name=\"readme-top\"></a> <img src=\"https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png\" height=\"200\" > </h3> <div align=\"center\"> <a href=\"https://github.com/firecrawl/firecrawl/blob/main/LICENSE\"> <img src=\"https://img.shields.io/github/license/firecrawl/firecrawl\" alt=\"License\"> </a> <a href=\"https://pepy.tech/project/firecrawl-py\"> <img src=\"https://static.pepy.tech/badge/firecrawl-py\" alt=\"Downloads\"> </a> <a href=\"https://GitHub.com/firecra",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-crawler",
+          "ai-scraping",
+          "ai-search",
+          "crawler",
+          "data-extraction",
+          "html-to-markdown",
+          "llm",
+          "markdown",
+          "scraper",
+          "scraping",
+          "web-crawler",
+          "web-data",
+          "web-data-extraction",
+          "web-scraper",
+          "web-scraping",
+          "web-search",
+          "webscraping"
+        ],
+        "updated_at": "2026-12-30T15:29:54Z"
+      },
+      "repo": {
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "forks": 11784,
+        "full_name": "firecrawl/firecrawl",
+        "language": "TypeScript",
+        "name": "firecrawl",
+        "owner": "firecrawl",
+        "rank": 11,
+        "stars_today": 504,
+        "total_stars": 225980,
+        "url": "https://github.com/firecrawl/firecrawl"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.77,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 68.87
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 504 stars today; score 68.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-18T18:21:25Z",
+        "default_branch": "main",
+        "description": "LIST OF ALL MY JAILBREAKS",
+        "fork": false,
+        "full_name": "togg53192-cmd/jailbreaks",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 85,
+        "primary_language": null,
+        "pushed_at": "2026-12-26T10:21:38Z",
+        "readme_excerpt": "<div align=\"center\"> # Jailbreaks **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.** ![Prompts](https://img.shields.io/badge/prompts-68-4c9f70) ![Providers](https://img.shields.io/badge/providers-22-2f6f9f) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github) ![Stars](https://img.shields.io/github/stars/togg53192-cmd/jailbreaks?style=flat&logo=",
+        "topics": [],
+        "updated_at": "2026-12-30T15:31:26Z"
+      },
+      "repo": {
+        "description": "LIST OF ALL MY JAILBREAKS",
+        "forks": 6745,
+        "full_name": "togg53192-cmd/jailbreaks",
+        "language": null,
+        "name": "jailbreaks",
+        "owner": "togg53192-cmd",
+        "rank": 16,
+        "stars_today": 1158,
+        "total_stars": 32517,
+        "url": "https://github.com/togg53192-cmd/jailbreaks"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.14,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 2.8,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 68.44
+      },
+      "tags": [
+        "AI Workflow",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Deep Dive: Unknown project with 1158 stars today; score 68.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-26T06:22:24Z",
+        "default_branch": "main",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "fork": false,
+        "full_name": "physicsdolphin/nv-uefi-unlocker",
+        "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+        "latest_release": "v2.2.1",
+        "license_spdx": "GPL-2.0",
+        "open_issues": 87,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-30T10:26:03Z",
+        "readme_excerpt": "# nv-uefi-unlocker \u4e4b \u8001\u9ec4\u5200\u6cd5\u56de\u9000\u5668 \u00b7 [\u5e38\u89c1\u95ee\u9898 FAQ](docs/faq.md) ## UPDATE:2026/12/29 UTC+8 \u5f00\u6838\u5927\u8d5b\uff0c\u4eca\u5929\u8d77\u6b63\u5f0f\u5f00\u8d5b\uff01\uff0816/20/40\u5168\u7cfb\u652f\u6301\uff0c\u8d76\u5feb\u62bd\u5956\u5427\uff09 ## UPDATE:2026/11/12 UTC+8 \u4e0d\u662f\u54e5\u4eec\uff0c\u600e\u4e48\u7ed9\u8001\u9ec4\u804c\u4f4d\u4e5f\u56de\u9000\u4e86\uff1f\uff1f\uff01\uff01 ## UPDATE:2026/11/24 UTC+8 \u539f\u6765\u7ed9\u8001\u9ec4\u51990x88888888\u5c31\u79bb\u804c\u4e86\uff0c\u51990x00000000\u5c31\u590d\u804c\u4e86 [\u4e2d\u6587](README.md) | [English](README.en.md) **\u4f60\u7684 GeForce \u6b63\u4ee5\u534a\u901f\u8dd1 AI\u2014\u2014\u8fd9\u4e2a\u5de5\u5177\u5728\u9a71\u52a8\u52a0\u8f7d\u524d\u628a\u5b83\u4fee\u590d\u3002** ## **[\u201c\u9707\u60ca\uff01\u8001\u9ec4\u5200\u6cd5\u8fd8\u80fd\u88ab\u56de\u9000\uff1f\uff1f\uff1f\u201d](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html)** [![version](https://img.shields.io/badge/version-2.3.0--rc7-brightgreen)](https://git",
+        "topics": [
+          "ada",
+          "ampere",
+          "gpu-unlock",
+          "linux",
+          "nv-uefi-unlocker",
+          "nvidia-gpu",
+          "rebar",
+          "tensor",
+          "tpc",
+          "turing",
+          "uefi",
+          "windows"
+        ],
+        "updated_at": "2026-12-30T15:31:12Z"
+      },
+      "repo": {
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "forks": 428,
+        "full_name": "physicsdolphin/nv-uefi-unlocker",
+        "language": "Rust",
+        "name": "nv-uefi-unlocker",
+        "owner": "physicsdolphin",
+        "rank": 13,
+        "stars_today": 1217,
+        "total_stars": 5350,
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.76,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 62.56
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Rust project with 1217 stars today; score 62.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-09-16T03:41:49Z",
+        "default_branch": "main",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "fork": false,
+        "full_name": "OpenBMB/VoxCPM",
+        "homepage": "https://voxcpm.com",
+        "latest_release": "2.0.3",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 209,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-09T07:36:59Z",
+        "readme_excerpt": "<h2 align=\"center\">VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</h2> <p align=\"center\"> <b>English</b> | <a href=\"./README_zh.md\">\u4e2d\u6587</a> </p> <p align=\"center\"> <a href=\"https://github.com/OpenBMB/VoxCPM/\"><img src=\"https://img.shields.io/badge/Project%20Page-GitHub-blue\" alt=\"Project Page\"></a> <a href=\"https://huggingface.co/spaces/OpenBMB/VoxCPM-Demo\"><img src=\"https://img.shields.io/badge/Live%20Playground-Demo-orange\" alt=\"L",
+        "topics": [
+          "audio",
+          "deeplearning",
+          "minicpm",
+          "multilingual",
+          "python",
+          "pytorch",
+          "speech",
+          "speech-synthesis",
+          "text-to-speech",
+          "tts",
+          "tts-model",
+          "voice-cloning",
+          "voice-design",
+          "voxcpm"
+        ],
+        "updated_at": "2026-12-30T15:30:47Z"
+      },
+      "repo": {
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "forks": 5263,
+        "full_name": "OpenBMB/VoxCPM",
+        "language": "Python",
+        "name": "VoxCPM",
+        "owner": "OpenBMB",
+        "rank": 4,
+        "stars_today": 487,
+        "total_stars": 46451,
+        "url": "https://github.com/OpenBMB/VoxCPM"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.72,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 61.52
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 487 stars today; score 61.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-23T01:57:42Z",
+        "default_branch": "main",
+        "description": "Cursor plugin specification and official plugins",
+        "fork": false,
+        "full_name": "cursor/plugins",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 821,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-30T03:15:08Z",
+        "readme_excerpt": "# Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. ## Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |",
+        "topics": [],
+        "updated_at": "2026-12-30T15:31:27Z"
+      },
+      "repo": {
+        "description": "Cursor plugin specification and official plugins",
+        "forks": 3389,
+        "full_name": "cursor/plugins",
+        "language": "TypeScript",
+        "name": "plugins",
+        "owner": "cursor",
+        "rank": 1,
+        "stars_today": 2631,
+        "total_stars": 32001,
+        "url": "https://github.com/cursor/plugins"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 12.0,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 2.8,
+        "strategic_relevance": 4.9,
+        "technical_quality": 11.2,
+        "total": 53.6
+      },
+      "tags": [
+        "DevTools"
+      ],
+      "verdict": "DevTools: TypeScript project with 2631 stars today; score 53.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/coreyhaines31",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+        "forks": 10460,
+        "full_name": "sponsors/coreyhaines31",
+        "language": "JavaScript",
+        "name": "coreyhaines31",
+        "owner": "sponsors",
+        "rank": 9,
+        "stars_today": 375,
+        "total_stars": 69698,
+        "url": "https://github.com/sponsors/coreyhaines31"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.65,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 46.3
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: JavaScript project with 375 stars today; score 46.3/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/obra",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "An agentic skills framework & software development methodology that works.",
+        "forks": 30645,
+        "full_name": "sponsors/obra",
+        "language": "Shell",
+        "name": "obra",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 584,
+        "total_stars": 345917,
+        "url": "https://github.com/sponsors/obra"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.88,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 33.03
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Shell project with 584 stars today; score 33.0/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-11-16T01:52:04Z",
+        "default_branch": "main",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "fork": false,
+        "full_name": "pbakaus/impeccable",
+        "homepage": "https://impeccable.style",
+        "latest_release": "engine-v0.1.58",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 78,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-29T15:40:39Z",
+        "readme_excerpt": "# Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`. From your project root: ```bash npx impeccable install ``` It installs the skills for your coding tools. No account needed. Reload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex). Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, ",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "anti-slop",
+          "design",
+          "slop"
+        ],
+        "updated_at": "2026-12-30T15:30:14Z"
+      },
+      "repo": {
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "forks": 8183,
+        "full_name": "pbakaus/impeccable",
+        "language": "Rust",
+        "name": "impeccable",
+        "owner": "pbakaus",
+        "rank": 5,
+        "stars_today": 1077,
+        "total_stars": 133673,
+        "url": "https://github.com/pbakaus/impeccable"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 8.96,
+        "momentum": 6.46,
+        "novelty": 2.8,
+        "practical_usefulness": 10.88,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 75.1
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Rust project with 1077 stars today; score 75.1/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-04-23T20:52:52Z",
+        "default_branch": "main",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "fork": false,
+        "full_name": "0x0funky/agent-sprite-forge",
+        "homepage": null,
+        "latest_release": "v1.2.1",
+        "license_spdx": "MIT",
+        "open_issues": 25,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-29T21:19:52Z",
+        "readme_excerpt": "# Agent Sprite Forge Languages: [English](./README.md) | [\u7e41\u9ad4\u4e2d\u6587](./README.zh-TW.md) | [\u7b80\u4f53\u4e2d\u6587](./README.zh-CN.md) | [\u65e5\u672c\u8a9e](./README.ja.md) | [\ud55c\uad6d\uc5b4](./README.ko.md) | [Fran\u00e7ais](./README.fr.md) | [Ti\u1ebfng Vi\u1ec7t](./README.vi.md) <p align=\"center\"> <img src=\"./src/banner.png\" alt=\"Agent Sprite Forge banner\" width=\"900\" /> </p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/42911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-42911\" target=\"_blank\" rel=\"no",
+        "topics": [
+          "agent-skills",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "gemini",
+          "grok",
+          "grok-build",
+          "pixel-art",
+          "sprite-generator"
+        ],
+        "updated_at": "2026-12-30T15:30:54Z"
+      },
+      "repo": {
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "forks": 1164,
+        "full_name": "0x0funky/agent-sprite-forge",
+        "language": "Python",
+        "name": "agent-sprite-forge",
+        "owner": "0x0funky",
+        "rank": 2,
+        "stars_today": 2252,
+        "total_stars": 14465,
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 10.65,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 74.7
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 2252 stars today; score 74.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-25T15:39:06Z",
+        "default_branch": "main",
+        "description": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "fork": false,
+        "full_name": "yushui2022/Moltskin-Browser",
+        "homepage": "https://moltskin.org/zh/",
+        "latest_release": "v1.0.21",
+        "license_spdx": "MIT",
+        "open_issues": 12,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-30T14:28:29Z",
+        "readme_excerpt": "<div align=\"center\"> <picture> <img src=\"docs/logo-wordmark.svg\" width=\"280\" alt=\"Moltskin\"> </picture> ### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents <p> <a href=\"https://trendshift.io/repositories/400561?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-400561\" target=\"_blank\" rel=\"noopener noreferrer\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/400561?theme=dark\"> <",
+        "topics": [
+          "ai-agent",
+          "anti-detect-browser",
+          "browser-automation",
+          "claude-code",
+          "fingerprint-browser",
+          "mcp",
+          "mcp-server",
+          "multi-profile"
+        ],
+        "updated_at": "2026-12-30T15:28:06Z"
+      },
+      "repo": {
+        "description": "Open-source anti-detect fingerprint browser built on patched Chromium \u2014 isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "forks": 412,
+        "full_name": "yushui2022/Moltskin-Browser",
+        "language": "Python",
+        "name": "Moltskin-Browser",
+        "owner": "yushui2022",
+        "rank": 14,
+        "stars_today": 600,
+        "total_stars": 2623,
+        "url": "https://github.com/yushui2022/Moltskin-Browser"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.64,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 74.69
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 600 stars today; score 74.7/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-12-12T06:13:13Z",
+        "default_branch": "main",
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "fork": false,
+        "full_name": "infiniflow/ragflow",
+        "homepage": "https://ragflow.io",
+        "latest_release": "v1.1.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 895,
+        "primary_language": "Go",
+        "pushed_at": "2026-12-30T13:39:14Z",
+        "readme_excerpt": "<div align=\"center\"> <a href=\"https://cloud.ragflow.io/\"> <img src=\"https://raw.githubusercontent.com/infiniflow/ragflow/main/web/src/assets/logo-with-text.svg\" width=\"520\" alt=\"ragflow logo\"> </a> </div> <p align=\"center\"> <a href=\"./README.md\"><img alt=\"README in English\" src=\"https://img.shields.io/badge/English-DBEDFA\"></a> <a href=\"./README_zh.md\"><img alt=\"\u7b80\u4f53\u4e2d\u6587\u7248\u81ea\u8ff0\u6587\u4ef6\" src=\"https://img.shields.io/badge/\u7b80\u4f53\u4e2d\u6587-DFE0E5\"></a> <a href=\"./README_tzh.md\"><img alt=\"\u7e41\u9ad4\u7248\u4e2d\u6587\u81ea\u8ff0\u6587\u4ef6\" src=\"https://img.shields.",
+        "topics": [
+          "agent-harness",
+          "agent-native-database",
+          "agentic-ai",
+          "agentic-retrieval",
+          "agentic-search",
+          "ai",
+          "ai-agents",
+          "context-engine",
+          "context-engineering",
+          "context-management",
+          "harness-engineering",
+          "knowledge-compilation",
+          "rag",
+          "retrieval-augmented-generation",
+          "retrieval-harness",
+          "search-harness"
+        ],
+        "updated_at": "2026-12-30T15:29:00Z"
+      },
+      "repo": {
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "forks": 11901,
+        "full_name": "infiniflow/ragflow",
+        "language": "Go",
+        "name": "ragflow",
+        "owner": "infiniflow",
+        "rank": 7,
+        "stars_today": 626,
+        "total_stars": 97060,
+        "url": "https://github.com/infiniflow/ragflow"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.73,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 70.58
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Go project with 626 stars today; score 70.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-06-06T12:55:02Z",
+        "default_branch": "main",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "fork": false,
+        "full_name": "BitterSecurity/Decepticon",
+        "homepage": "https://decepticon.red",
+        "latest_release": "v2.2.2",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 103,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-30T15:28:14Z",
+        "readme_excerpt": "<a href=\"README.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/> </picture> </a> <a href=\"README_KO.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-\ud55c\uad6d\uc5b4-red?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shield",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "aof",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "updated_at": "2026-12-30T15:31:24Z"
+      },
+      "repo": {
+        "description": "Autonomous Hacking Agent for Red Team",
+        "forks": 5533,
+        "full_name": "BitterSecurity/Decepticon",
+        "language": "Python",
+        "name": "Decepticon",
+        "owner": "BitterSecurity",
+        "rank": 6,
+        "stars_today": 2028,
+        "total_stars": 31528,
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 9.35,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 69.95
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 2028 stars today; score 70.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-04-15T21:02:29Z",
+        "default_branch": "main",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "fork": false,
+        "full_name": "firecrawl/firecrawl",
+        "homepage": "https://firecrawl.dev",
+        "latest_release": "v2.11.0",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 1263,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-30T15:22:40Z",
+        "readme_excerpt": "<h3 align=\"center\"> <a name=\"readme-top\"></a> <img src=\"https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png\" height=\"200\" > </h3> <div align=\"center\"> <a href=\"https://github.com/firecrawl/firecrawl/blob/main/LICENSE\"> <img src=\"https://img.shields.io/github/license/firecrawl/firecrawl\" alt=\"License\"> </a> <a href=\"https://pepy.tech/project/firecrawl-py\"> <img src=\"https://static.pepy.tech/badge/firecrawl-py\" alt=\"Downloads\"> </a> <a href=\"https://GitHub.com/firecra",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-crawler",
+          "ai-scraping",
+          "ai-search",
+          "crawler",
+          "data-extraction",
+          "html-to-markdown",
+          "llm",
+          "markdown",
+          "scraper",
+          "scraping",
+          "web-crawler",
+          "web-data",
+          "web-data-extraction",
+          "web-scraper",
+          "web-scraping",
+          "web-search",
+          "webscraping"
+        ],
+        "updated_at": "2026-12-30T15:29:54Z"
+      },
+      "repo": {
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "forks": 11784,
+        "full_name": "firecrawl/firecrawl",
+        "language": "TypeScript",
+        "name": "firecrawl",
+        "owner": "firecrawl",
+        "rank": 11,
+        "stars_today": 504,
+        "total_stars": 225980,
+        "url": "https://github.com/firecrawl/firecrawl"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.77,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 68.87
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 504 stars today; score 68.9/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-18T18:21:25Z",
+        "default_branch": "main",
+        "description": "LIST OF ALL MY JAILBREAKS",
+        "fork": false,
+        "full_name": "togg53192-cmd/jailbreaks",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 85,
+        "primary_language": null,
+        "pushed_at": "2026-12-26T10:21:38Z",
+        "readme_excerpt": "<div align=\"center\"> # Jailbreaks **A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.** ![Prompts](https://img.shields.io/badge/prompts-68-4c9f70) ![Providers](https://img.shields.io/badge/providers-22-2f6f9f) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github) ![Stars](https://img.shields.io/github/stars/togg53192-cmd/jailbreaks?style=flat&logo=",
+        "topics": [],
+        "updated_at": "2026-12-30T15:31:26Z"
+      },
+      "repo": {
+        "description": "LIST OF ALL MY JAILBREAKS",
+        "forks": 6745,
+        "full_name": "togg53192-cmd/jailbreaks",
+        "language": null,
+        "name": "jailbreaks",
+        "owner": "togg53192-cmd",
+        "rank": 16,
+        "stars_today": 1158,
+        "total_stars": 32517,
+        "url": "https://github.com/togg53192-cmd/jailbreaks"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.14,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 2.8,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 68.44
+      },
+      "tags": [
+        "AI Workflow",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Deep Dive: Unknown project with 1158 stars today; score 68.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-07-22T22:22:28Z",
+        "default_branch": "main",
+        "description": "The agent that grows with you",
+        "fork": false,
+        "full_name": "NousResearch/hermes-agent",
+        "homepage": "https://hermesagent.com",
+        "latest_release": "v1.1.2",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 58202,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-30T15:30:52Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://hermesagent.com/\"><img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"></a> </p> <h1 align=\"center\">Hermes Agent \u2624</h1> <p align=\"center\"> <strong>The self-improving AI agent from <a href=\"https://nousresearch.com\">Nous Research</a></strong> </p> <p align=\"center\"> <a href=\"https://hermesagent.com/\">hermesagent.com</a> \u00b7 <a href=\"https://hermesagent.com/docs/\">Docs</a> \u00b7 <a href=\"https://discord.gg/NousResearch\">Discord</a> \u00b7 <a href=\"LICENSE\">MIT</a> ",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "updated_at": "2026-12-30T15:30:48Z"
+      },
+      "repo": {
+        "description": "The agent that grows with you",
+        "forks": 63903,
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "name": "hermes-agent",
+        "owner": "NousResearch",
+        "rank": 15,
+        "stars_today": 779,
+        "total_stars": 277975,
+        "url": "https://github.com/NousResearch/hermes-agent"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.07,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 7.0,
+        "technical_quality": 11.2,
+        "total": 65.37
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 779 stars today; score 65.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-02-29T08:52:34Z",
+        "default_branch": "master",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "fork": false,
+        "full_name": "opendatalab/MinerU",
+        "homepage": "https://opendatalab.github.io/MinerU/",
+        "latest_release": "mineru-4.5.8-released",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 12,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-30T15:20:04Z",
+        "readme_excerpt": "--- name: mineru description: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. --- <div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://gcore.jsdelivr.net/gh/opendatala",
+        "topics": [
+          "ai4science",
+          "document-analysis",
+          "docx",
+          "extract-data",
+          "iwork",
+          "layout-analysis",
+          "ocr",
+          "parser",
+          "pdf",
+          "pdf-converter",
+          "pdf-extractor-llm",
+          "pdf-extractor-pretrain",
+          "pdf-extractor-rag",
+          "pdf-parser",
+          "pptx",
+          "python",
+          "wps",
+          "xlsx"
+        ],
+        "updated_at": "2026-12-30T15:30:09Z"
+      },
+      "repo": {
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "forks": 7209,
+        "full_name": "opendatalab/MinerU",
+        "language": "Python",
+        "name": "MinerU",
+        "owner": "opendatalab",
+        "rank": 10,
+        "stars_today": 487,
+        "total_stars": 89412,
+        "url": "https://github.com/opendatalab/MinerU"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 3.86,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 64.41
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 487 stars today; score 64.4/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-26T06:22:24Z",
+        "default_branch": "main",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "fork": false,
+        "full_name": "physicsdolphin/nv-uefi-unlocker",
+        "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+        "latest_release": "v2.2.1",
+        "license_spdx": "GPL-2.0",
+        "open_issues": 87,
+        "primary_language": "Rust",
+        "pushed_at": "2026-12-30T10:26:03Z",
+        "readme_excerpt": "# nv-uefi-unlocker \u4e4b \u8001\u9ec4\u5200\u6cd5\u56de\u9000\u5668 \u00b7 [\u5e38\u89c1\u95ee\u9898 FAQ](docs/faq.md) ## UPDATE:2026/12/29 UTC+8 \u5f00\u6838\u5927\u8d5b\uff0c\u4eca\u5929\u8d77\u6b63\u5f0f\u5f00\u8d5b\uff01\uff0816/20/40\u5168\u7cfb\u652f\u6301\uff0c\u8d76\u5feb\u62bd\u5956\u5427\uff09 ## UPDATE:2026/11/12 UTC+8 \u4e0d\u662f\u54e5\u4eec\uff0c\u600e\u4e48\u7ed9\u8001\u9ec4\u804c\u4f4d\u4e5f\u56de\u9000\u4e86\uff1f\uff1f\uff01\uff01 ## UPDATE:2026/11/24 UTC+8 \u539f\u6765\u7ed9\u8001\u9ec4\u51990x88888888\u5c31\u79bb\u804c\u4e86\uff0c\u51990x00000000\u5c31\u590d\u804c\u4e86 [\u4e2d\u6587](README.md) | [English](README.en.md) **\u4f60\u7684 GeForce \u6b63\u4ee5\u534a\u901f\u8dd1 AI\u2014\u2014\u8fd9\u4e2a\u5de5\u5177\u5728\u9a71\u52a8\u52a0\u8f7d\u524d\u628a\u5b83\u4fee\u590d\u3002** ## **[\u201c\u9707\u60ca\uff01\u8001\u9ec4\u5200\u6cd5\u8fd8\u80fd\u88ab\u56de\u9000\uff1f\uff1f\uff1f\u201d](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html)** [![version](https://img.shields.io/badge/version-2.3.0--rc7-brightgreen)](https://git",
+        "topics": [
+          "ada",
+          "ampere",
+          "gpu-unlock",
+          "linux",
+          "nv-uefi-unlocker",
+          "nvidia-gpu",
+          "rebar",
+          "tensor",
+          "tpc",
+          "turing",
+          "uefi",
+          "windows"
+        ],
+        "updated_at": "2026-12-30T15:31:12Z"
+      },
+      "repo": {
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "forks": 428,
+        "full_name": "physicsdolphin/nv-uefi-unlocker",
+        "language": "Rust",
+        "name": "nv-uefi-unlocker",
+        "owner": "physicsdolphin",
+        "rank": 13,
+        "stars_today": 1217,
+        "total_stars": 5350,
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.76,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 62.56
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Rust project with 1217 stars today; score 62.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2025-09-16T03:41:49Z",
+        "default_branch": "main",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "fork": false,
+        "full_name": "OpenBMB/VoxCPM",
+        "homepage": "https://voxcpm.com",
+        "latest_release": "2.0.3",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 209,
+        "primary_language": "Python",
+        "pushed_at": "2026-11-09T07:36:59Z",
+        "readme_excerpt": "<h2 align=\"center\">VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</h2> <p align=\"center\"> <b>English</b> | <a href=\"./README_zh.md\">\u4e2d\u6587</a> </p> <p align=\"center\"> <a href=\"https://github.com/OpenBMB/VoxCPM/\"><img src=\"https://img.shields.io/badge/Project%20Page-GitHub-blue\" alt=\"Project Page\"></a> <a href=\"https://huggingface.co/spaces/OpenBMB/VoxCPM-Demo\"><img src=\"https://img.shields.io/badge/Live%20Playground-Demo-orange\" alt=\"L",
+        "topics": [
+          "audio",
+          "deeplearning",
+          "minicpm",
+          "multilingual",
+          "python",
+          "pytorch",
+          "speech",
+          "speech-synthesis",
+          "text-to-speech",
+          "tts",
+          "tts-model",
+          "voice-cloning",
+          "voice-design",
+          "voxcpm"
+        ],
+        "updated_at": "2026-12-30T15:30:47Z"
+      },
+      "repo": {
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "forks": 5263,
+        "full_name": "OpenBMB/VoxCPM",
+        "language": "Python",
+        "name": "VoxCPM",
+        "owner": "OpenBMB",
+        "rank": 4,
+        "stars_today": 487,
+        "total_stars": 46451,
+        "url": "https://github.com/OpenBMB/VoxCPM"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.72,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 61.52
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Python project with 487 stars today; score 61.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-02-01T10:54:54Z",
+        "default_branch": "main",
+        "description": "Paused. Updates: thisnick.me/updates",
+        "fork": false,
+        "full_name": "thisnick/agent-wechat",
+        "homepage": "https://thisnick.me/updates/?from=github",
+        "latest_release": null,
+        "license_spdx": "MIT",
+        "open_issues": 82,
+        "primary_language": "HTML",
+        "pushed_at": "2026-12-30T10:06:42Z",
+        "readme_excerpt": "# Agent WeChat is paused I've paused work on this project and removed its release downloads. Issues and pull requests are paused too. I don't have more to share right now. If you still have a copy, please be careful: some users reported account restrictions on December 27. Thank you to everyone who tried it, reported problems and sent code. You made it far better than I could have alone. I'm still writing and building. To hear what I work on next, sign up at [thisnick.me/updates](https://thisnic",
+        "topics": [],
+        "updated_at": "2026-12-30T15:26:40Z"
+      },
+      "repo": {
+        "description": "Paused. Updates: thisnick.me/updates",
+        "forks": 2314,
+        "full_name": "thisnick/agent-wechat",
+        "language": "HTML",
+        "name": "agent-wechat",
+        "owner": "thisnick",
+        "rank": 8,
+        "stars_today": 978,
+        "total_stars": 5743,
+        "url": "https://github.com/thisnick/agent-wechat"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.71,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.6,
+        "strategic_relevance": 3.01,
+        "technical_quality": 11.9,
+        "total": 53.81
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today"
+      ],
+      "verdict": "AI Workflow, Try Today: HTML project with 978 stars today; score 53.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-01-23T01:57:42Z",
+        "default_branch": "main",
+        "description": "Cursor plugin specification and official plugins",
+        "fork": false,
+        "full_name": "cursor/plugins",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": 821,
+        "primary_language": "TypeScript",
+        "pushed_at": "2026-12-30T03:15:08Z",
+        "readme_excerpt": "# Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest. ## Plugins | `name` | Plugin | Author | Category | `description` (from marketplace) | |:-------|:-------|:-------|:---------|:-------------------------------------| | `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |",
+        "topics": [],
+        "updated_at": "2026-12-30T15:31:27Z"
+      },
+      "repo": {
+        "description": "Cursor plugin specification and official plugins",
+        "forks": 3389,
+        "full_name": "cursor/plugins",
+        "language": "TypeScript",
+        "name": "plugins",
+        "owner": "cursor",
+        "rank": 1,
+        "stars_today": 2631,
+        "total_stars": 32001,
+        "url": "https://github.com/cursor/plugins"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 12.0,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 2.8,
+        "strategic_relevance": 4.9,
+        "technical_quality": 11.2,
+        "total": 53.6
+      },
+      "tags": [
+        "DevTools"
+      ],
+      "verdict": "DevTools: TypeScript project with 2631 stars today; score 53.6/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/coreyhaines31",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+        "forks": 10460,
+        "full_name": "sponsors/coreyhaines31",
+        "language": "JavaScript",
+        "name": "coreyhaines31",
+        "owner": "sponsors",
+        "rank": 9,
+        "stars_today": 375,
+        "total_stars": 69698,
+        "url": "https://github.com/sponsors/coreyhaines31"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.65,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 46.3
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: JavaScript project with 375 stars today; score 46.3/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 30607,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 3,
+        "stars_today": 1703,
+        "total_stars": 361947,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 8.75,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 41.7
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 1703 stars today; score 41.7/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/obra",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "An agentic skills framework & software development methodology that works.",
+        "forks": 30645,
+        "full_name": "sponsors/obra",
+        "language": "Shell",
+        "name": "obra",
+        "owner": "sponsors",
+        "rank": 12,
+        "stars_today": 584,
+        "total_stars": 345917,
+        "url": "https://github.com/sponsors/obra"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.88,
+        "novelty": 2.8,
+        "practical_usefulness": 8.6,
+        "production_readiness": 0.7,
+        "strategic_relevance": 3.01,
+        "technical_quality": 3.5,
+        "total": 33.03
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, DevTools: Shell project with 584 stars today; score 33.0/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2026-12-30",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is yushui2022/Moltskin-Browser."
+}
