@@ -1,0 +1,30 @@
+GitHub Trending: AI workflow signal - 2026-12-31
+
+Today leans toward AI workflow signal; the strongest pick is bytedance/deer-flow.
+
+Top picks
+1. bytedance/deer-flow - 78.2/100
+   https://github.com/bytedance/deer-flow
+   AI Workflow, DevTools: Python project with 403 stars today; score 78.2/100.
+2. KeygraphHQ/shannon - 72.1/100
+   https://github.com/KeygraphHQ/shannon
+   AI Workflow, DevTools: TypeScript project with 178 stars today; score 72.1/100.
+3. hatchet-dev/hatchet - 71.3/100
+   https://github.com/hatchet-dev/hatchet
+   AI Workflow, DevTools: Go project with 22 stars today; score 71.3/100.
+4. OpenBMB/MiniCPM-o - 63.4/100
+   https://github.com/OpenBMB/MiniCPM-o
+   AI Workflow, Try Today: Python project with 208 stars today; score 63.4/100.
+5. sponsors/soxoj - 23.6/100
+   https://github.com/sponsors/soxoj
+   Watch, Hype Risk: Python project with 134 stars today; score 23.6/100.
+   Caution: Weak onboarding evidence.
+
+Full reviewed list
+- bytedance/deer-flow: 78.2/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 403 stars today; score 78.2/100.
+- KeygraphHQ/shannon: 72.1/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: TypeScript project with 178 stars today; score 72.1/100.
+- hatchet-dev/hatchet: 71.3/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Go project with 22 stars today; score 71.3/100.
+- OpenBMB/MiniCPM-o: 63.4/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 208 stars today; score 63.4/100.
+- sponsors/soxoj: 23.6/100 [Watch, Hype Risk] Watch, Hype Risk: Python project with 134 stars today; score 23.6/100.
+
+Generated for 2026-12-31 from GitHub Trending daily.
