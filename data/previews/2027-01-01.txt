@@ -1,0 +1,32 @@
+GitHub Trending: AI workflow signal - 2027-01-01
+
+Today leans toward AI workflow signal; the strongest pick is NVIDIA/SkillEvaluator.
+
+Top picks
+1. NVIDIA/SkillEvaluator - 73.6/100
+   https://github.com/NVIDIA/SkillEvaluator
+   AI Workflow, DevTools: Python project with 153 stars today; score 73.6/100.
+2. huggingface/speech-to-speech - 73.2/100
+   https://github.com/huggingface/speech-to-speech
+   AI Workflow, Try Today: Python project with 225 stars today; score 73.2/100.
+3. t8y2/motty - 71.1/100
+   https://github.com/t8y2/motty
+   AI Workflow, DevTools: Go project with 160 stars today; score 71.1/100.
+4. DavidHDev/react-bits - 63.4/100
+   https://github.com/DavidHDev/react-bits
+   AI Workflow, Deep Dive: JavaScript project with 374 stars today; score 63.4/100.
+5. LadybirdBrowser/ladybird - 60.0/100
+   https://github.com/LadybirdBrowser/ladybird
+   AI Workflow, Try Today: Rust project with 168 stars today; score 60.0/100.
+
+Full reviewed list
+- NVIDIA/SkillEvaluator: 73.6/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 153 stars today; score 73.6/100.
+- huggingface/speech-to-speech: 73.2/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Python project with 225 stars today; score 73.2/100.
+- t8y2/motty: 71.1/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Go project with 160 stars today; score 71.1/100.
+- DavidHDev/react-bits: 63.4/100 [AI Workflow, Deep Dive] AI Workflow, Deep Dive: JavaScript project with 374 stars today; score 63.4/100.
+- LadybirdBrowser/ladybird: 60.0/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Rust project with 168 stars today; score 60.0/100.
+- google/osv-scanner: 56.5/100 [DevTools, Try Today, Deep Dive] DevTools, Try Today: Go project with 160 stars today; score 56.5/100.
+- sponsors/unslothai: 40.9/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Python project with 244 stars today; score 40.9/100.
+- sponsors/AlexsJones: 31.7/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: Rust project with 37 stars today; score 31.7/100.
+
+Generated for 2027-01-01 from GitHub Trending daily.
