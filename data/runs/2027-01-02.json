@@ -1,0 +1,1057 @@
+{
+  "date": "2027-01-02",
+  "ranked": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-01-09T21:01:51Z",
+        "default_branch": "main",
+        "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
+        "fork": false,
+        "full_name": "stanfordnlp/dspy",
+        "homepage": "https://dspy.ai",
+        "latest_release": "3.5.1",
+        "license_spdx": "MIT",
+        "open_issues": 1045,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-31T02:30:44Z",
+        "readme_excerpt": "<p align=\"center\"> <img align=\"center\" src=\"docs/docs/static/img/dspy_logo.png\" width=\"460px\" /> </p> <p align=\"left\"> ## DSPy: _Programming_\u2014not prompting\u2014Foundation Models **Documentation:** [DSPy Docs](https://dspy.ai/) [![PyPI Downloads](https://static.pepy.tech/personalized-badge/dspy?period=monthly)](https://pepy.tech/projects/dspy) ---- DSPy is the framework for _programming\u2014rather than prompting\u2014language models_. It allows you to iterate fast on **building modular AI systems** and offers",
+        "topics": [],
+        "updated_at": "2027-01-02T14:42:46Z"
+      },
+      "repo": {
+        "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
+        "forks": 3734,
+        "full_name": "stanfordnlp/dspy",
+        "language": "Python",
+        "name": "dspy",
+        "owner": "stanfordnlp",
+        "rank": 12,
+        "stars_today": 50,
+        "total_stars": 40290,
+        "url": "https://github.com/stanfordnlp/dspy"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.23,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 68.03
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 50 stars today; score 68.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-31T14:50:00Z",
+        "default_branch": "main",
+        "description": "Craft Anything: understand how any software works, and craft your own.",
+        "fork": false,
+        "full_name": "storytold/craft-anything",
+        "homepage": null,
+        "latest_release": "v0.8.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 774,
+        "primary_language": "Rust",
+        "pushed_at": "2027-01-02T13:40:33Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://getartcraft.com/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artcraft-logo-white.svg\"> <img alt=\"ArtCraft\" src=\"docs/brand/artcraft-logo.svg\" width=\"200\"> </picture> </a> </p> <p align=\"center\"> <img src=\"assets/app-icon/hicolor/256x256/apps/ai.storyteller.craft-anything.png\" width=\"128\" height=\"128\" alt=\"Craft Anything icon: an engraved raven on a blue tile\"> </p> <h1 align=\"center\">Craft Anything</h1> <p align=\"center\"> <b>Eng",
+        "topics": [],
+        "updated_at": "2027-01-02T14:45:03Z"
+      },
+      "repo": {
+        "description": "Craft Anything: understand how any software works, and craft your own.",
+        "forks": 11383,
+        "full_name": "storytold/craft-anything",
+        "language": "Rust",
+        "name": "craft-anything",
+        "owner": "storytold",
+        "rank": 11,
+        "stars_today": 848,
+        "total_stars": 59040,
+        "url": "https://github.com/storytold/craft-anything"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.76,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 61.51
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Rust project with 848 stars today; score 61.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/monicahq",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+        "forks": 2735,
+        "full_name": "sponsors/monicahq",
+        "language": "PHP",
+        "name": "monicahq",
+        "owner": "sponsors",
+        "rank": 13,
+        "stars_today": 149,
+        "total_stars": 26738,
+        "url": "https://github.com/sponsors/monicahq"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.5,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 36.15
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: PHP project with 149 stars today; score 36.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/anefzaoui",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+        "forks": 2377,
+        "full_name": "sponsors/anefzaoui",
+        "language": "Rust",
+        "name": "anefzaoui",
+        "owner": "sponsors",
+        "rank": 10,
+        "stars_today": 383,
+        "total_stars": 29402,
+        "url": "https://github.com/sponsors/anefzaoui"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.93,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 1.6,
+        "technical_quality": 3.5,
+        "total": 23.93
+      },
+      "tags": [
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "Watch, Hype Risk: Rust project with 383 stars today; score 23.9/100."
+    }
+  ],
+  "reviewed": [
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-04-15T21:02:29Z",
+        "default_branch": "main",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "fork": false,
+        "full_name": "firecrawl/firecrawl",
+        "homepage": "https://firecrawl.dev",
+        "latest_release": "v2.11.0",
+        "license_spdx": "AGPL-3.0",
+        "open_issues": 1377,
+        "primary_language": "TypeScript",
+        "pushed_at": "2027-01-02T14:17:36Z",
+        "readme_excerpt": "<h3 align=\"center\"> <a name=\"readme-top\"></a> <img src=\"https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png\" height=\"200\" > </h3> <div align=\"center\"> <a href=\"https://github.com/firecrawl/firecrawl/blob/main/LICENSE\"> <img src=\"https://img.shields.io/github/license/firecrawl/firecrawl\" alt=\"License\"> </a> <a href=\"https://pepy.tech/project/firecrawl-py\"> <img src=\"https://static.pepy.tech/badge/firecrawl-py\" alt=\"Downloads\"> </a> <a href=\"https://GitHub.com/firecra",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-crawler",
+          "ai-scraping",
+          "ai-search",
+          "crawler",
+          "data-extraction",
+          "html-to-markdown",
+          "llm",
+          "markdown",
+          "scraper",
+          "scraping",
+          "web-crawler",
+          "web-data",
+          "web-data-extraction",
+          "web-scraper",
+          "web-scraping",
+          "web-search",
+          "webscraping"
+        ],
+        "updated_at": "2027-01-02T14:44:47Z"
+      },
+      "repo": {
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "forks": 11958,
+        "full_name": "firecrawl/firecrawl",
+        "language": "TypeScript",
+        "name": "firecrawl",
+        "owner": "firecrawl",
+        "rank": 4,
+        "stars_today": 1120,
+        "total_stars": 228993,
+        "url": "https://github.com/firecrawl/firecrawl"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.92,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 6.79,
+        "technical_quality": 14.0,
+        "total": 73.02
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: TypeScript project with 1120 stars today; score 73.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-06-24T02:32:26Z",
+        "default_branch": "main",
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "fork": false,
+        "full_name": "NVIDIA/SkillEvaluator",
+        "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
+        "latest_release": "v1.5.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 37,
+        "primary_language": "Python",
+        "pushed_at": "2027-01-02T14:28:18Z",
+        "readme_excerpt": "<div align=\"center\"> # ![SkillEvaluator](https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/ad2815fe78c045db91d230681d32863698da08cf/docs/assets/skillevaluator-wordmark.svg) <h4>Evaluate and improve AI agent skills and plugins: quality, security, overlap, compatibility, and real impact across agents</h4> [![License](https://img.shields.io/badge/License-Apache%202.0-green.svg)](LICENSE) [![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13%20%7C%203.14-blue.svg)](https://www.pytho",
+        "topics": [
+          "agent-evaluation",
+          "agent-plugins",
+          "agent-security",
+          "agent-skills",
+          "agentic-ai",
+          "ai-agents",
+          "benchmark",
+          "ci-templates",
+          "claude-code",
+          "codex",
+          "evaluation",
+          "github-actions",
+          "harbor-framework",
+          "harness",
+          "plugin",
+          "plugin-evaluation",
+          "security-scanner",
+          "skill-evaluation",
+          "skill-evaluator",
+          "skills"
+        ],
+        "updated_at": "2027-01-02T14:43:38Z"
+      },
+      "repo": {
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "forks": 542,
+        "full_name": "NVIDIA/SkillEvaluator",
+        "language": "Python",
+        "name": "SkillEvaluator",
+        "owner": "NVIDIA",
+        "rank": 3,
+        "stars_today": 783,
+        "total_stars": 6280,
+        "url": "https://github.com/NVIDIA/SkillEvaluator"
+      },
+      "score": {
+        "ai_workflow_impact": 18.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 6.64,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 7.0,
+        "technical_quality": 14.0,
+        "total": 72.49
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 783 stars today; score 72.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-12-15T17:50:29Z",
+        "default_branch": "main",
+        "description": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "fork": false,
+        "full_name": "hatchet-dev/hatchet",
+        "homepage": "https://hatchet.run",
+        "latest_release": "v0.123.4",
+        "license_spdx": "MIT",
+        "open_issues": 62,
+        "primary_language": "Go",
+        "pushed_at": "2027-01-02T00:01:42Z",
+        "readme_excerpt": "<div align=\"center\"> <a href =\"https://hatchet.run?utm_source=github&utm_campaign=readme\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/hatchet_logo_dark.svg\"> <img width=\"200\" alt=\"Hatchet Logo\" src=\"./assets/hatchet_logo_light.svg\"> </picture> </a> ### An orchestration engine for background tasks, AI agents, and durable workflows [![Docs](https://img.shields.io/badge/docs-docs.hatchet.run-3F16E4)](https://docs.hatchet.run) [![License: MIT](https://img.shields.io/badg",
+        "topics": [
+          "concurrency",
+          "dag",
+          "distributed",
+          "distributed-systems",
+          "durable-execution",
+          "event-driven",
+          "fastapi",
+          "golang",
+          "nodejs",
+          "python",
+          "queue",
+          "typescript",
+          "workflow-engine"
+        ],
+        "updated_at": "2027-01-02T14:44:48Z"
+      },
+      "repo": {
+        "description": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "forks": 632,
+        "full_name": "hatchet-dev/hatchet",
+        "language": "Go",
+        "name": "hatchet",
+        "owner": "hatchet-dev",
+        "rank": 5,
+        "stars_today": 403,
+        "total_stars": 9344,
+        "url": "https://github.com/hatchet-dev/hatchet"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.74,
+        "novelty": 2.8,
+        "practical_usefulness": 12.2,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 68.19
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Go project with 403 stars today; score 68.2/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2023-01-09T21:01:51Z",
+        "default_branch": "main",
+        "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
+        "fork": false,
+        "full_name": "stanfordnlp/dspy",
+        "homepage": "https://dspy.ai",
+        "latest_release": "3.5.1",
+        "license_spdx": "MIT",
+        "open_issues": 1045,
+        "primary_language": "Python",
+        "pushed_at": "2026-12-31T02:30:44Z",
+        "readme_excerpt": "<p align=\"center\"> <img align=\"center\" src=\"docs/docs/static/img/dspy_logo.png\" width=\"460px\" /> </p> <p align=\"left\"> ## DSPy: _Programming_\u2014not prompting\u2014Foundation Models **Documentation:** [DSPy Docs](https://dspy.ai/) [![PyPI Downloads](https://static.pepy.tech/personalized-badge/dspy?period=monthly)](https://pepy.tech/projects/dspy) ---- DSPy is the framework for _programming\u2014rather than prompting\u2014language models_. It allows you to iterate fast on **building modular AI systems** and offers",
+        "topics": [],
+        "updated_at": "2027-01-02T14:42:46Z"
+      },
+      "repo": {
+        "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
+        "forks": 3734,
+        "full_name": "stanfordnlp/dspy",
+        "language": "Python",
+        "name": "dspy",
+        "owner": "stanfordnlp",
+        "rank": 12,
+        "stars_today": 50,
+        "total_stars": 40290,
+        "url": "https://github.com/stanfordnlp/dspy"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 7.7,
+        "momentum": 2.23,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 68.03
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Python project with 50 stars today; score 68.0/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-18T18:08:48Z",
+        "default_branch": "main",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "fork": false,
+        "full_name": "shinyobjectz/raea",
+        "homepage": "https://renderanything.ai",
+        "latest_release": "v0.3.3",
+        "license_spdx": "NOASSERTION",
+        "open_issues": 29,
+        "primary_language": "TypeScript",
+        "pushed_at": "2027-01-02T08:26:45Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://renderanything.ai\"><img src=\".github/readme/banner.webp\" width=\"100%\" alt=\"Render Anything. Make more. Learn faster. Videos, graphics and games, with your AI agent.\"></a> </p> <p align=\"center\"> <a href=\"https://trendoday.com/github/repo/shinyobjectz/raea\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendoday.com/badge/github/repo/shinyobjectz/raea.svg?source=github-lang-typescript&amp;date=2026-12-30&amp;theme=dark\"><img src=\"https:/",
+        "topics": [
+          "3d",
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "bevy",
+          "claude-code",
+          "game-engine",
+          "gpu",
+          "linux",
+          "macos",
+          "motion-design",
+          "motion-graphics",
+          "react",
+          "rust",
+          "typescript",
+          "video-editing",
+          "video-rendering",
+          "wgpu",
+          "windows"
+        ],
+        "updated_at": "2027-01-02T14:44:49Z"
+      },
+      "repo": {
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "forks": 756,
+        "full_name": "shinyobjectz/raea",
+        "language": "TypeScript",
+        "name": "raea",
+        "owner": "shinyobjectz",
+        "rank": 7,
+        "stars_today": 1014,
+        "total_stars": 10715,
+        "url": "https://github.com/shinyobjectz/raea"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 7.7,
+        "momentum": 7.04,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.25,
+        "strategic_relevance": 6.79,
+        "technical_quality": 11.2,
+        "total": 67.59
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: TypeScript project with 1014 stars today; score 67.6/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-22T09:56:24Z",
+        "default_branch": "main",
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "fork": false,
+        "full_name": "t8y2/motty",
+        "homepage": "https://motty.page",
+        "latest_release": "v0.5.25",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 702,
+        "primary_language": "Go",
+        "pushed_at": "2027-01-02T14:31:39Z",
+        "readme_excerpt": "<div align=\"center\"> <p>English | <a href=\"README.zh-CN.md\">\u7b80\u4f53\u4e2d\u6587</a> | <a href=\"README.ja.md\">\u65e5\u672c\u8a9e</a> | <a href=\"README.ru.md\">\u0420\u0443\u0441\u0441\u043a\u0438\u0439</a></p> <p> <a href=\"https://qm.qq.com/cgi-bin/qm/qr?k=&group_code=1131573299\"><img src=\"assets/badge-qq.svg\" alt=\"QQ \u7fa4 1131573299\" /></a> <a href=\"https://docs.qq.com/doc/DVXBGYnFFdm9UWkVP\"><img src=\"assets/badge-wechat.svg\" alt=\"\u5fae\u4fe1\u7fa4\" /></a> <a href=\"https://discord.gg/6s5tn9H4p2\"><img src=\"assets/badge-discord.svg\" alt=\"Discord\" /></a> <a href=\"https://linux.do",
+        "topics": [
+          "ai-assistant",
+          "docker",
+          "golang",
+          "homelab",
+          "nas",
+          "native",
+          "port-forwarding",
+          "rdp",
+          "self-hosted",
+          "sftp",
+          "ssh",
+          "ssh-client",
+          "terminal",
+          "viva",
+          "vnc",
+          "web-terminal"
+        ],
+        "updated_at": "2027-01-02T14:44:41Z"
+      },
+      "repo": {
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "forks": 660,
+        "full_name": "t8y2/motty",
+        "language": "Go",
+        "name": "motty",
+        "owner": "t8y2",
+        "rank": 14,
+        "stars_today": 644,
+        "total_stars": 7305,
+        "url": "https://github.com/t8y2/motty"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 8.96,
+        "momentum": 4.46,
+        "novelty": 2.8,
+        "practical_usefulness": 15.8,
+        "production_readiness": 7.0,
+        "strategic_relevance": 5.53,
+        "technical_quality": 14.0,
+        "total": 66.29
+      },
+      "tags": [
+        "AI Workflow",
+        "DevTools",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, DevTools: Go project with 644 stars today; score 66.3/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-31T14:50:00Z",
+        "default_branch": "main",
+        "description": "Craft Anything: understand how any software works, and craft your own.",
+        "fork": false,
+        "full_name": "storytold/craft-anything",
+        "homepage": null,
+        "latest_release": "v0.8.0",
+        "license_spdx": "Apache-2.0",
+        "open_issues": 774,
+        "primary_language": "Rust",
+        "pushed_at": "2027-01-02T13:40:33Z",
+        "readme_excerpt": "<p align=\"center\"> <a href=\"https://getartcraft.com/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artcraft-logo-white.svg\"> <img alt=\"ArtCraft\" src=\"docs/brand/artcraft-logo.svg\" width=\"200\"> </picture> </a> </p> <p align=\"center\"> <img src=\"assets/app-icon/hicolor/256x256/apps/ai.storyteller.craft-anything.png\" width=\"128\" height=\"128\" alt=\"Craft Anything icon: an engraved raven on a blue tile\"> </p> <h1 align=\"center\">Craft Anything</h1> <p align=\"center\"> <b>Eng",
+        "topics": [],
+        "updated_at": "2027-01-02T14:45:03Z"
+      },
+      "repo": {
+        "description": "Craft Anything: understand how any software works, and craft your own.",
+        "forks": 11383,
+        "full_name": "storytold/craft-anything",
+        "language": "Rust",
+        "name": "craft-anything",
+        "owner": "storytold",
+        "rank": 11,
+        "stars_today": 848,
+        "total_stars": 59040,
+        "url": "https://github.com/storytold/craft-anything"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 5.76,
+        "novelty": 8.0,
+        "practical_usefulness": 9.35,
+        "production_readiness": 5.95,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 61.51
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Rust project with 848 stars today; score 61.5/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2026-10-26T06:22:24Z",
+        "default_branch": "main",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
+        "fork": false,
+        "full_name": "physicsdolphin/nv-uefi-unlocker",
+        "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+        "latest_release": "v2.2.1",
+        "license_spdx": "GPL-2.0",
+        "open_issues": 111,
+        "primary_language": "Rust",
+        "pushed_at": "2027-01-02T14:37:10Z",
+        "readme_excerpt": "# nv-uefi-unlocker \u4e4b \u8001\u9ec4\u5200\u6cd5\u56de\u9000\u5668 \u00b7 [\u5e38\u89c1\u95ee\u9898 FAQ](docs/faq.md) \u00b7 [\u6587\u6863\u5bfc\u822a](docs/README.md) \u00b7 [Wiki](https://github.com/physicsdolphin/nv-uefi-unlocker/wiki) ## UPDATE:2027-01-02 Pascal \u89e3\u9501 TPC \u5f00\u6838\uff08GeForce 10 \u7cfb\u5b9e\u6d4b\uff1bGP104 \u652f\u6301\u6574 GPC\uff1bGP100/P100 \u5b9e\u9a8c\u6027 allowlist\uff0c\u7269\u7406\u9a8c\u8bc1\u5f85\u505a\uff1bGP108 \u4ec5\u62d3\u6251/\u53ea\u8bfb\uff09\uff08\u539f\u7406\uff1ahttps://aajax.top/2027/01/02/AGhostInTheFuseBox/\uff09 ## UPDATE:2026/12/31 UTC+8 GTX 1650\uff08TU106 \u7248 `1f0a`\uff09\u89e3\u9501\u6210\u6ee1\u8840 TU106\uff1a14\u219236 SM\uff08CUDA \u6838\u5fc3 +157%\uff09\u30017\u219218 TPC\u30013/3 GPC\uff1bTensor / RT \u9635\u5217\u968f SM \u5168\u90e8\u6062\u590d\uff0cTensor \u8def\u5f84\u4ece\u6b7b\u5230\u6d3b\uff08HMMA 0.79\u219245.41/61.43 TFLOPS\uff1bCyberpunk DLSS/RT",
+        "topics": [
+          "ad10x",
+          "ada",
+          "ampere",
+          "ga10x",
+          "gpc",
+          "gpu-unlock",
+          "linux",
+          "nv-uefi-unlocker",
+          "nvidia-gpu",
+          "pascal",
+          "rebar",
+          "tensor",
+          "tpc",
+          "tu10x",
+          "tu11x",
+          "turing",
+          "uefi",
+          "uefi-boot",
+          "windows"
+        ],
+        "updated_at": "2027-01-02T14:44:48Z"
+      },
+      "repo": {
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
+        "forks": 709,
+        "full_name": "physicsdolphin/nv-uefi-unlocker",
+        "language": "Rust",
+        "name": "nv-uefi-unlocker",
+        "owner": "physicsdolphin",
+        "rank": 1,
+        "stars_today": 1978,
+        "total_stars": 10669,
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 7.7,
+        "momentum": 12.0,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 4.9,
+        "technical_quality": 14.0,
+        "total": 57.75
+      },
+      "tags": [
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "Try Today, Deep Dive: Rust project with 1978 stars today; score 57.8/100."
+    },
+    {
+      "caution": null,
+      "enrichment": {
+        "archived": false,
+        "created_at": "2024-05-30T09:18:10Z",
+        "default_branch": "master",
+        "description": "Truly independent web browser",
+        "fork": false,
+        "full_name": "LadybirdBrowser/ladybird",
+        "homepage": "https://ladybird.org",
+        "latest_release": "2026.53.2",
+        "license_spdx": "BSD-2-Clause",
+        "open_issues": 997,
+        "primary_language": "Rust",
+        "pushed_at": "2027-01-02T14:38:46Z",
+        "readme_excerpt": "# Ladybird [Ladybird](https://ladybird.org) is a truly independent web browser, using a novel engine based on web standards. > [!IMPORTANT] > Ladybird is alpha software, so some websites won\u2019t work, and it will crash sometimes. > When that happens, tell us! You can report a broken site from inside the browser. > After a crash, you can read the crash report and decide whether to send it. > Our [privacy policy](https://ladybird.org/privacy/) has the details. ## Features We aim to build a complete,",
+        "topics": [
+          "browser",
+          "browser-engine"
+        ],
+        "updated_at": "2027-01-02T14:43:27Z"
+      },
+      "repo": {
+        "description": "Truly independent web browser",
+        "forks": 3567,
+        "full_name": "LadybirdBrowser/ladybird",
+        "language": "Rust",
+        "name": "ladybird",
+        "owner": "LadybirdBrowser",
+        "rank": 8,
+        "stars_today": 399,
+        "total_stars": 73836,
+        "url": "https://github.com/LadybirdBrowser/ladybird"
+      },
+      "score": {
+        "ai_workflow_impact": 7.74,
+        "ease_of_adoption": 7.7,
+        "momentum": 4.29,
+        "novelty": 2.8,
+        "practical_usefulness": 9.35,
+        "production_readiness": 7.0,
+        "strategic_relevance": 3.01,
+        "technical_quality": 14.0,
+        "total": 55.89
+      },
+      "tags": [
+        "AI Workflow",
+        "Try Today",
+        "Deep Dive"
+      ],
+      "verdict": "AI Workflow, Try Today: Rust project with 399 stars today; score 55.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/mattpocock",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "forks": 30921,
+        "full_name": "sponsors/mattpocock",
+        "language": "Shell",
+        "name": "mattpocock",
+        "owner": "sponsors",
+        "rank": 6,
+        "stars_today": 1518,
+        "total_stars": 365744,
+        "url": "https://github.com/sponsors/mattpocock"
+      },
+      "score": {
+        "ai_workflow_impact": 14.22,
+        "ease_of_adoption": 2.8,
+        "momentum": 9.33,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 5.53,
+        "technical_quality": 3.5,
+        "total": 42.28
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Shell project with 1518 stars today; score 42.3/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/unslothai",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "forks": 8148,
+        "full_name": "sponsors/unslothai",
+        "language": "Python",
+        "name": "unslothai",
+        "owner": "sponsors",
+        "rank": 15,
+        "stars_today": 454,
+        "total_stars": 86838,
+        "url": "https://github.com/sponsors/unslothai"
+      },
+      "score": {
+        "ai_workflow_impact": 17.46,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.51,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 6.79,
+        "technical_quality": 3.5,
+        "total": 40.96
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Python project with 454 stars today; score 41.0/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/monicahq",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+        "forks": 2735,
+        "full_name": "sponsors/monicahq",
+        "language": "PHP",
+        "name": "monicahq",
+        "owner": "sponsors",
+        "rank": 13,
+        "stars_today": 149,
+        "total_stars": 26738,
+        "url": "https://github.com/sponsors/monicahq"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 2.5,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 36.15
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: PHP project with 149 stars today; score 36.1/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/AlexsJones",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "forks": 2824,
+        "full_name": "sponsors/AlexsJones",
+        "language": "Rust",
+        "name": "AlexsJones",
+        "owner": "sponsors",
+        "rank": 9,
+        "stars_today": 385,
+        "total_stars": 42699,
+        "url": "https://github.com/sponsors/AlexsJones"
+      },
+      "score": {
+        "ai_workflow_impact": 10.98,
+        "ease_of_adoption": 2.8,
+        "momentum": 4.08,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 4.27,
+        "technical_quality": 3.5,
+        "total": 32.53
+      },
+      "tags": [
+        "AI Workflow",
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "AI Workflow, Watch: Rust project with 385 stars today; score 32.5/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/anefzaoui",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+        "forks": 2377,
+        "full_name": "sponsors/anefzaoui",
+        "language": "Rust",
+        "name": "anefzaoui",
+        "owner": "sponsors",
+        "rank": 10,
+        "stars_today": 383,
+        "total_stars": 29402,
+        "url": "https://github.com/sponsors/anefzaoui"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 3.93,
+        "novelty": 8.0,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 1.6,
+        "technical_quality": 3.5,
+        "total": 23.93
+      },
+      "tags": [
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "Watch, Hype Risk: Rust project with 383 stars today; score 23.9/100."
+    },
+    {
+      "caution": "Weak onboarding evidence.",
+      "enrichment": {
+        "archived": null,
+        "created_at": null,
+        "default_branch": null,
+        "description": null,
+        "fork": null,
+        "full_name": "sponsors/soxoj",
+        "homepage": null,
+        "latest_release": null,
+        "license_spdx": null,
+        "open_issues": null,
+        "primary_language": null,
+        "pushed_at": null,
+        "readme_excerpt": null,
+        "topics": [],
+        "updated_at": null
+      },
+      "repo": {
+        "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 30K websites",
+        "forks": 3659,
+        "full_name": "sponsors/soxoj",
+        "language": "Python",
+        "name": "soxoj",
+        "owner": "sponsors",
+        "rank": 2,
+        "stars_today": 832,
+        "total_stars": 44206,
+        "url": "https://github.com/sponsors/soxoj"
+      },
+      "score": {
+        "ai_workflow_impact": 0.0,
+        "ease_of_adoption": 2.8,
+        "momentum": 6.99,
+        "novelty": 2.8,
+        "practical_usefulness": 3.4,
+        "production_readiness": 0.7,
+        "strategic_relevance": 2.85,
+        "technical_quality": 3.5,
+        "total": 23.04
+      },
+      "tags": [
+        "Watch",
+        "Hype Risk"
+      ],
+      "verdict": "Watch, Hype Risk: Python project with 832 stars today; score 23.0/100."
+    }
+  ],
+  "subject": "GitHub Trending: AI workflow signal - 2027-01-02",
+  "summary": "Today leans toward AI workflow signal; the strongest pick is stanfordnlp/dspy."
+}

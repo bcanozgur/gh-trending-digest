@@ -1,0 +1,27 @@
+GitHub Trending: AI workflow signal - 2027-01-02
+
+Today leans toward AI workflow signal; the strongest pick is stanfordnlp/dspy.
+
+Top picks
+1. stanfordnlp/dspy - 68.0/100
+   https://github.com/stanfordnlp/dspy
+   AI Workflow, DevTools: Python project with 50 stars today; score 68.0/100.
+2. storytold/craft-anything - 61.5/100
+   https://github.com/storytold/craft-anything
+   AI Workflow, Try Today: Rust project with 848 stars today; score 61.5/100.
+3. sponsors/monicahq - 36.1/100
+   https://github.com/sponsors/monicahq
+   AI Workflow, Watch: PHP project with 149 stars today; score 36.1/100.
+   Caution: Weak onboarding evidence.
+4. sponsors/anefzaoui - 23.9/100
+   https://github.com/sponsors/anefzaoui
+   Watch, Hype Risk: Rust project with 383 stars today; score 23.9/100.
+   Caution: Weak onboarding evidence.
+
+Full reviewed list
+- stanfordnlp/dspy: 68.0/100 [AI Workflow, DevTools, Try Today, Deep Dive] AI Workflow, DevTools: Python project with 50 stars today; score 68.0/100.
+- storytold/craft-anything: 61.5/100 [AI Workflow, Try Today, Deep Dive] AI Workflow, Try Today: Rust project with 848 stars today; score 61.5/100.
+- sponsors/monicahq: 36.1/100 [AI Workflow, Watch, Hype Risk] AI Workflow, Watch: PHP project with 149 stars today; score 36.1/100.
+- sponsors/anefzaoui: 23.9/100 [Watch, Hype Risk] Watch, Hype Risk: Rust project with 383 stars today; score 23.9/100.
+
+Generated for 2027-01-02 from GitHub Trending daily.
